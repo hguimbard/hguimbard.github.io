@@ -1,0 +1,19 @@
+/*-- scss:defaults --*/
+
+$link-color: #3498db;
+
+/*-- scss:rules --*/
+
+/* Mode sombre : graphiques et tableaux sur fond clair, sinon textes noirs illisibles.
+   Les tableaux flextable sont dans un shadow DOM : seul leur conteneur se règle d'ici. */
+.girafe, .reactable, .flextable-shadow-host {
+  background-color: #ffffff;
+  color: #222222;
+  border-radius: 6px;
+  padding: 0.5rem;
+}
+
+/* Infobulles ggiraph : fond clair (snow) défini par le graphique, texte foncé */
+[class*="tooltip_svg"] { color: #222222 !important; }
+
+.dataset-meta { color: #bbbbbb; }

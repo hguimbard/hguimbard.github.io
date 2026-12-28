@@ -39,4 +39,4 @@ format:
     link-external-filter: '^(?:https://hguimbard\.github\.io|file:)'
     theme:
       light: [flatly, styles.scss]
-      dark: darkly
+      dark: [darkly, styles.scss, dark.scss]
