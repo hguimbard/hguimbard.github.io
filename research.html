@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Research – Houssein Guimbard</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a6008815cabafc66f298d8e55951ba5e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-8b348f4b4b74a528bf910da1e8c5139e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-a6008815cabafc66f298d8e55951ba5e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<meta property="og:title" content="Research – Houssein Guimbard">
+<meta property="og:description" content="">
+<meta property="og:site_name" content="Houssein Guimbard">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Houssein Guimbard</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="./research.html" aria-current="page"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./policy.html"> 
+<span class="menu-text">Policy papers</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./blog.html"> 
+<span class="menu-text">Blog Posts</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./data.html"> 
+<span class="menu-text">Data</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#working-papers" id="toc-working-papers" class="nav-link active" data-scroll-target="#working-papers">Working papers</a></li>
+  <li><a href="#peer-reviewed-journals" id="toc-peer-reviewed-journals" class="nav-link" data-scroll-target="#peer-reviewed-journals">Peer-reviewed journals</a></li>
+  <li><a href="#book-chapters" id="toc-book-chapters" class="nav-link" data-scroll-target="#book-chapters">Book chapters</a></li>
+  <li><a href="#older-working-papers" id="toc-older-working-papers" class="nav-link" data-scroll-target="#older-working-papers">Older working papers</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Research</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Most papers have a freely available working-paper version, linked below each reference. If you cannot access a publisher version, <a href="mailto:houssein.guimbard@sciencespo.fr">send me an email</a>.</p>
+<section id="working-papers" class="level2">
+<h2 class="anchored" data-anchor-id="working-papers">Working papers</h2>
+<a href="pdf/wp/wp2026-08.pdf"><strong>E-Commerce Provisions and Free Trade Agreements</strong></a><br>
+<u>Guimbard H.</u> and Umana-Dajud C. (2026)<br>
+<strong>CEPII Working Paper</strong>, N°2026-08.
+<details>
+<summary>
+Abstract
+</summary>
+Since 2001, 76 regional trade agreements (RTAs) have incorporated provisions on electronic commerce, representing 44% of all RTAs signed over the period. We build an original dataset identifying these agreements (which we call E-RTAs) using an algorithm that combines machine learning and text analysis to detect e-commerce provisions in 449 trade agreement texts. We document that E-RTAs are geographically concentrated among a handful of developed economies and that signatory pairs trade less and are farther apart than pairs linked by other RTAs. Using a gravity framework estimated via Poisson pseudo-maximum likelihood (PPML), we find that E-RTAs increase trade by less than the average RTA: conditional on the standard RTA dummy, the E-RTA coefficient is -0.245, implying approximately 22 percent less trade. Neither the number of e-commerce provisions nor their legal bindingness affects this result. However, when we interact E-RTA status with a measure of the combined development level of the trading pair, the interaction coefficient is 0.134, and e-commerce provisions increase trade between sufficiently developed country pairs. These results are robust to alternative specifications, estimators, product-level disaggregation, services trade, and tariff controls.
+</details>
+<a href="pdf/wp/wp2026-07.pdf"><strong>Trade Policy Shocks under the Second Trump Administration</strong></a><br>
+<u>Guimbard H.</u> (2026)<br>
+<strong>CEPII Working Paper</strong>, N°2026-07. [<a href="./data.html#us-import-tariffs-2025-2026">Database</a>]
+<details>
+<summary>
+Abstract
+</summary>
+This paper asks how a legally durable tariff regime could reproduce the “ideal” structure that the second Trump administration had assembled by November 2025 (high, country-differentiated tariffs combining Section 232 protection, IEEPA reciprocal tariffs and framework deals) after the Supreme Court struck down the IEEPA tariffs in February 2026. From a product-level database of every U.S. tariff action of 2025–2026, I distinguish each statutory instrument and assess five configurations through counterfactual general-equilibrium analysis, measuring how far each realistic, durable regime stands from that November 2025 target and through which instrument the administration could return to it. Every configuration lowers U.S. GDP (by 0.37 to 1.37%) while improving the terms of trade; but on the metric tied to the stated objective, the reindustrialisation of manufacturing, a prospective, legally durable Section 301 regime can produce similar results to those of the target, raising U.S. manufacturing value added by +3.6% against +4.4% for the November 2025 hybrid and +1.9% for Section 232 alone. Instrument design (coverage breadth and partner targeting) matters as much as the average tariff level for the cross-country incidence, targeted Section 301 tariffs creating winners among non-targeted economies while broad-based configurations produce near-universal losses.
+</details>
+<a href="pdf/wp/wp2026-01.pdf"><strong>MIRAGE Model Documentation Version 2.0</strong></a><br>
+Bouët A., Fontagné L., Gouel C., <u>Guimbard H.</u>, Mitaritonna C., de Vaulchier B. and Zheng Y. (2026)<br>
+<strong>CEPII Working Paper</strong>, N°2026-01. [<a href="https://mirage-model.eu/">MIRAGE website</a>]
+<details>
+<summary>
+Abstract
+</summary>
+MIRAGE is a multi-region, multi-sector computable general equilibrium (CGE) model, initially devoted to trade policy analysis and more recently applied to long-term growth and environmental issues. It incorporates energy, carbon pricing, imperfect competition, and rigid investment allocation, in a sequential dynamic setup where installed capital is assumed to be immobile. The model provides trade analysis with detailed treatment of trade costs and Armington specifications, drawing upon a detailed measure of trade barriers through the MAcMap-HS6 database. Production features nested CES functions with capital-energy bundles under both perfect and imperfect competition frameworks, while final demand follows a LES-CES utility function. The sequential dynamic framework enables long-term simulations by combining total factor productivity calibration with macroeconomic projections from the MaGE model. The most recent version offers significant improvements in electricity sector modeling with renewable energy representation, base-load and peak-load distinctions, and detailed greenhouse gas (GHG) emissions accounting with carbon market mechanisms. This documentation provides complete technical specifications, calibration procedures, and implementation guidelines for researchers and policymakers using MIRAGE for economic policy analysis.
+</details>
+<a href="pdf/wp/wp2024-11.pdf"><strong>VIP Pass to Markets: When Customs Certification Helps Firms to Face NTMs</strong></a><br>
+Emlinger C. and <u>Guimbard H.</u> (2024)<br>
+<strong>CEPII Working Paper</strong>, N°2024-11. [Brief (<a href="pdf/lettre/let429.pdf">fr</a>)]
+<details>
+<summary>
+Abstract
+</summary>
+This paper aims to assess how trade facilitation measures reduce the costs induced by non-tariff measures (NTMs). It focuses on the Authorized Economic Operator (AEO) certification, a firm-level trade facilitation measure defined by the World Customs Organization. This status allows firms to benefit from customs simplifications at the border, reduced physical and document-based controls, and priority treatment. We use an original and exhaustive dataset of French firms certified as AEO by the European Customs, merged with firm level trade from the French Customs. Our empirical strategy is to compare the export structure of firms before and after their certification to see whether the impact of NTMs on trade can be reduced by trade facilitation measures. Our results show that the AEO status enhances trade, but only when facing NTMs in the destination market. This confirms that some of the trade costs generated by NTMs are administrative in nature and can be reduced by pre-certifying firms. Our conclusion is informative about the kind of trade cost reductions that could be achieved by trade agreements that go beyond tariff reductions, without hindering the level of actual regulation.
+</details>
+</section>
+<section id="peer-reviewed-journals" class="level2">
+<h2 class="anchored" data-anchor-id="peer-reviewed-journals">Peer-reviewed journals</h2>
+<p><a href="https://doi.org/10.3917/reof.189.0173"><strong>Tarifs douaniers américains : Donald Trump a-t-il vraiment fait marche arrière ?</strong></a><br>
+Bouët A., <u>Guimbard H.</u>, de Vaulchier B., Mitaritonna C. and Zheng Y. (2025)<br>
+<strong>Revue de l’OFCE</strong>, 189(2), 173–200 (in French).</p>
+<p><a href="https://doi.org/10.1016/j.dib.2022.108668"><strong>A New Dataset on Product-Level Trade Elasticities</strong></a><br>
+Fontagné L., <u>Guimbard H.</u> and Orefice G. (2022)<br>
+<strong>Data in Brief</strong>, 45, 108668. [<a href="./data.html#product-level-trade-elasticities">Database</a>]</p>
+<a href="https://doi.org/10.1016/j.jinteco.2022.103593"><strong>Tariff-Based Product-Level Trade Elasticities</strong></a><br>
+Fontagné L., <u>Guimbard H.</u> and Orefice G. (2022)<br>
+<strong>Journal of International Economics</strong>, 137, 103593. [<a href="pdf/wp/wp2019-17.pdf">Working paper</a>, <a href="./data.html#product-level-trade-elasticities">Database</a>]
+<details>
+<summary>
+Abstract
+</summary>
+Trade elasticity is a crucial parameter in evaluating the welfare impacts of trade liberalization. We estimate trade elasticities at the product level (6-digit of the Harmonized System comprising more than 5,000 product categories) by exploiting the variation in bilateral applied tariffs for each product category for the universe of available country pairs. This is done by constructing a panel of bilateral applied tariffs and bilateral trade covering the period 2001 to 2016. We address potential endogeneity issues as well as heteroskedasticity and selection bias due to zero flows. The obtained trade elasticities are centered around -5. We finally highlight the differences in the gains from trade arising from considering heterogeneous rather than average trade elasticities. All product level elasticities are made publicly available for sake of scrutiny and use by other researchers.
+</details>
+<p><a href="https://www.sciencedirect.com/science/article/pii/S0264999321002091"><strong>Properly Capturing Tariff Rate Quotas for Trade Policy Analysis in Computable General Equilibrium Models</strong></a><br>
+Jafari Y., Britz W., <u>Guimbard H.</u> and Beckman J. (2021)<br>
+<strong>Economic Modelling</strong>, 104.</p>
+<a href="https://doi.org/10.1093/erae/jbaa016"><strong>Shipping the Good Agricultural Products Out: The Differentiated Impact of Per-Unit Duties on Developing Countries</strong></a><br>
+Emlinger C. and <u>Guimbard H.</u> (2021)<br>
+<strong>European Review of Agricultural Economics</strong>, 48(3), 598–623. [<a href="pdf/wp/wp2013-23.pdf">Working paper</a>]
+<details>
+<summary>
+Abstract (working paper version)
+</summary>
+Protectionist instruments such as tariffs can distort the prices of traded goods. This paper explores the impact of specific (per-unit) duties on patterns of agricultural trade. Specific duties may encourage countries to export higher priced products, leading to an “Alchian-Allen effect” on unit values. Their restrictive effect on trade values is smaller for developed compared to developing countries. It can be explained by the specialization of these countries on low-priced products and by the low level of quality differentiation among their exports. Our results highlight the discriminating nature of specific duties for low-income countries.
+</details>
+<a href="https://doi.org/10.1007/s10290-019-00346-1"><strong>Competing Liberalizations: Tariffs and Trade in the Twenty-First Century</strong></a><br>
+Bureau J.C., <u>Guimbard H.</u> and Jean S. (2019)<br>
+<strong>Review of World Economics</strong>, 155(4), 707–753. [<a href="pdf/wp/wp2016-12.pdf">Working paper</a>]
+<details>
+<summary>
+Abstract (working paper version)
+</summary>
+This paper proposes a unique overview of trade policies trends since the launch of the Doha Round, based on detailed data on tariffs and trade covering 130 countries. We show that regionalism has delivered limited effective liberalization so far, leading to only a 0.3 percentage point (p.p.) cut in the worldwide average applied tariff duty between 2001 and 2013. WTO commitments (1.0 p.p. average cut) and unilateral liberalizations on a most-favored-nation (MFN) basis (1.3 p.p.) mattered far more on average, with more uneven consequences. As a result, we reckon that trade policy changes between 2001 and 2013 more than halved the worldwide welfare gains to be expected from the tariff-cutting provisions of the hypothetical Doha Agreement. If all ongoing RTA negotiations were concluded, expected gains would fall to one-third of their 2001 level.
+</details>
+<a href="https://doi.org/10.1177/0973801018812524"><strong>Analysis of the Role of Tariff Concessions in East Asia</strong></a><br>
+Kawasaki K., <u>Guimbard H.</u>, Narayanan B. and Kuno A. (2019)<br>
+<strong>Margin: The Journal of Applied Economic Research</strong>, 13(2), 141–167.
+<details>
+<summary>
+Abstract
+</summary>
+While many studies focus on the impact of trade agreements, the literature has not focused on the extent of their implementation, in terms of the aspects agreed upon therein. In this article, we identify the past achievements of economic partnership agreements (EPAs) in the East Asian region in terms of tariff removals and suggest room for further economic benefits from trade liberalisation in the region. Second, we incorporate the HS6-level tariff concession dataset, which distinguishes between tariff removals agreed in these EPAs in East Asia but not yet implemented, from existing overall tariffs in 2011, in the Global Trade Analysis Project (GTAP) Database, which only incorporates enforced tariff reductions through the base-year applied tariffs. To analyse future trade integration, we include commitments that are not yet implemented. This allows us to analyse partial versus full enforcement of tariff concession commitments. Our results suggest that taking those commitments into account matters economically in East Asia.
+</details>
+<a href="https://doi.org/10.1093/ajae/aay030"><strong>Nutrition Transition and the Structure of Global Food Demand</strong></a><br>
+Gouel C. and <u>Guimbard H.</u> (2019)<br>
+<strong>American Journal of Agricultural Economics</strong>, 101(2), 383–403. [<a href="pdf/wp/wp2017-05.pdf">Working paper</a>, Brief (<a href="pdf/lettre/let377.pdf">fr</a>)]
+<details>
+<summary>
+Abstract
+</summary>
+Estimating future demand for food is a critical aspect of global food security analyses. The process linking dietary changes to wealth is known as the nutrition transition and presents well-identified features that help to predict consumption changes in poor countries. This study proposes to represent the nutrition transition with a nonhomothetic, flexible-in-income demand system. The resulting model is estimated statistically based on cross-sectional information from FAOSTAT. The model captures the main features of the nutrition transition: rise in demand for calories associated with income growth; diversification of diets away from starchy staples; and a large increase in caloric demand for animal-based products, fats, and sweeteners. The estimated model is used to project food demand between 2010 and 2050 based on a set of plausible futures (trend projections and Shared Socioeconomic Pathways scenarios). The main results of these projections are: (a) global food demand will increase by 47%, less than half the growth in the previous four decades; (b) this growth will be attributable mainly to lower-middle-income and low-income countries; (c) the structure of global food demand will change over the period, with a doubling of demand for animal-based calories and a much smaller 19% increase in demand for starchy staples; and (d) the analysis of a range of population and income projections reveals important uncertainties: depending on the scenario, the projected increases in demand for animal-based and vegetal-based calories range from 74% to 114%, and from 20% to 42%, respectively.
+</details>
+<a href="https://doi.org/10.1111/1477-9552.12281"><strong>Agricultural Trade Liberalisation in the 21st Century: Has It Done the Business?</strong></a><br>
+Bureau J.C., <u>Guimbard H.</u> and Jean S. (2019)<br>
+<strong>Journal of Agricultural Economics</strong>, 70(1), 3–25. Awarded the European Association of Agricultural Economists’ <em>Quality of Policy Contribution Award in honor of Giovanni Anania</em> (2020). [<a href="pdf/wp/wp2017-11.pdf">Working paper</a>]
+<details>
+<summary>
+Abstract
+</summary>
+Based on a novel, detailed, time-consistent tariff database taking account of import protection developments in the agricultural sector since 2001, we propose a statistical decomposition of the changes in the various types of tariffs. The results show that the multilateral system has played a limited role in trade liberalisation over the period. Many countries have continued to apply much lower tariffs on agricultural products than their WTO ceilings. Moreover, there has been substantial unilateral dismantling of tariffs over the period, so that much of the liberalisation took place outside WTO and regional agreements. The number of regional trade agreements has surged, but their impact on applied agricultural tariffs has been limited. Finally, we investigate the tariffs, trade and production implications for food and agricultural products of two extreme scenarios in the future development of trade negotiations: an ambitious surge of regional agreements and a trade war within the WTO context.
+</details>
+<a href="https://academic.oup.com/jae/article/26/2/223/2660401"><strong>Mega-Deals: What Consequences for Sub-Saharan Africa?</strong></a><br>
+<u>Guimbard H.</u> and Le Goff M. (2017)<br>
+<strong>Journal of African Economies</strong>, 26(2), 223–255. [<a href="pdf/wp/wp2014-28.pdf">Working paper</a>]
+<details>
+<summary>
+Abstract (working paper version)
+</summary>
+The sub-Saharan African (SSA) countries are excluded from the mega-deals (EU-USA, EU-Japan, China-Japan-Korea…) under negotiations: they might however undergo important economic impacts, as their exports remain dependant from those large markets. Using a dynamic Computable General Equilibrium Model (CGEM), this paper finds that mega-deals would have a negative impact on the welfare of SSA countries. Regional integration (the “Tripartite” FTA, a potential trade agreement gathering 26 African countries) in Africa might limit these losses but cannot overcome them. A continental RTA involving all SSA countries would slightly counterbalance the negative impact of the Mega deals. We also show that openness of African countries towards Asia could be a potential solution to avoid trade diversion.
+</details>
+<a href="https://www.sciencedirect.com/science/article/pii/S0140988315003436"><strong>Border Carbon Adjustment and Trade Retaliation: What Would Be the Cost for the European Union?</strong></a><br>
+Fouré J., <u>Guimbard H.</u> and Monjon S. (2016)<br>
+<strong>Energy Economics</strong>, 54(C), 349–362. [<a href="pdf/wp/wp2013-34.pdf">Working paper</a>, Brief (<a href="pdf/lettre/let332.pdf">fr</a>)]
+<details>
+<summary>
+Abstract (working paper version)
+</summary>
+Unilateral climate policy, such as carbon pricing, represents an additional cost to the economy, especially to energy-intensive industrial sectors, as well as those exposed to international competition. A border carbon adjustment (BCA) is often presented as an attractive policy option for countries that want to go ahead without waiting for a global climate agreement. We used the computable general equilibrium model MIRAGE-e to simulate the impact of the introduction of a BCA on imports of energy intensive products in EU and EFTA countries and to evaluate the export losses their main trade partners would suffer. Given that a BCA is a trade measure, it would certainly lead to disputes at the World Trade Organization (WTO). If the BCA is considered illegal, the losses suffered by some partners may justify retaliation, as authorized by a WTO dispute settlement. The overall aggregated impacts of these measures would be negative but marginal, meaning that neither the BCA nor trade retaliation would have a marked impact on consumers’ real income or GDP, while prohibitive retaliatory tariffs are more likely to target sensitive products in the EU. A BCA would ultimately be a signal of the EU’s willingness to maintain an ambitious climate policy.
+</details>
+<a href="https://doi.org/10.1016/S2110-7017(13)60046-3"><strong>MAcMap-HS6 2007, an Exhaustive and Consistent Measure of Applied Protection in 2007</strong></a><br>
+<u>Guimbard H.</u>, Jean S., Mimouni M. and Pichot X. (2012)<br>
+<strong>International Economics</strong>, 130, 99–122. [<a href="pdf/wp/wp2012-10.pdf">Working paper</a>, <a href="./data.html#macmap-hs6">Database</a>]
+<details>
+<summary>
+Abstract (working paper version)
+</summary>
+The third version of the MAcMap-HS6 database, built as a result of a joint effort of CEPII and ITC (International Trade Centre, Geneva), based on ITC’s MAcMap raw data, proposes an exhaustive and consistent measure of applied, preferential tariff protection in 2007. The methodology, similar to the one used for previous versions, relies on reference groups of countries to limit the endogeneity bias faced when computing ad valorem equivalents of tariff protection, and when computing averages at aggregate levels. The world average applied protection level in 2007 is estimated to be 4.4%. Compared to 2004, this is a decline by nearly 0.7 percentage point, mainly due to unilateral liberalizations and to new preferential trade agreements. The decline in the ad valorem equivalent of specific tariffs of some agricultural products, linked to the surge in world prices, lowers the average protection. In the opposite way, the increasing share of developing countries, where protection is higher, tend to raise the world average.
+</details>
+<a href="pdf/wp/wp2008-31.pdf"><strong>Vietnam’s Accession to the WTO: Ex-Post Evaluation in a Dynamic Perspective</strong></a><br>
+<u>Guimbard H.</u> and Valin H. (2009)<br>
+<strong>International Economics</strong>, 118, 13–42.
+<details>
+<summary>
+Abstract (working paper version)
+</summary>
+Vietnam’s accession to the World Trade Organisation (WTO) on January 11, 2007 has represented the outcome of decades of efforts to modernise its economy. In this paper, we propose a new general equilibrium assessment of Vietnam’s accession to WTO using a dynamic approach and benefiting from the ex-post perspective offered one year after the membership acceptation. We rely on a dynamic global model incorporating duty-drawbacks and taking into account tariff changes at the HS6 level. A particular attention is paid on the sensitivity to dynamics assumptions and labour market closure. Our results show that gains for Vietnam linked to WTO accession are positive for trade in merchandises, but highly dependent on the evolution of textile and apparel sectors, whose exports were boosted by the commitments.
+</details>
+</section>
+<section id="book-chapters" class="level2">
+<h2 class="anchored" data-anchor-id="book-chapters">Book chapters</h2>
+<p><a href="https://shs.cairn.info/l-economie-mondiale-2027--9782348094675-page-39?lang=fr"><strong>Le commerce international résiste au tournant protectionniste de Donald Trump</strong></a><br>
+<u>Guimbard H.</u>, Vicard V. and Wibaux P. (2026)<br>
+in IFE-CEPII (ed.) <em>L’économie mondiale 2027</em> (pp.&nbsp;39–52). Paris: La Découverte (in French).</p>
+<p><strong>Second Estimations of the Effects of Reciprocal Tariffs</strong><br>
+Bouët A., <u>Guimbard H.</u>, Mitaritonna C., de Vaulchier B. and Zheng Y. (2025)<br>
+in <em>The Economic Consequences of the Second Trump Administration: A Preliminary Assessment.</em> CEPR Press.</p>
+<p><a href="pdf/chapters/em2024-04.pdf"><strong>Environnement et sécurité nationale : un tournant pour les politiques commerciales</strong></a><br>
+Emlinger C., <u>Guimbard H.</u> and Lefebvre K. (2023)<br>
+in CEPII (ed.) <em>L’économie mondiale 2024</em> (pp.&nbsp;59–72). Paris: La Découverte (in French).</p>
+<p><a href="pdf/chapters/carnets_graphiques_2018_guimbard.pdf"><strong>Droits de douane. Une baisse considérable</strong></a> and <a href="pdf/chapters/carnets_graphiques_2018_guimbard.pdf"><strong>OMC. À la recherche d’un nouveau souffle</strong></a><br>
+<u>Guimbard H.</u> (2018)<br>
+in CEPII (ed.) <em>Carnets graphiques</em> (pp.&nbsp;44–47). Paris: CEPII (in French).</p>
+<p><a href="https://doi.org/10.1142/9789813226487_0007"><strong>Tariff Policies and the Progress Toward Open Markets for Agricultural Products</strong></a><br>
+Bureau J.C., <u>Guimbard H.</u> and Jean S. (2017)<br>
+in <em>Handbook of International Food and Agricultural Policies.</em> Volume III: <em>International Trade Rules for Food and Agricultural Products.</em> World Scientific.</p>
+<p><strong>MAcMap-HS6 2007, an Exhaustive and Consistent Measure of Applied Protection in 2007</strong><br>
+<u>Guimbard H.</u>, Jean S., Mimouni M. and Pichot X. (2012)<br>
+in Narayanan B. and Walmsley T. (ed.) <em>GTAP 8 Data Base Documentation.</em> Chapter 10.D. Center for Global Trade Analysis, Purdue University.</p>
+</section>
+<section id="older-working-papers" class="level2">
+<h2 class="anchored" data-anchor-id="older-working-papers">Older working papers</h2>
+<a href="pdf/wp/wp2012-08.pdf"><strong>A Foreign Direct Investment Database for Global CGE Models</strong></a><br>
+Gouel C., <u>Guimbard H.</u> and Laborde D. (2012)<br>
+<strong>CEPII Working Paper</strong>, N°2012-08. [<a href="./data.html#fdimap">Database</a>]
+<details>
+<summary>
+Abstract
+</summary>
+We describe the methodology used to construct a global database of foreign direct investments in three dimensions (investor country, host country and sector) for 2004. Based on Eurostat data, we estimate theoretical investments for all countries. Then we constrain our estimates subject to existing data with lower dimensions (1 or 2) during the balancing of the matrix, using a quadratic optimization. This database is intended for use for CGE modeling studies.
+</details>
+<p><a href="https://www.gov.uk/government/publications/completing-the-single-market-economic-consequences-for-the-uk-and-the-eu"><strong>The Economic Consequences for the UK and the EU of Completing the Single Market</strong></a><br>
+Aussilloux V., Emlinger C., Fontagné L. and <u>Guimbard H.</u> (2011)<br>
+<strong>BIS Economics Paper</strong>, No.&nbsp;11.</p>
+<a href="pdf/wp/wp2009-22.pdf"><strong>A Picture of Tariff Protection Across the World in 2004: MAcMap-HS6, Version 2</strong></a><br>
+<u>Guimbard H.</u>, Laborde D. and Mitaritonna C. (2009)<br>
+<strong>CEPII Working Paper</strong>, N°2009-22.
+<details>
+<summary>
+Abstract
+</summary>
+MAcMap-HS6v2 is a comprehensive database providing detailed protection data at the 6 digit level of the harmonized system (HS6), i.e.&nbsp;more than 5000 products, for the year 2004. It includes ad valorem equivalents on MFN tariffs for 169 importing countries, as well as bilateral applied protection, together with preferential provisions for 220 partners. Specific and compound tariffs and tariff rate quotas data are also provided, at the same level of detail. In this paper we present the methodology used for building this new database, paying attention to the consequences from such choices. We then provide evidence on the world applied protection in 2004. Finally we investigate variations in tariffs occurred between 2001 and 2004.
+</details>
+<p><a href="pdf/wp/wp2006-08.pdf"><strong>Base de données CHELEM-BAL du CEPII</strong></a><br>
+<u>Guimbard H.</u> and Ünal-Kesenci D. (2006)<br>
+<strong>CEPII Working Paper</strong>, N°2006-08 (in French).</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("^(?:https://hguimbard\.github\.io|file:)");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

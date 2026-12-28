@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Blog Posts – Houssein Guimbard</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a6008815cabafc66f298d8e55951ba5e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-8b348f4b4b74a528bf910da1e8c5139e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-a6008815cabafc66f298d8e55951ba5e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-date','listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="alternate" type="application/rss+xml" title="Houssein Guimbard's blog posts" href="blog.xml" data-external="1"><meta property="og:title" content="Blog Posts – Houssein Guimbard">
+<meta property="og:description" content="French version">
+<meta property="og:image" content="https://hguimbard.github.io/posts/2026-12-15-critical-raw-materials-eu-trade-agreements/fig-regimes.png">
+<meta property="og:site_name" content="Houssein Guimbard">
+<meta property="og:image:height" content="960">
+<meta property="og:image:width" content="1560">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Houssein Guimbard</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./policy.html"> 
+<span class="menu-text">Policy papers</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./blog.html" aria-current="page"> 
+<span class="menu-text">Blog Posts</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./data.html"> 
+<span class="menu-text">Data</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(25)</span></div><div class="category" data-category="QWdyaWN1bHR1cmU=">Agriculture <span class="quarto-category-count">(6)</span></div><div class="category" data-category="QXNpYS1QYWNpZmlj">Asia-Pacific <span class="quarto-category-count">(7)</span></div><div class="category" data-category="QnJleGl0">Brexit <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Q0VQSUklMjBibG9n">CEPII blog <span class="quarto-category-count">(20)</span></div><div class="category" data-category="RGV2ZWxvcGluZyUyMGNvdW50cmllcw==">Developing countries <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RXVyb3BlYW4lMjBVbmlvbg==">European Union <span class="quarto-category-count">(14)</span></div><div class="category" data-category="SUZFJTIwYmxvZw==">IFE blog <span class="quarto-category-count">(4)</span></div><div class="category" data-category="SUZFJTIwRWNvR3JhcGg=">IFE EcoGraph <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VHJhZGUlMjBhZ3JlZW1lbnRz">Trade agreements <span class="quarto-category-count">(9)</span></div><div class="category" data-category="VHJhZGUlMjBwb2xpY3k=">Trade policy <span class="quarto-category-count">(12)</span></div><div class="category" data-category="VW5pdGVkJTIwU3RhdGVz">United States <span class="quarto-category-count">(12)</span></div></div></div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Blog Posts</h1>
+<p class="subtitle lead"><a href="./blog_fr.html">French version</a></p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>My posts published on the <a href="https://ife.eco/ofce/blog2024/en/">IFE blog</a> (hosted by OFCE) and on the <a href="https://www.cepii.fr/BLOG/bi/contributeur.asp?auteur=Houssein%20Guimbard">CEPII blog</a>. Posts originally written in French are given in English translation. All posts are also available in <a href="./blog_fr.html">French</a>.</p>
+
+
+
+
+<div class="quarto-listing quarto-listing-container-default" id="listing-listing">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-left" data-index="0" data-categories="SUZFJTIwYmxvZyUyQ1RyYWRlJTIwYWdyZWVtZW50cyUyQ0V1cm9wZWFuJTIwVW5pb24=" data-listing-date-sort="1797289200000" data-listing-file-modified-sort="1798464183181" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2143">
+<div class="thumbnail"><a href="./posts/2026-12-15-critical-raw-materials-eu-trade-agreements/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2026-12-15-critical-raw-materials-eu-trade-agreements/fig-regimes.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2026-12-15-critical-raw-materials-eu-trade-agreements/index.html" class="no-external">Critical raw materials: what are the EU’s trade agreements for?</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('SUZFJTIwYmxvZw=='); return false;">IFE blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBhZ3JlZW1lbnRz'); return false;">Trade agreements</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2026-12-15-critical-raw-materials-eu-trade-agreements/index.html" class="no-external">
+<p>The European Union increasingly justifies its trade agreements by the security of its supply of critical raw materials. Yet its tariffs on these products are low, often zero, so tariff preferences have little to offer. The value of these agreements lies elsewhere, on the side of exporting countries: export duties and restrictions, monopolies, dual pricing. On this front, the commitments obtained vary widely from one agreement to the next.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2026-12-15-critical-raw-materials-eu-trade-agreements/index.html" class="no-external">
+<div class="listing-date">
+December 15, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="1" data-categories="SUZFJTIwYmxvZyUyQ1RyYWRlJTIwYWdyZWVtZW50cyUyQ0V1cm9wZWFuJTIwVW5pb24lMkNBc2lhLVBhY2lmaWM=" data-listing-date-sort="1796079600000" data-listing-file-modified-sort="1798494015666" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1634">
+<div class="thumbnail"><a href="./posts/2026-12-01-eu-indonesia-agreement/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2026-12-01-eu-indonesia-agreement/listing.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2026-12-01-eu-indonesia-agreement/index.html" class="no-external">EU–Indonesia agreement: Europe gains a market, Indonesia saves its preferences</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('SUZFJTIwYmxvZw=='); return false;">IFE blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBhZ3JlZW1lbnRz'); return false;">Trade agreements</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXNpYS1QYWNpZmlj'); return false;">Asia-Pacific</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2026-12-01-eu-indonesia-agreement/index.html" class="no-external">
+<p>Signed on 21 November 2026, the agreement between the European Union and Indonesia will remove almost all tariffs between the two partners. For the EU, the main stake is access to the Indonesian market: its goods pay 9.0% in duties on average there, and up to 50% for cars. The EU also hopes to secure its supply of raw materials, nickel first, but the agreement leaves Indonesia most of its export restrictions. For Indonesia, which loses the preferences of the EU’s Generalised Scheme of Preferences (GSP) on 1 January 2027, the agreement above all avoids a return to the standard regime: its exports to the EU currently face an average tariff of 2.6%, which would rise to 4.1% without the GSP.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2026-12-01-eu-indonesia-agreement/index.html" class="no-external">
+<div class="listing-date">
+December 1, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="2" data-categories="SUZFJTIwYmxvZyUyQ1RyYWRlJTIwcG9saWN5JTJDVW5pdGVkJTIwU3RhdGVzJTJDRGV2ZWxvcGluZyUyMGNvdW50cmllcw==" data-listing-date-sort="1794178800000" data-listing-file-modified-sort="1798464183142" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1287">
+<div class="thumbnail"><a href="./posts/2026-11-09-us-tariffs-end-of-industrial-free-trade/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2026-11-09-us-tariffs-end-of-industrial-free-trade/fig-dvt.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2026-11-09-us-tariffs-end-of-industrial-free-trade/index.html" class="no-external">U.S. tariffs: the end of industrial free trade for rich countries, no windfall for the South</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('SUZFJTIwYmxvZw=='); return false;">IFE blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBwb2xpY3k='); return false;">Trade policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VW5pdGVkJTIwU3RhdGVz'); return false;">United States</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RGV2ZWxvcGluZyUyMGNvdW50cmllcw=='); return false;">Developing countries</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2026-11-09-us-tariffs-end-of-industrial-free-trade/index.html" class="no-external">
+<p>At the end of September 2026, developed countries have lost the near free trade their industrial products enjoyed in the United States. But developing countries remain the most heavily taxed, and the current structure of U.S. tariffs penalizes above all their industrial exports, those that depend most on the U.S. market.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2026-11-09-us-tariffs-end-of-industrial-free-trade/index.html" class="no-external">
+<div class="listing-date">
+November 9, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="3" data-categories="SUZFJTIwYmxvZyUyQ0FncmljdWx0dXJlJTJDVW5pdGVkJTIwU3RhdGVz" data-listing-date-sort="1793142000000" data-listing-file-modified-sort="1798464183122" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1654">
+<div class="thumbnail"><a href="./posts/2026-10-28-us-largest-agricultural-importer/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2026-10-28-us-largest-agricultural-importer/fig-agri.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2026-10-28-us-largest-agricultural-importer/index.html" class="no-external">The world’s largest agricultural importer: the United States spares its plate, but not all of it</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('SUZFJTIwYmxvZw=='); return false;">IFE blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QWdyaWN1bHR1cmU='); return false;">Agriculture</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VW5pdGVkJTIwU3RhdGVz'); return false;">United States</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2026-10-28-us-largest-agricultural-importer/index.html" class="no-external">
+<p>Coffee and cocoa spared, meat, fish and beverages taxed: U.S. agricultural protection picks and chooses. At the end of September 2026, the average tariff on agricultural products stands at 12.7%. That is twice its January 2025 level, but well below the rate on other products. In agriculture, most of the rise in protection comes from a new Section 301, targeting 60 countries.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2026-10-28-us-largest-agricultural-importer/index.html" class="no-external">
+<div class="listing-date">
+October 28, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="4" data-categories="SUZFJTIwRWNvR3JhcGglMkNUcmFkZSUyMHBvbGljeSUyQ1VuaXRlZCUyMFN0YXRlcw==" data-listing-date-sort="1790719200000" data-listing-file-modified-sort="1798464183102" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="220">
+<div class="thumbnail"><a href="./posts/2026-09-30-trump-tariff-wall-new-bricks-same-height/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2026-09-30-trump-tariff-wall-new-bricks-same-height/fig-ecograph.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2026-09-30-trump-tariff-wall-new-bricks-same-height/index.html" class="no-external">Donald Trump’s tariff wall changes bricks, not height</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('SUZFJTIwRWNvR3JhcGg='); return false;">IFE EcoGraph</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBwb2xpY3k='); return false;">Trade policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VW5pdGVkJTIwU3RhdGVz'); return false;">United States</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2026-09-30-trump-tariff-wall-new-bricks-same-height/index.html" class="no-external">
+<p>Summer 2026 rebuilt the U.S. tariff wall without changing its height: 0.4 point gained since the temporary balance-of-payments surcharge expired.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2026-09-30-trump-tariff-wall-new-bricks-same-height/index.html" class="no-external">
+<div class="listing-date">
+September 30, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="5" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBwb2xpY3klMkNVbml0ZWQlMjBTdGF0ZXM=" data-listing-date-sort="1784757600000" data-listing-file-modified-sort="1798464183092" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="877">
+<div class="thumbnail"><a href="./posts/2026-07-23-trump-tariff-wall-brick-by-brick/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2026-07-23-trump-tariff-wall-brick-by-brick/fig-1-en.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2026-07-23-trump-tariff-wall-brick-by-brick/index.html" class="no-external">Donald Trump’s tariff wall, brick by brick</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBwb2xpY3k='); return false;">Trade policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VW5pdGVkJTIwU3RhdGVz'); return false;">United States</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2026-07-23-trump-tariff-wall-brick-by-brick/index.html" class="no-external">
+<p>Since Donald Trump returned to the U.S. presidency, tariffs have become a major tool of economic policy. The legal bases of these new tariffs have changed; some were even struck down by the Supreme Court. Beyond the ups and downs, where do we stand today? What is the true final increase in tariffs on imports into the United States?</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2026-07-23-trump-tariff-wall-brick-by-brick/index.html" class="no-external">
+<div class="listing-date">
+July 23, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="6" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBhZ3JlZW1lbnRzJTJDRXVyb3BlYW4lMjBVbmlvbiUyQ0FzaWEtUGFjaWZpYw==" data-listing-date-sort="1770246000000" data-listing-file-modified-sort="1798464183071" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="187">
+<div class="thumbnail"><a href="./posts/2026-02-05-india-eu-fta-new-market-opportunities/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2026-02-05-india-eu-fta-new-market-opportunities/fig-1.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2026-02-05-india-eu-fta-new-market-opportunities/index.html" class="no-external">Indo-European Free Trade Agreement: New Market Opportunities for European Products</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBhZ3JlZW1lbnRz'); return false;">Trade agreements</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXNpYS1QYWNpZmlj'); return false;">Asia-Pacific</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2026-02-05-india-eu-fta-new-market-opportunities/index.html" class="no-external">
+<p>Tariffs are at the core of the trade agreement concluded between the European Union (EU) and India at the end of January. The agreement offers European exporters a tangible opportunity to strengthen their presence in this vast market.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2026-02-05-india-eu-fta-new-market-opportunities/index.html" class="no-external">
+<div class="listing-date">
+February 5, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="7" data-categories="Q0VQSUklMjBibG9nJTJDQWdyaWN1bHR1cmUlMkNFdXJvcGVhbiUyMFVuaW9uJTJDVHJhZGUlMjBhZ3JlZW1lbnRz" data-listing-date-sort="1756677600000" data-listing-file-modified-sort="1798464183056" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="161">
+<div class="thumbnail"><a href="./posts/2025-09-01-european-agri-food-sectoral-contrasts/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2025-09-01-european-agri-food-sectoral-contrasts/fig-1.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2025-09-01-european-agri-food-sectoral-contrasts/index.html" class="no-external">European agri-food: sectoral contrasts in the face of trade liberalization</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QWdyaWN1bHR1cmU='); return false;">Agriculture</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBhZ3JlZW1lbnRz'); return false;">Trade agreements</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2025-09-01-european-agri-food-sectoral-contrasts/index.html" class="no-external">
+<p>In discussions surrounding international trade agreements, European agriculture is often portrayed as a homogeneous sector, unable to compete on the global stage. This oversimplified perception fuels ongoing debates over market liberalization, foreign competition, and the safeguarding of domestic industries.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2025-09-01-european-agri-food-sectoral-contrasts/index.html" class="no-external">
+<div class="listing-date">
+September 1, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="8" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBwb2xpY3klMkNVbml0ZWQlMjBTdGF0ZXM=" data-listing-date-sort="1754344800000" data-listing-file-modified-sort="1798464183048" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1179">
+<div class="thumbnail"><a href="./posts/2025-08-05-will-trump-apply-tariffs-july-9/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2025-08-05-will-trump-apply-tariffs-july-9/fig-1.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2025-08-05-will-trump-apply-tariffs-july-9/index.html" class="no-external">Will Donald Trump apply the tariffs on July 9?</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBwb2xpY3k='); return false;">Trade policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VW5pdGVkJTIwU3RhdGVz'); return false;">United States</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2025-08-05-will-trump-apply-tariffs-july-9/index.html" class="no-external">
+<p>On July 9, Donald Trump has to decide whether the tariffs announced on “Liberation Day”, April 2, 2025, and paused a week later, will finally be applied. An opportunity to take stock of the rise of U.S. protectionism since Donald Trump returned to power. What final tariff: 5%? 16%? 25%?</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2025-08-05-will-trump-apply-tariffs-july-9/index.html" class="no-external">
+<div class="listing-date">
+August 5, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="9" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBwb2xpY3klMkNVbml0ZWQlMjBTdGF0ZXM=" data-listing-date-sort="1752703200000" data-listing-file-modified-sort="1798464183027" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="187">
+<div class="thumbnail"><a href="./posts/2025-07-17-rise-us-protectionism-trade-chaos/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2025-07-17-rise-us-protectionism-trade-chaos/fig-1.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2025-07-17-rise-us-protectionism-trade-chaos/index.html" class="no-external">Rise in American Protectionism: A Certainty Amid Trade Chaos</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBwb2xpY3k='); return false;">Trade policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VW5pdGVkJTIwU3RhdGVz'); return false;">United States</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2025-07-17-rise-us-protectionism-trade-chaos/index.html" class="no-external">
+<p>Regardless of future US decisions, a return to the preexisting global trade order seems unlikely: trade with the United States is bound to become more expensive and more difficult.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2025-07-17-rise-us-protectionism-trade-chaos/index.html" class="no-external">
+<div class="listing-date">
+July 17, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="10" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBwb2xpY3klMkNVbml0ZWQlMjBTdGF0ZXMlMkNFdXJvcGVhbiUyMFVuaW9u" data-listing-date-sort="1751320800000" data-listing-file-modified-sort="1798464183016" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="206">
+<div class="thumbnail"><a href="./posts/2025-07-01-transatlantic-negotiation-positive-negative-lists/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2025-07-01-transatlantic-negotiation-positive-negative-lists/fig-1.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2025-07-01-transatlantic-negotiation-positive-negative-lists/index.html" class="no-external">Transatlantic Tariff Negotiation: “Positive versus Negative” List Strategy for the European Union</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBwb2xpY3k='); return false;">Trade policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VW5pdGVkJTIwU3RhdGVz'); return false;">United States</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2025-07-01-transatlantic-negotiation-positive-negative-lists/index.html" class="no-external">
+<p>How can Europe identify the threat of trade retaliation that allows it to establish the strongest negotiating position in dealing with the United States in merchandise trade alone?</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2025-07-01-transatlantic-negotiation-positive-negative-lists/index.html" class="no-external">
+<div class="listing-date">
+July 1, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="11" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBwb2xpY3klMkNVbml0ZWQlMjBTdGF0ZXM=" data-listing-date-sort="1744063200000" data-listing-file-modified-sort="1798464183004" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="260">
+<div class="thumbnail"><a href="./posts/2025-04-08-liberation-day-every-nation-own-tariff/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2025-04-08-liberation-day-every-nation-own-tariff/fig-1.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2025-04-08-liberation-day-every-nation-own-tariff/index.html" class="no-external">The Liberation Day: Every Nation Gets Its Own Tariff</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBwb2xpY3k='); return false;">Trade policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VW5pdGVkJTIwU3RhdGVz'); return false;">United States</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2025-04-08-liberation-day-every-nation-own-tariff/index.html" class="no-external">
+<p>Since taking office, Donald Trump has fully embraced his ‘tariff mania,’ imposing higher taxes on certain countries and products, even going so far as to introduce reciprocal tariffs. This has led to a wide range of import duties on the U.S. market.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2025-04-08-liberation-day-every-nation-own-tariff/index.html" class="no-external">
+<div class="listing-date">
+April 8, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="12" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBwb2xpY3klMkNVbml0ZWQlMjBTdGF0ZXMlMkNFdXJvcGVhbiUyMFVuaW9u" data-listing-date-sort="1742338800000" data-listing-file-modified-sort="1798464182990" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="241">
+<div class="thumbnail"><a href="./posts/2025-03-19-tariff-protection-by-industry-transatlantic/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2025-03-19-tariff-protection-by-industry-transatlantic/fig-1.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2025-03-19-tariff-protection-by-industry-transatlantic/index.html" class="no-external">Tariff Protection by Industry Group: A Transatlantic Comparison</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBwb2xpY3k='); return false;">Trade policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VW5pdGVkJTIwU3RhdGVz'); return false;">United States</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2025-03-19-tariff-protection-by-industry-transatlantic/index.html" class="no-external">
+<p>On average, the United States and the European Union (EU) apply relatively low tariffs. How do the levels vary by industry group ?</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2025-03-19-tariff-protection-by-industry-transatlantic/index.html" class="no-external">
+<div class="listing-date">
+March 19, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="13" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBwb2xpY3klMkNVbml0ZWQlMjBTdGF0ZXM=" data-listing-date-sort="1739142000000" data-listing-file-modified-sort="1798464182977" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1160">
+<div class="thumbnail"><a href="./posts/2025-02-10-tariffs-are-coming-trump-ii/index.html" class="no-external">
+
+<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2025-02-10-tariffs-are-coming-trump-ii/index.html" class="no-external">“Tariffs Are Coming”: Tariff Threats and Power Plays under Trump II</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBwb2xpY3k='); return false;">Trade policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VW5pdGVkJTIwU3RhdGVz'); return false;">United States</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2025-02-10-tariffs-are-coming-trump-ii/index.html" class="no-external">
+<p>Trump’s second presidency is living in Game of Thrones time. A cold winter wind is blowing, laden with tariffs, threats and blackmail. The strategy: closing the domestic market to extract concessions. Probably a short-term victory. In the long run, a risk that the European Union and China turn away and sail to other waters.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2025-02-10-tariffs-are-coming-trump-ii/index.html" class="no-external">
+<div class="listing-date">
+February 10, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="14" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBhZ3JlZW1lbnRzJTJDQXNpYS1QYWNpZmljJTJDVW5pdGVkJTIwU3RhdGVz" data-listing-date-sort="1605826800000" data-listing-file-modified-sort="1798464182961" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="736">
+<div class="thumbnail"><a href="./posts/2020-11-20-rcep-asian-integration-challenges-us/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2020-11-20-rcep-asian-integration-challenges-us/listing.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2020-11-20-rcep-asian-integration-challenges-us/index.html" class="no-external">RCEP: Trade Integration in Asia Challenges U.S. Ambitions</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBhZ3JlZW1lbnRz'); return false;">Trade agreements</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXNpYS1QYWNpZmlj'); return false;">Asia-Pacific</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VW5pdGVkJTIwU3RhdGVz'); return false;">United States</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2020-11-20-rcep-asian-integration-challenges-us/index.html" class="no-external">
+<p>Fifteen East Asian countries have just signed the world’s largest trade agreement. It is not ambitious and will not upend the reality of world trade, but it cements the region’s trade integration and challenges the ambitions the United States displays there. First published in The Conversation on November 19, 2020.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2020-11-20-rcep-asian-integration-challenges-us/index.html" class="no-external">
+<div class="listing-date">
+November 20, 2020
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="15" data-categories="Q0VQSUklMjBibG9nJTJDQnJleGl0JTJDQWdyaWN1bHR1cmUlMkNFdXJvcGVhbiUyMFVuaW9u" data-listing-date-sort="1515970800000" data-listing-file-modified-sort="1798464182945" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1096">
+<div class="thumbnail"><a href="./posts/2018-01-15-brexit-trade-record-agriculture/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2018-01-15-brexit-trade-record-agriculture/fig-1.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2018-01-15-brexit-trade-record-agriculture/index.html" class="no-external">The Trade Impact of Brexit on Agriculture: Negative but Uneven</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QnJleGl0'); return false;">Brexit</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QWdyaWN1bHR1cmU='); return false;">Agriculture</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2018-01-15-brexit-trade-record-agriculture/index.html" class="no-external">
+<p>Our simulations of the trade impact of Brexit suggest that Ireland would be the main loser in the EU, for both industrial and agricultural products. For the EU as a whole, red meat and dairy products are the most affected agricultural products.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2018-01-15-brexit-trade-record-agriculture/index.html" class="no-external">
+<div class="listing-date">
+January 15, 2018
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="16" data-categories="Q0VQSUklMjBibG9nJTJDQnJleGl0JTJDQWdyaWN1bHR1cmUlMkNFdXJvcGVhbiUyMFVuaW9u" data-listing-date-sort="1515452400000" data-listing-file-modified-sort="1798464182930" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="841">
+<div class="thumbnail"><a href="./posts/2018-01-09-agriculture-exposed-post-brexit-negotiations/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2018-01-09-agriculture-exposed-post-brexit-negotiations/listing.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2018-01-09-agriculture-exposed-post-brexit-negotiations/index.html" class="no-external">Agriculture, a Highly Exposed Sector in the Negotiation of Post-Brexit Trade Relations</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QnJleGl0'); return false;">Brexit</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QWdyaWN1bHR1cmU='); return false;">Agriculture</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2018-01-09-agriculture-exposed-post-brexit-negotiations/index.html" class="no-external">
+<p>Beyond export volumes (very high for cars and chemicals), the level of potential trade barriers also determines what is at stake for each sector in the Brexit negotiations. By this measure, agricultural products are among the most exposed.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2018-01-09-agriculture-exposed-post-brexit-negotiations/index.html" class="no-external">
+<div class="listing-date">
+January 9, 2018
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="17" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBhZ3JlZW1lbnRzJTJDRXVyb3BlYW4lMjBVbmlvbiUyQ0FzaWEtUGFjaWZpYw==" data-listing-date-sort="1474322400000" data-listing-file-modified-sort="1798464182896" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1295">
+<div class="thumbnail"><a href="./posts/2016-09-20-eu-australia-new-zealand-asymmetric-stakes/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2016-09-20-eu-australia-new-zealand-asymmetric-stakes/listing.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2016-09-20-eu-australia-new-zealand-asymmetric-stakes/index.html" class="no-external">EU-Australia-New Zealand Trade Agreement: Asymmetric Stakes</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBhZ3JlZW1lbnRz'); return false;">Trade agreements</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXNpYS1QYWNpZmlj'); return false;">Asia-Pacific</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2016-09-20-eu-australia-new-zealand-asymmetric-stakes/index.html" class="no-external">
+<p>At the end of 2015, the European Union (EU) launched negotiations with Australia and New Zealand, two of the few WTO members to which it does not grant preferential access to its market. What is at stake for Europe?</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2016-09-20-eu-australia-new-zealand-asymmetric-stakes/index.html" class="no-external">
+<div class="listing-date">
+September 20, 2016
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="18" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBhZ3JlZW1lbnRzJTJDRXVyb3BlYW4lMjBVbmlvbiUyQ0FzaWEtUGFjaWZpYw==" data-listing-date-sort="1474322400000" data-listing-file-modified-sort="1798464182916" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1146">
+<div class="thumbnail"><a href="./posts/2016-09-20-eu-australia-new-zealand-fallback-ttip/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2016-09-20-eu-australia-new-zealand-fallback-ttip/listing.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2016-09-20-eu-australia-new-zealand-fallback-ttip/index.html" class="no-external">EU-Australia-New Zealand Trade Agreement: A Fallback if TTIP Is Not Signed?</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBhZ3JlZW1lbnRz'); return false;">Trade agreements</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXNpYS1QYWNpZmlj'); return false;">Asia-Pacific</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2016-09-20-eu-australia-new-zealand-fallback-ttip/index.html" class="no-external">
+<p>The EU has opened negotiations for a free trade agreement with Australia and New Zealand. This agreement would offset the negative effects that the Trans-Pacific Partnership (TPP), being ratified, could have on Europe.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2016-09-20-eu-australia-new-zealand-fallback-ttip/index.html" class="no-external">
+<div class="listing-date">
+September 20, 2016
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="19" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBhZ3JlZW1lbnRzJTJDQXNpYS1QYWNpZmljJTJDRXVyb3BlYW4lMjBVbmlvbg==" data-listing-date-sort="1445814000000" data-listing-file-modified-sort="1798464182876" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1644">
+<div class="thumbnail"><a href="./posts/2015-10-26-tpp-targeted-consequences-european-exports/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2015-10-26-tpp-targeted-consequences-european-exports/listing.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2015-10-26-tpp-targeted-consequences-european-exports/index.html" class="no-external">The Very Targeted Consequences of the Trans-Pacific Partnership for European Exports</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBhZ3JlZW1lbnRz'); return false;">Trade agreements</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXNpYS1QYWNpZmlj'); return false;">Asia-Pacific</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2015-10-26-tpp-targeted-consequences-european-exports/index.html" class="no-external">
+<p>The impact of the Trans-Pacific Partnership on the EU will be quite marginal at the macroeconomic level. But at the sectoral level, some exports could be affected, notably cars on ASEAN and Oceanian markets, and white meat in Japan.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2015-10-26-tpp-targeted-consequences-european-exports/index.html" class="no-external">
+<div class="listing-date">
+October 26, 2015
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="20" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBhZ3JlZW1lbnRzJTJDQXNpYS1QYWNpZmlj" data-listing-date-sort="1444773600000" data-listing-file-modified-sort="1798464182851" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="8" data-listing-word-count-sort="1577">
+<div class="thumbnail"><a href="./posts/2015-10-14-tpp-liberalising-sensitive-sectors/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2015-10-14-tpp-liberalising-sensitive-sectors/listing.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2015-10-14-tpp-liberalising-sensitive-sectors/index.html" class="no-external">The Trans-Pacific Partnership Will Tackle the Liberalisation of “Sensitive” Sectors</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBhZ3JlZW1lbnRz'); return false;">Trade agreements</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXNpYS1QYWNpZmlj'); return false;">Asia-Pacific</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2015-10-14-tpp-liberalising-sensitive-sectors/index.html" class="no-external">
+<p>One of the objectives of the TPP is to reduce or eliminate tariffs among its members. However, many trade agreements already exist between these countries, and many tariffs are already zero. Even so, eliminating the remaining ones, in potentially sensitive sectors, is ambitious.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2015-10-14-tpp-liberalising-sensitive-sectors/index.html" class="no-external">
+<div class="listing-date">
+October 14, 2015
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="21" data-categories="Q0VQSUklMjBibG9nJTJDQWdyaWN1bHR1cmUlMkNFdXJvcGVhbiUyMFVuaW9u" data-listing-date-sort="1382652000000" data-listing-file-modified-sort="1798464182831" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="636">
+<div class="thumbnail"><a href="./posts/2013-10-25-agricultural-exports-quality-advantage-france/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2013-10-25-agricultural-exports-quality-advantage-france/listing.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2013-10-25-agricultural-exports-quality-advantage-france/index.html" class="no-external">Agricultural Exports: A Quality Advantage for France?</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QWdyaWN1bHR1cmU='); return false;">Agriculture</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2013-10-25-agricultural-exports-quality-advantage-france/index.html" class="no-external">
+<p>Quality differences are obvious for some agricultural products such as wine, less so for others such as mineral water. Yet international trade prices vary significantly across partners for all agricultural products.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2013-10-25-agricultural-exports-quality-advantage-france/index.html" class="no-external">
+<div class="listing-date">
+October 25, 2013
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="22" data-categories="Q0VQSUklMjBibG9nJTJDQWdyaWN1bHR1cmUlMkNUcmFkZSUyMHBvbGljeSUyQ0RldmVsb3BpbmclMjBjb3VudHJpZXM=" data-listing-date-sort="1379282400000" data-listing-file-modified-sort="1798464182814" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="567">
+<div class="thumbnail"><a href="./posts/2013-09-16-tariffs-penalise-low-price-agricultural-exports/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2013-09-16-tariffs-penalise-low-price-agricultural-exports/listing.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2013-09-16-tariffs-penalise-low-price-agricultural-exports/index.html" class="no-external">When Tariff Protection Penalises Low-Price Agricultural Exports</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QWdyaWN1bHR1cmU='); return false;">Agriculture</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBwb2xpY3k='); return false;">Trade policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RGV2ZWxvcGluZyUyMGNvdW50cmllcw=='); return false;">Developing countries</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2013-09-16-tariffs-penalise-low-price-agricultural-exports/index.html" class="no-external">
+<p>Developing countries are specialised in low-price agricultural exports compared with other exporters. This makes them more sensitive to some tariff instruments, such as specific duties (defined per unit of imported product).</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2013-09-16-tariffs-penalise-low-price-agricultural-exports/index.html" class="no-external">
+<div class="listing-date">
+September 16, 2013
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="23" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBwb2xpY3klMkNFdXJvcGVhbiUyMFVuaW9uJTJDVW5pdGVkJTIwU3RhdGVz" data-listing-date-sort="1361401200000" data-listing-file-modified-sort="1798464182800" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="570">
+<div class="thumbnail"><a href="./posts/2013-02-21-tariff-protection-eu-3-us-2/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2013-02-21-tariff-protection-eu-3-us-2/listing.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2013-02-21-tariff-protection-eu-3-us-2/index.html" class="no-external">Tariff Protection: European Union 3 – United States 2</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBwb2xpY3k='); return false;">Trade policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VW5pdGVkJTIwU3RhdGVz'); return false;">United States</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2013-02-21-tariff-protection-eu-3-us-2/index.html" class="no-external">
+<p>Tariffs will be one of the important strands, even if not the main one, of the trade negotiation between the EU and the United States. Beyond the bilateral average (which we estimate at 3.3% and 2.2% respectively), CEPII’s work makes it possible to take stock of them.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2013-02-21-tariff-protection-eu-3-us-2/index.html" class="no-external">
+<div class="listing-date">
+February 21, 2013
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="24" data-categories="Q0VQSUklMjBibG9nJTJDVHJhZGUlMjBwb2xpY3klMkNFdXJvcGVhbiUyMFVuaW9u" data-listing-date-sort="1331506800000" data-listing-file-modified-sort="1798464182783" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="438">
+<div class="thumbnail"><a href="./posts/2012-03-12-tariffs-non-reciprocity/index.html" class="no-external">
+
+<img loading="lazy" src="./posts/2012-03-12-tariffs-non-reciprocity/fig-1.png" class="thumbnail-image">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2012-03-12-tariffs-non-reciprocity/index.html" class="no-external">Tariffs: Non-Reciprocity Is Not Always Where You Think</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q0VQSUklMjBibG9n'); return false;">CEPII blog</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VHJhZGUlMjBwb2xpY3k='); return false;">Trade policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RXVyb3BlYW4lMjBVbmlvbg=='); return false;">European Union</div>
+
+</div>
+<div class="delink listing-description"><a href="./posts/2012-03-12-tariffs-non-reciprocity/index.html" class="no-external">
+<p>Is the border protection faced by European exports equivalent to the protection the European Union applies to the foreign products it imports?</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/2012-03-12-tariffs-non-reciprocity/index.html" class="no-external">
+<div class="listing-date">
+March 12, 2012
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("^(?:https://hguimbard\.github\.io|file:)");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
