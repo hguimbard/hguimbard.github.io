@@ -1,0 +1,13 @@
+bucket,ordre,label_fr,label_en,famille
+t_initial,1,Droit initial (NPF/préférentiel),Initial tariff (MFN/preferential),Socle
+t_s301_china,2,Section 301 Chine (2018-),Section 301 China (2018-),Socle
+t_sanctions,3,"Sanctions : Cuba, Corée du Nord, Russie, Biélorussie","Sanctions: Cuba, North Korea, Russia, Belarus",Socle
+t_s232,4,Section 232 — sécurité nationale,Section 232 — national security,Section 232
+t_fentanyl,5,IEEPA fentanyl (Chine),IEEPA fentanyl (China),IEEPA
+t_usmca,6,"IEEPA ACEUM (Canada, Mexique)","IEEPA USMCA (Canada, Mexico)",IEEPA
+t_deals,7,Accords-cadres,Framework deals,Accords
+t_brazil_india,8,IEEPA Brésil-Inde,IEEPA Brazil-India,IEEPA
+t_s122,9,Section 122 — balance des paiements,Section 122 — balance of payments,Section 122
+t_s338,10,Section 338 (Canada),Section 338 (Canada),Section 338
+t_s301fl,11,Section 301 — travail forcé,Section 301 — forced labour,Section 301
+t_ieepa,12,IEEPA droits réciproques,IEEPA reciprocal tariffs,IEEPA

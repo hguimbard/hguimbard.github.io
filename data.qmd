@@ -1,0 +1,76 @@
+---
+title: Data
+toc: true
+toc-depth: 3
+---
+
+Measuring trade policy precisely is a prerequisite for evaluating it, and more broadly for applied research in international economics. This is why part of my work consists of building and maintaining public databases on tariffs and trade elasticities, designed both for applied general equilibrium modelling and for econometric work. They share a common approach: start from the most detailed level available (the tariff line or the 6-digit product of the Harmonized System), make every instrument comparable through ad valorem equivalents, and aggregate with a method that limits endogeneity biases (reference groups of countries). The databases are freely available for research, most of them on the [CEPII website](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele.asp). Please cite the reference document given for each of them.
+
+They are presented in two groups: [current databases](#current-databases), which I develop and update, and [legacy databases](#legacy-databases), which I contributed to but which are no longer updated. Each entry gives a direct link to the latest file, with its release date.
+
+## Current databases
+
+### U.S. Import Tariffs 2025-2026 {#us-import-tariffs-2025-2026}
+
+[**U.S. Import Tariffs 2025-2026**](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=44) (IFE-CEPII)
+
+The ad valorem equivalent (AVE) of the import tariffs applied by the United States, at the 6-digit product level (HS 2022), by country of origin and by date of entry into force, covering all the tariff measures of the second Trump administration since January 2025: Section 232 (steel, aluminium, autos, copper, timber, trucks, semiconductors, pharmaceuticals...), IEEPA (fentanyl, "Liberation Day" reciprocal tariffs, USMCA border tariffs), Section 122, Section 301 (forced labour...), Section 338 and the framework "deals" (United Kingdom, European Union, Japan, South Korea, Switzerland...).
+
+- **Download:** September 7, 2026 · [usa_tariffs_20260907.zip](https://www.cepii.fr/DATA_DOWNLOAD/usa_tariffs/usa_tariffs_20260907.zip) (CSV and Parquet, with a readme; 175 MB).
+- **Previous release:** none yet.
+- **Coverage:** U.S. imports from all partners, HS6 products, from 1 January 2025 (pre-Trump baseline from MAcMap-HS6 2022) to the release date.
+- **Method:** every measure is coded at the product level from executive orders, proclamations and Federal Register notices, and stacked according to the actual stacking and exclusion rules; retroactive measures are dated at their retroactive effective date.
+- **Licence:** CC BY-NC 4.0.
+- **Reference:** Guimbard H. (2026), "[Trade Policy Shocks under the Second Trump Administration](pdf/wp/wp2026-07.pdf)", CEPII Working Paper 2026-07.
+
+### MAcMap-HS6
+
+[**MAcMap-HS6**](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=12) (Market Access Map, ITC-IFE-CEPII)
+
+A disaggregated, exhaustive and bilateral measure of applied tariff duties, which takes regional agreements and trade preferences exhaustively into account. Specific, compound and mixed tariffs and tariff-rate quotas are converted into ad valorem equivalents, and aggregates are computed with weights based on reference groups of countries. Source data come from the International Trade Centre ([Market Access Map](https://www.macmap.org/), ITC, UNCTAD-WTO).
+
+- **Download:** February 2024 · [Tariffs_2001_2019.zip](https://www.dropbox.com/scl/fi/rfow5essm4b5kt30o0gdx/Tariffs_2001_2019.zip?rlkey=yd3d66fegws2yv58ng0kmlryl&dl=1) (tariffs for 2001-2019, every three years; 2.7 GB). The 2001-2016 years with trade data are in the [replication package](https://data.mendeley.com/datasets/wd52cwgw73/10) of Fontagné, Guimbard and Orefice (2022).
+- **Previous release:** none yet.
+- **Coverage:** public version for 152 importing and 189 exporting countries, at the HS6 level, for 2001, 2004, 2007, 2010, 2013, 2016 and 2019.
+- **Reference:** Guimbard H., Jean S., Mimouni M. and Pichot X. (2012), "[MAcMap-HS6 2007, an Exhaustive and Consistent Measure of Applied Protection in 2007](https://doi.org/10.1016/S2110-7017(13)60046-3)", *International Economics*, 130, 99--122.
+
+### Product Level Trade Elasticities
+
+[**Product Level Trade Elasticities**](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=35) (IFE-CEPII)
+
+Trade elasticities estimated for more than 5,000 products (HS6, revision 2007), from the variation in bilateral applied tariffs across all available country pairs, on a panel of trade and tariffs for 2001--2016. Non-significant or positive HS6 elasticities are replaced by the corresponding HS4 average and flagged.
+
+- **Download:** September 2021 · [ProTEE_0_1.csv](https://www.cepii.fr/DATA_DOWNLOAD/ProTEE/ProTEE_0_1.csv) (version 0.1, CSV; 0.1 MB).
+- **Previous release:** none yet.
+- **Also available on the [project page](https://sites.google.com/view/product-level-trade-elasticity):** point estimates with standard errors, sector-level elasticities (HS4, TiVA, GTAP-10, WIOD, ICIO), elasticities of transport costs to distance, the bilateral trade and tariff data and the source code.
+- **Licence:** Etalab 2.0.
+- **Reference:** Fontagné L., Guimbard H. and Orefice G. (2022), "[Tariff-Based Product-Level Trade Elasticities](https://doi.org/10.1016/j.jinteco.2022.103593)", *Journal of International Economics*, 137.
+
+
+## Legacy databases
+
+These databases are no longer maintained. They remain available as they were last released, for replication and for historical comparisons, but their data are not updated and they should be used with this in mind.
+
+### FDIMap
+
+[**FDIMap**](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=4) (Foreign Direct Investment, CEPII)
+
+Harmonized bilateral flows and stocks of foreign direct investment for 26 sectors (Eurostat classification), designed for CGE modelling, for instance to assess trade liberalisation while taking FDI linkages into account. Raw data (IMF, UNCTAD, OECD, Eurostat, WiiW, China Statistical Yearbook) are completed with gravity-based estimates and balanced with a quadratic optimisation procedure; the result is therefore not suited to econometric studies.
+
+- **Download:** June 2015 · version 1.1, Excel: [stocks](https://www.cepii.fr/anglaisgraph/bdd/fdi/data/CEPII_FDI_stocks_v1_1.xlsx) (23 MB), [flows](https://www.cepii.fr/anglaisgraph/bdd/fdi/data/CEPII_FDI_flows%20_v1_1.xlsx) (19 MB), [flows including negative values](https://www.cepii.fr/anglaisgraph/bdd/fdi/data/CEPII_FDI_flows_neg_v1_1.xlsx) (24 MB).
+- **Previous release:** undated · version 1.0, Excel: [stocks](https://www.cepii.fr/anglaisgraph/bdd/fdi/data/CEPII_FDI_stocks_v1_0.xlsx), [flows](https://www.cepii.fr/anglaisgraph/bdd/fdi/data/CEPII_FDI_flows_v1_0.xlsx).
+- **Coverage:** 2004; 96 countries of the GTAP 6.2 database for stocks, 70 countries for flows.
+- **Licence:** Etalab 2.0.
+- **Reference:** Gouel C., Guimbard H. and Laborde D. (2012), "[A Foreign Direct Investment Database for Global CGE Models](pdf/wp/wp2012-08.pdf)", CEPII Working Paper 2012-08.
+
+### NTM-MAP
+
+[**NTM-MAP**](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=28) (Non-Tariff Measures Map, CEPII)
+
+Indicators of the incidence of non-tariff measures computed from the UNCTAD TRAINS database: frequency index, coverage ratio and prevalence score, for all NTMs and five categories (SPS; TBT; pre-shipment inspection; contingent trade-protective measures; non-automatic licensing, quotas, prohibitions and quantity-control measures). I was in charge of this database at CEPII.
+
+- **Download:** November 2015 · CSV: [by country](https://www.cepii.fr/DATA_DOWNLOAD/NTM-MAP/201511/NTM_MAP_Country.csv), [by country and HS2 chapter](https://www.cepii.fr/DATA_DOWNLOAD/NTM-MAP/201511/NTM_MAP_CountryHS2.csv), [by country and HS section](https://www.cepii.fr/DATA_DOWNLOAD/NTM-MAP/201511/NTM_MAP_CountryHS_S.csv).
+- **Previous release:** none.
+- **Coverage:** 71 countries and the EU28, most recent year over 2009--2015, by country, HS2 chapter and HS section.
+- **Licence:** Etalab 2.0.
+- **Reference:** Gourdon J. (2014), "[CEPII NTM-MAP: A Tool for Assessing the Economic Impact of Non-Tariff Measures](pdf/wp/wp2014-24.pdf)", CEPII Working Paper 2014-24.

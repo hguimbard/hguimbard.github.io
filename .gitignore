@@ -1,0 +1,12 @@
+/.quarto/
+/_site/
+**/*.quarto_ipynb
+# Sources brutes et journaux : gardés en local, hors du dépôt public
+/_sources/
+/logs/
+/cr/
+/*.md
+!/README.md
+/_private/
+/files/
+/archives/

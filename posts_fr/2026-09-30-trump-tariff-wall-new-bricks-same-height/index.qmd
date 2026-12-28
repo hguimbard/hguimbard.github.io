@@ -1,0 +1,37 @@
+---
+title: "Le mur tarifaire de Donald Trump change de briques, pas de hauteur"
+date: 2026-09-30
+author:
+  - Houssein Guimbard
+description: "L'été 2026 a rebâti le mur tarifaire américain sans en changer la hauteur : 0,4 point gagné depuis l'expiration de la surtaxe temporaire de balance des paiements."
+categories: ["EcoGraph de l'IFE", "Politique commerciale", "États-Unis"]
+image: image.png
+original-url: https://ife.eco/ofce/blog2024/fr/2026/20260930_HG_eg/index.html
+lang: fr
+other-links:
+  - text: English version
+    icon: translate
+    href: ../../posts/2026-09-30-trump-tariff-wall-new-bricks-same-height/index.html
+---
+
+*Publié sur le [blog de l'OFCE](https://ife.eco/ofce/blog2024/fr/2026/20260930_HG_eg/index.html) (IFE) le 30 septembre 2026, et repris sur le [blog du CEPII](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=1215).*
+
+```{r}
+#| label: setup
+#| include: false
+source("../../R/graph_utils.R")
+source("make_graph.R")
+```
+
+```{r}
+#| label: fig-ecograph
+#| fig-cap: "Droit de douane moyen appliqué par les États-Unis, par base légale"
+#| fig-asp: 0.85
+afficher(plot_fig1("fr"))
+```
+
+Le 24 juillet 2026, la surtaxe temporaire de balance des paiements (Section 122) a expiré, dix points de droits avec elle. Le même jour, de nouveaux droits appliqués pour défaut de lutte effective contre les importations issues du travail forcé (Section 301) ont pris le relais : une soixantaine d'économies visées, qui pèsent à elles seules 3,4 points du tarif moyen. Le 31 juillet 2026, les droits invoquant la sécurité nationale (Section 232) se sont étendus aux produits pharmaceutiques : 0,3 point de plus. Enfin, le 22 août 2026, une autorité endormie depuis 1930 contre les discriminations commerciales (Section 338) a été réveillée contre le Canada : 358 lignes tarifaires majorées de 50 points.
+
+Trois bases légales nouvelles, donc. Et au bout du compte ? Le droit moyen est passé de 14,5 à 14,9 %. Il reste à 0,2 point de son niveau de février, quand la surtaxe de balance des paiements tenait encore le mur, et demeure près de trois fois supérieur à celui de janvier 2025.
+
+C'est tout l'intérêt de suivre la protection instrument par instrument : la hauteur du mur ne dit rien de sa composition. La sécurité nationale en est désormais la première brique (6,2 points), devant les droits hérités de la guerre commerciale avec la Chine (3,1).

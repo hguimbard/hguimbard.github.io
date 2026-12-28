@@ -1,0 +1,134 @@
+---
+title: Policy papers
+toc: true
+---
+
+Titles of publications written in French are given in English translation.
+
+## Policy briefs
+
+[**What Strategy Should the European Union Adopt in the Face of US Protectionism?**](pdf/pb/pb2025-51.pdf)\
+Bouët A., Fontagné L., <u>Guimbard H.</u>, Wibaux P. and Zheng Y. (2025)\
+**CEPII Policy Brief**, N°2025-51. \[[French](pdf/pb/pb2025-51_FR.pdf)\]
+<details>
+  <summary>Abstract</summary>
+  The aim of this Policy Brief is to define the threat of trade retaliation that would tip the balance of power in favor of the European Union in response to the protectionist agenda of the new US administration, while limiting the focus to trade in goods in order to avoid extending the trade war to services. First, we estimate the export losses incurred by European exporters in a simple scenario of US protectionism: plus 10 percentage points (pp) on US duties on all European products. We then calculate the uniform European customs duty on a list of products that would impose a commensurable loss of exports on American exporters. As the European Union's strategy is constrained by the interdependence between the economies on both sides of the Atlantic, we first draw up a "negative" list, taking account of trade dependency on imports: imposing tariffs on these 412 products could call into question the resilience of European value chains. Of the remaining products, we then identify 1,064 product groups for which the European Union accounts for at least 20% of US exports. To inflict on the United States market losses equivalent to those suffered by European exporters would require the application of an additional customs duty of 40 pp to the American products on this "positive" list, which would likely lead to a spiral of trade conflict, and be costly for both parties.
+</details>
+
+[**American Protectionism: The Stakes of July 9, 2025**](pdf/lettre/let456ang.pdf)\
+Bouët A., <u>Guimbard H.</u>, Mitaritonna C., de Vaulchier B. and Zheng Y. (2025)\
+**La Lettre du CEPII**, N°456. \[[French](pdf/lettre/let456.pdf)\]
+<details>
+  <summary>Abstract</summary>
+  Following the inauguration of the new Trump administration on January 20, 2025, a return to the most traditional forms of protectionism was expected. However, few observers anticipated that this would be implemented with such force, brutality and, above all, such a deluge of announcements, sometimes spectacular, often contradictory. The climax was reached on April 2, 2025, "Liberation Day", when President Donald Trump announced, in front of the White House, the implementation of "reciprocal tariffs", consisting notably of tariff hikes ranging from 11 to 50 percentage points (pp), targeting 57 trading partners. A week later, on April 9, the day the tariffs were scheduled to take effect, the US president reversed his decision and announced a 90-day "pause" in their implementation, introducing a universal surcharge of "only" 10 pp instead.
+</details>
+
+[**Trade Protection: Fewer Tariffs, More Temporary Protection**](pdf/lettre/let431.pdf)\
+<u>Guimbard H.</u> and Lefebvre K. (2022)\
+**La Lettre du CEPII**, N°431 (in French).
+<details>
+  <summary>Abstract</summary>
+  Since the 2007-2009 financial crisis, for the first time in several decades, world trade openness has stagnated. Yet tariffs have kept falling: over the last twenty years they have been halved, to 3.9% on average worldwide in 2019. Over the same period, however, governments have made greater use of temporary protection. Although it is a tool designed to enforce the rules of international trade, not to shield producers from international competition, temporary protection makes imports fall, largely those from China, which has become its main target. It remains difficult to see it as the cause of the trade slowdown, since temporary protection covers less than 3% of world imports.
+</details>
+
+[**Authorised Economic Operator: A VIP Pass for Exporting**](pdf/lettre/let429.pdf)\
+Emlinger C. and <u>Guimbard H.</u> (2022)\
+**La Lettre du CEPII**, N°429 (in French). \[[Working paper](pdf/wp/wp2024-11.pdf)\]
+<details>
+  <summary>Abstract</summary>
+  Border controls and customs formalities lengthen delivery times and generate administrative costs for firms. The Authorised Economic Operator programme set up by the World Customs Organization aims to reduce them. Because it gives firms customs simplifications when entering some markets, their exports benefit, especially when they face technical barriers to trade or sanitary and phytosanitary measures. French firms certified between 2009 and 2017 saw their exports rise by up to 25% in markets where their products were subject to such measures. The administrative costs of technical and sanitary standards can therefore be reduced without lowering consumer protection requirements.
+</details>
+
+[**Global Food Demand in 2050**](pdf/lettre/let377.pdf)\
+Gouel C. and <u>Guimbard H.</u> (2017)\
+**La Lettre du CEPII**, N°377 (in French). \[[Article](https://doi.org/10.1093/ajae/aay030)\]
+
+[**Border Carbon Adjustment and the Risk of Trade Retaliation: What Cost for the EU?**](pdf/lettre/let332.pdf)\
+Fouré J., <u>Guimbard H.</u> and Monjon S. (2013)\
+**La Lettre du CEPII**, N°332 (in French). \[[Article](https://www.sciencedirect.com/science/article/pii/S0140988315003436)\]
+
+[**Trade Protection in the World**](pdf/lettre/let323.pdf)\
+<u>Guimbard H.</u> (2012)\
+**La Lettre du CEPII**, N°323 (in French).
+<details>
+  <summary>Abstract</summary>
+  Although the WTO round of multilateral negotiations launched in Doha ten years ago has still not been concluded, countries have not stood still in trade policy. To account for these changes, CEPII and the International Trade Centre (ITC, Geneva) have provided since 2001 a harmonised database in which the various tariff instruments are converted into a single ad valorem equivalent. This Lettre presents the results of the latest version of this database (MAcMap-HS6), which covers the tariff protection applied by 170 importing countries to 220 exporting countries for more than 5,000 products in 2007. Trade liberalisation continues worldwide. Agriculture, which accounts for only about 10% of world trade, remains highly protected (world average tariff of 15.9%), far ahead of textiles (9.2%) and other manufacturing (3.4%). Europe is the continent most open to world imports, especially from the poorest countries, but in return enjoys privileged access to their markets.
+</details>
+
+[**Bilateral Agreements: How the EU is Widening its Trade Horizons**](pdf/lettre/let281ang.pdf)\
+<u>Guimbard H.</u> and Ramos M.P. (2008)\
+**La Lettre du CEPII**, N°281. \[[French](pdf/lettre/let281.pdf)\]
+<details>
+  <summary>Abstract</summary>
+  In addition to the multilateral liberalisation process of the 153 members of the WTO, trade policies have continued to develop at regional and bilateral levels. In parallel to its commitment to the Doha Round, the European Union (EU) is attempting to consolidate its trade relations with some partners by means of bilateral agreements. The EU is negotiating with two groups of countries in particular: Mercosur and ASEAN. The terms of the negotiation make the prospective agreement with Mercosur a sort of miniature Doha; with ASEAN, it is a question of going further than the multilateral proposals, particularly in the field of services. Simulations carried out with the MIRAGE model give an accurate idea of the issues involved in these two projects.
+</details>
+
+## Research and policy reports
+
+[**Trade Aspects of the Strategic Dialogue on the Future of EU Agriculture and the Impact of Trade on the Competitiveness and Sustainability of European Agriculture**](https://www.europarl.europa.eu/RegData/etudes/STUD/2025/754468/EXPO_STU(2025)754468_EN.pdf)\
+Emlinger C. and <u>Guimbard H.</u> (2025)\
+**CEPII Research Report**, N°2025-01. Study for the European Parliament's Committee on International Trade (INTA).
+<details>
+  <summary>Abstract</summary>
+  This paper examines the trade aspects of the Strategic Dialogue on the future of EU agriculture and its impact on the competitiveness and sustainability of European agriculture. It highlights the dual role of trade as both a challenge and an opportunity for the EU agricultural sector. On the one hand, trade opens new markets and provides access to essential inputs, thereby increasing productivity and profitability. On the other hand, it introduces competitive pressure and market volatility, requiring constant innovation and efficiency. The paper identifies offensive sectors of EU agriculture, such as alcoholic beverages and cereals, which benefit from trade, and defensive sectors, such as beef and sugar, which are vulnerable to international competition. It also discusses the regulatory divergences faced by EU farmers and the need for a level playing field to ensure fair competition. The paper concludes with recommendations to support farmers, strengthen border controls, promote EU standards globally and reduce import dependency in order to improve the resilience and sustainability of the EU agricultural sector.
+</details>
+
+[**EU-UK Agricultural Trade: State of Play and Possible Impacts of Brexit**](pdf/reports/ipol_stu_2017_602008_en.pdf)\
+Bellora C., Emlinger C., Fouré J. and <u>Guimbard H.</u> (2017)\
+**CEPII Research Report**, N°2017-01. Study for the European Parliament.
+<details>
+  <summary>Abstract</summary>
+  This report analyzes current UK-EU27 agri-food trade, and quantifies the impacts of a return to WTO rules after Brexit. Agri-food trade is likely to decrease steeply, especially for meat and dairy sectors. However, there might be an opportunity for an increase in production in a reduced number of European sectors, such as red meat, cattle or wheat, to replace imports from the UK. More generally, Ireland is likely to be the most negatively impacted country and deserves particular attention during the Brexit process.
+</details>
+
+[**Quantitative Assessment of a Trade Agreement between the European Union, Australia and New Zealand**](pdf/reports/rr2016_02.pdf)\
+Bellora C. and <u>Guimbard H.</u> (2016)\
+**CEPII Research Report**, N°2016-02 (in French). Study for the French Treasury.
+
+**Border Carbon Adjustment and Potential Trade Retaliation: An Assessment with the MIRAGE-e Model**\
+Fouré J., <u>Guimbard H.</u> and Monjon S. (2012)\
+**CEPII Research Report** (in French). Study for the French Treasury.
+
+[**Assessment of a Free Trade Agreement between the European Union and Canada**](pdf/reports/rr2011_02.pdf)\
+Decreux Y., Fontagné L. and <u>Guimbard H.</u> (2011)\
+**CEPII Research Report**, N°2011-02 (in French). Study for the French Treasury.
+
+**Euromed: The Cost of the Non-Mediterranean**\
+Mirza D., Mitaritonna C., <u>Guimbard H.</u>, Jarreau J., Bensassi S. and de Sousa J. (2011)\
+**CEPII Research Report**. Study for the Agence Française de Développement.
+
+[**Economic Impact of a Potential Free Trade Agreement (FTA) Between the European Union and ASEAN**](pdf/reports/rr2008_04.pdf)\
+Decreux Y., Fontagné L. and <u>Guimbard H.</u> (2008)\
+**CEPII Research Report**, N°2008-04.
+
+### Reports for the European Commission (DG Trade)
+
+**A Consistent World-Wide FDI Database**, <u>Guimbard H.</u>, Gouel C. and Laborde D. (2007).
+
+**A Flash Note on FDI**, <u>Guimbard H.</u>, Gouel C. and Laborde D. (2007).
+
+**A Quantitative Assessment of the DDA**, <u>Guimbard H.</u> and Decreux Y. (2007).
+
+**A Quantitative Assessment of an EU-ASEAN FTA**, <u>Guimbard H.</u>, Decreux Y. and Fontagné L. (2006).
+
+**GTAP Improvements Following an EC Perspective**, <u>Guimbard H.</u>, Gohin A., Laborde D. and Mitaritonna C. (2006).
+
+## Magazine articles
+
+[**Comment Washington reconfigure la mondialisation avec sa guerre commerciale**](https://www.alternatives-economiques.fr/comment-washington-reconfigure-la-mondialisation-avec-sa-guerre-commerciale_21-01-2026)\
+Aurissergues E. and <u>Guimbard H.</u> (2026)\
+**Alternatives Économiques**, 21 January 2026 (in French).
+
+[**La guerre commerciale de Trump reconfigure la mondialisation**](https://doi.org/10.3917/ae.132.0034)\
+Aurissergues E. and <u>Guimbard H.</u> (2025)\
+**Alternatives Économiques**, Hors-série N°132, "Déchiffrer 2026", pp. 34--39 (in French).
+
+**Bilateral Agreements and Trade Structures: What Interests and What Changes?**\
+<u>Guimbard H.</u> (2008)\
+**Accomex**, N°79, "Commerce mondial" (in French).
+
+
+## Other contributions
+
+- Contributions to [CEPII's Panorama](https://www.cepii.fr/CEPII/en/publications/panorama.asp) and to the [CEPII Country Profiles](http://visualdata.cepii.fr/CountryProfiles/en/) data visualisation.
+- Articles on [The Conversation](https://theconversation.com/profiles/houssein-guimbard-1179673).

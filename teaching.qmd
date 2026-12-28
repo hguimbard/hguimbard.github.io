@@ -1,0 +1,23 @@
+---
+title: Teaching
+---
+
+I teach applied trade policy analysis and economic modelling, mostly at the master level and in English. I have also taught in summer schools and workshops for professionals, PhD students and postdoctoral researchers, organised within European research projects, in France and abroad. My main courses in French higher education are listed below.
+
+## Current
+
+**Applied Modelling in Economics** (M1, in English)\
+University of Paris-Est Créteil (UPEC), since 2018.\
+Computable general equilibrium modelling and trade policy simulation.
+
+## Past
+
+| Period | Institution | Course |
+|---|---|---|
+| 2024--2025 | University of Orléans | Case studies by professionals (M2, in English) |
+| 2018--2024 | University of Orléans | Applied modelling in economics (M1, in English) |
+| 2019--2021 | ESCP Europe Business School, Paris | International trade (pre-master year) |
+| 2019--2020 | École Supérieure d'Agriculture, Angers | International trade in the agricultural sector (M2) |
+| 2018--2021 | Sciences Po Bordeaux and Bordeaux Sciences Agro | Agricultural trade policies and food security (M2) |
+| 2012 | HEC Paris | International trade and foreign direct investment (2nd year) |
+| 2006--2009 | University of Paris II Panthéon-Assas | Trade theory, statistics and modelling (M1) |

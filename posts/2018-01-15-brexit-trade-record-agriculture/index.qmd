@@ -1,0 +1,50 @@
+---
+title: "The Trade Impact of Brexit on Agriculture: Negative but Uneven"
+date: 2018-01-15
+author:
+  - Charlotte Emlinger
+  - Houssein Guimbard
+description: "Our simulations of the trade impact of Brexit suggest that Ireland would be the main loser in the EU, for both industrial and agricultural products. For the EU as a whole, red meat and dairy products are the most affected agricultural products."
+categories: ["CEPII blog", "Brexit", "Agriculture", "European Union"]
+image: fig-1.png
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=581
+original-title: "Le bilan commercial du Brexit dans l'agriculture, négatif mais contrasté"
+lang: en
+translated: true
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2018-01-15-brexit-trade-record-agriculture/index.html
+---
+
+*Translated from French. Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=581) on January 15, 2018.*
+
+As shown in a [first post](../2018-01-09-agriculture-exposed-post-brexit-negotiations/index.qmd), the United Kingdom's exit from the European Union could have a large trade impact at the sectoral level for the EU27, either because bilateral trade is large (for instance for "machinery and equipment"), or because the trade protection resulting from Brexit could increase substantially (for instance for processed food products). To assess more precisely the potential consequences of Brexit on European production, we used the general equilibrium model MIRAGE-e. We simulate two scenarios. The first corresponds to a "*Hard Brexit*", i.e. a return to Most-Favoured-Nation (MFN) tariffs and substantial regulatory divergence between the EU27 and the United Kingdom. The second is a "*Soft Brexit*", in which a free trade agreement is signed, keeping all tariffs at zero, but in which a slight regulatory divergence still increases trade costs[^1].
+
+Unsurprisingly, the results confirm what the trade data showed in the first post. In a *Hard Brexit*, the volumes of goods exported from the EU27 to the United Kingdom would fall very sharply (-62% for agri-food goods, -55% for industrial goods), and some sectors would be particularly affected, such as red meat or dairy products, whose export flows would fall by more than 90%, or "other metals" and "textiles", whose exports would fall by about 75%. Under a free trade agreement, trade impacts would be limited, but would not rule out serious difficulties for sectors facing very restrictive non-tariff measures (such as rice or "other metals").
+
+A general equilibrium model is above all useful to analyse how the trade impacts of our scenarios translate into impacts on economic activity. The figure shows the changes in European value added (i.e. the sum of the remuneration of production factors: labour, capital, land and natural resources, which varies in proportion to production) for the agri-food and industrial sectors.
+
+This measure identifies the countries most affected by the fall in exports. The pink bars show that, in volume, these are the Netherlands, France and Ireland for agri-food goods, and Germany, France and the rest of the EU27[^2] for industrial goods.
+
+Our results also identify indirect impacts that partly offset the fall in exports to the British market. In almost all of the EU27, Brexit could allow European producers to gain shares on domestic markets (grey bars), on other EU27 markets (blue bars) and even in the rest of the world (yellow bars). Two mechanisms explain this. First, EU27 producers would benefit from the protection provided by the new tariffs: European products would then replace, at least partly, products imported from Great Britain. Second, the fall in British demand for European goods would put downward pressure on European prices, which would become more competitive (as would British ones) on international markets.
+
+Ireland benefits very little from these two effects and would be the most affected, in both agri-food and industry: its exports would expand neither on other European markets nor on foreign markets, and it would seem to benefit from the "protection" effect on its domestic market only for industrial goods, not at all in agri-food. This is explained by its strong interdependence with the United Kingdom: as it uses many inputs from that country, the price increase due to tariffs and restrictive non-tariff measures would completely cancel out the protection and competitiveness effects. Moreover, measuring changes in activity in volume does not properly reflect the risk Ireland faces: while the total fall in Irish value added would reach "only" USD 1.7 billion[^3] in agri-food and USD 5.5 billion in industry, this represents a fall in activity of 16% and 4.5% respectively. By comparison, French agri-food value added falls by USD 400 million, but this is only -0.3%. For German industrial goods, the fall of USD 3 billion corresponds to only -0.4%.
+
+In a *Soft Brexit*, the falls in economic activity would be much smaller, but still substantial, in particular for Ireland and the Netherlands in agri-food (-USD 660 million and -USD 350 million respectively, i.e. -6.3% and -2.7%), and for Ireland and Germany in industrial goods (-USD 3 billion and -USD 1.3 billion respectively, i.e. -2.5% and -0.2%).
+
+Finally, at the sectoral level, the ranking of impacts on value added follows the conclusions of the first post fairly well. The simulations, however, better quantify the heterogeneity across countries. In agri-food, the largest impacts of a *Hard Brexit* in volume concern "other processed food products", and are mostly located in Ireland (-USD 730 million, -13%), the Netherlands (-USD 450 million, -2.5%) and France (-USD 370 million, -0.6%); but the largest percentage changes are for Irish dairy products (-USD 220 million, -45%), Irish livestock (-USD 180 million, -26%) or white meat in the Netherlands (-USD 270 million, -16%). In industry, the largest changes in volume would occur in chemicals in Ireland (-USD 4 billion, -4.3%), vehicles and parts in Germany (-USD 1.3 billion, -1%) or electronics in the rest of the EU27 (-USD 790 million, -2.9%).
+
+Conversely, some sectors in some countries could benefit from Brexit: their products replace imports from the United Kingdom on their domestic market and on other EU27 markets, which more than offsets the losses on the British market. This is the case, for instance, of red meat in France (+USD 130 million, +2.1%) in agri-food, and of chemicals in Spain (+USD 230 million, +0.7%) and in the rest of the EU27 (+USD 206 million, +0.7%) in industry. These cases remain rather exceptional.
+
+All in all, whether Brexit is soft or hard, Ireland would be the main loser in the European Union, because of its strong interconnection with the United Kingdom. For the other countries, although significant sectoral changes may be observed, Brexit should not have a major macroeconomic trade impact. As both parties state their will to conclude a free trade agreement, a trade *Hard Brexit* does not currently seem the most likely outcome. The sectoral distribution of impacts described in this post nevertheless shows the issues on which the European Union should remain vigilant during the negotiation of such a free trade agreement.
+
+![Change in EU27 agri-food and industrial value added under a Soft or Hard Brexit in 2030, and decomposition of this change under a Hard Brexit (chart in French).](fig-1.png)
+
+*Source: authors' calculations with the MIRAGE-e model. Changes in value added in USD million of 2011.*
+
+[^1]: This post is drawn from a report prepared for the European Parliament ([CEPII Research Report N°2017-01](http://www.cepii.fr/CEPII/fr/publications/reports/abstract.asp?NoDoc=10613)), which gives more details on the "Hard Brexit" scenario.
+
+[^2]: Austria, Bulgaria, Cyprus, Czech Republic, Denmark, Estonia, Finland, Greece, Croatia, Hungary, Lithuania, Latvia, Malta, Romania, Slovakia, Slovenia.
+
+[^3]: Amounts in dollars in this post are constant dollars at 2011 prices.

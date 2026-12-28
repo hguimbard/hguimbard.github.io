@@ -1,0 +1,15 @@
+---
+title: Billets de blog
+subtitle: "[English version](blog.qmd)"
+lang: fr
+listing:
+  contents: "posts_fr/"
+  sort: "date desc"
+  type: default
+  categories: true
+  image-align: left
+  fields: [image, date, title, description, categories]
+  date-format: "D MMMM YYYY"
+---
+
+Mes billets publiés sur le [blog de l'IFE](https://ife.eco/ofce/blog2024/fr/) (hébergé par l'OFCE) et sur le [blog du CEPII](https://www.cepii.fr/BLOG/bi/contributeur.asp?auteur=Houssein%20Guimbard), dans leur version française publiée.

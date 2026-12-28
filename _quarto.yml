@@ -1,0 +1,42 @@
+project:
+  type: website
+  # Rendu explicite : cr/, scr/, _sources/ et README.md ne font pas partie du site
+  render:
+    - index.qmd
+    - research.qmd
+    - policy.qmd
+    - blog.qmd
+    - blog_fr.qmd
+    - data.qmd
+    - teaching.qmd
+    - "posts/*/index.qmd"
+    - "posts_fr/*/index.qmd"
+
+website:
+  title: Houssein Guimbard
+  site-url: "https://hguimbard.github.io"
+  open-graph: true
+  page-footer: ""
+  search: false
+  navbar:
+    right:
+      - text: Research
+        href: research.qmd
+      - text: Policy papers
+        href: policy.qmd
+      - text: Blog Posts
+        href: blog.qmd
+      - text: Data
+        href: data.qmd
+      - text: Teaching
+        href: teaching.qmd
+
+format:
+  html:
+    link-external-icon: false
+    link-external-newwindow: true   # tout lien externe s'ouvre dans un nouvel onglet
+    # liens internes : le site en ligne, et les fichiers locaux quand on ouvre _site/ en file://
+    link-external-filter: '^(?:https://hguimbard\.github\.io|file:)'
+    theme:
+      light: [flatly, styles.scss]
+      dark: darkly

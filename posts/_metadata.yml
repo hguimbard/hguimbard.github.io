@@ -1,0 +1,25 @@
+# Options communes à tous les billets
+toc: true
+title-block-banner: false
+citation-location: document
+# Graphiques interactifs (R) : code masqué, calculs figés dans _freeze/ (versionné)
+execute:
+  echo: false
+  warning: false
+  message: false
+  freeze: auto
+# Version PDF de chaque billet (Typst, fourni avec Quarto), liée en marge de la page HTML
+format:
+  html: default
+  typst:
+    papersize: a4
+    toc: false
+    fig-format: png
+    fig-dpi: 200
+    fig-width: 8
+    columns: 1
+format-links:
+  - html
+  - format: typst
+    text: PDF
+    icon: file-pdf

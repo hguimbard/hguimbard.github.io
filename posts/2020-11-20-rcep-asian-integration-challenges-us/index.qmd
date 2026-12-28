@@ -1,0 +1,66 @@
+---
+title: "RCEP: Trade Integration in Asia Challenges U.S. Ambitions"
+date: 2020-11-20
+author:
+  - Houssein Guimbard
+  - Sébastien Jean
+description: "Fifteen East Asian countries have just signed the world's largest trade agreement. It is not ambitious and will not upend the reality of world trade, but it cements the region's trade integration and challenges the ambitions the United States displays there. First published in The Conversation on November 19, 2020."
+categories: ["CEPII blog", "Trade agreements", "Asia-Pacific", "United States"]
+image: listing.png
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=852
+original-title: "RCEP : l'intégration commerciale en Asie met les États-Unis au défi de leurs ambitions"
+lang: en
+translated: true
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2020-11-20-rcep-asian-integration-challenges-us/index.html
+---
+
+*Translated from French. Originally published in [The Conversation](https://theconversation.com/rcep-lintegration-commerciale-en-asie-met-les-etats-unis-au-defi-de-leurs-ambitions-150474) (French edition) under a Creative Commons licence, and republished on the [CEPII blog](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=852) on November 20, 2020.*
+
+While international trade relations remain tense, the [RCEP agreement](https://www.reuters.com/article/us-asean-summit-rcep-signing/asia-forms-worlds-biggest-trade-bloc-a-china-backed-group-excluding-u-s-idUSKBN27V03O) (Regional Comprehensive Economic Partnership), signed on 15 November at the ASEAN (Association of Southeast Asian Nations) summit, stands out.
+
+In terms of size, it will link almost all of East Asia and will be the largest trade agreement, covering about 30% of the world's population and GDP. Indeed, the vast majority of signatories conduct more than half (often more than 60%) of their foreign trade with their RCEP partners (see the table below).
+
+```{r}
+#| label: setup
+#| include: false
+source("make_graph.R")
+```
+
+```{r}
+#| label: tbl-1
+#| tbl-cap: "Average tariffs and share of trade with RCEP partners, by signatory country."
+tab1()
+```
+
+::: {.content-visible when-format="html"}
+*[Original table published on the CEPII blog](orig/fig-1-cepii.jpg).*
+:::
+
+*Notes: average tariffs are computed with MAcMap-HS6 weights. The trade share is the sum of a signatory's exports to and imports from its RCEP partners, divided by the sum of its exports to and imports from the world. ASEAN members are in italics. Authors' calculations from MAcMap-HS6 for tariffs and BACI for trade.*
+
+In terms of depth, however, it is much less ambitious, and its provisions remain limited. On the one hand, tariffs will be eliminated on 92% of tariff lines on average, sensitive products being excluded, so that a significant part of agriculture is exempted in many countries. On the other hand, the regulatory provisions negotiated cover many areas, including services and investment, but they are mostly not very binding, the most significant in practice probably being the establishment of common rules of origin.
+
+The objective is transparent: to make industrial value chains in the region work more smoothly. In short, a base of simplified rules and lighter taxation for "Factory Asia", without imposing truly binding commitments on sensitive issues such as sanitary or technical standards, e-commerce, data mobility, public procurement or state-owned enterprises.
+
+## Tariffs already very low
+
+This is the first agreement directly linking China, Japan and South Korea, which is in itself a major innovation. But it was built as a consolidation of the trade agreements signed separately by the ten ASEAN countries with five partners (the three just named, plus Australia and New Zealand), so that many countries were already linked by bilateral agreements.
+
+As a result, the average tariff applied between signatories was already very low before the agreement: 2.3% according to our calculations for industrial products, half the tariff normally applied to third countries (4.5%, under the most-favoured-nation clause).
+
+And the protection actually applied is often much lower, or even zero, given the many special economic zones in the region, which often allow firms to take part in regional value chains duty-free: more than 2,500 in China and more than 700 in Southeast Asia, according to the United Nations Conference on Trade and Development (UNCTAD). Despite the impressive amounts at stake, it would therefore be excessive to conclude that RCEP will upend the realities of world trade.
+
+It nevertheless remains an important agreement, which will mark a step in the consolidation of East Asian trade integration. Despite its origins, its trade reality will necessarily be centred on China, for which it is undeniably a political and diplomatic victory: concluding this negotiation was far from obvious, given how heavy with geopolitical, but also trade, tensions the regional climate remains, as shown for instance by the [financial support deployed by Japan](https://siecledigital.fr/2020/07/20/japon-subventionne-entreprises-pourreduisent-dependance-chinoises/) to diversify its value chains away from China, or the [trade retaliation measures](https://www.journalmarinemarchande.eu/actualite/shipping/les-tensions-entre-la-chine-et-laustralie-mettent-le-vrac-sec-sur-le-qui-vive) taken by China against Australia.
+
+## Biden has been warned
+
+For the United States, this agreement sounds like a reality check: the last two administrations may have displayed their will to reassert their role in Asia, but the results remain disappointing and the strategy unclear, even contradictory.
+
+While the Obama administration had launched the [Trans-Pacific Partnership](https://www.lemonde.fr/economie/article/2015/10/05/partenariat-transpacifique-un-accord-entre-les-etats-unis-et-onze-pays_4782836_3234.html) to contain China's economic influence, [Donald Trump's rejection of this partnership](https://www.lemonde.fr/ameriques/article/2017/01/23/libre-echange-trump-signe-l-acte-de-retrait-des-etats-unis-du-partenariat-transpacifique_5067840_3222.html) did not lead to a credible alternative strategy.
+
+A tangible sign of this failure, the signing of RCEP shows that the trade war against China has not made the Middle Kingdom lose its appeal to its neighbours. The opposite would have been surprising: geography and demography make China unavoidable in a region that can no longer rely as much as before on external outlets, if only because of the weight it has reached in the world economy.
+
+In this context, continuing to play a central role in the region, including economically, is a major challenge for the United States. The Biden administration has been warned.

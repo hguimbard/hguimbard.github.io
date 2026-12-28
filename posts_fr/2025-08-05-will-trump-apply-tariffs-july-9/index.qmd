@@ -1,0 +1,74 @@
+---
+title: "Les droits de douane seront-ils appliqués par Donald Trump le 9 juillet prochain ?"
+date: 2025-08-05
+author:
+  - Houssein Guimbard
+description: "Le 9 juillet, Donald Trump doit décider si les droits de douane annoncés le « Jour de Libération », le 2 avril 2025, puis mis en pause une semaine plus tard, seront finalement appliqués ou pas. L’occasion de faire un bilan de l’évolution du protectionnisme américaine depuis le retour au pouvoir de Donald Trump. Pour quelle taxe finale : 5 % ? 16 % ? 25 % ?"
+categories: ["Blog du CEPII", "Politique commerciale", "États-Unis"]
+image: thumbnail.png
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=1099
+lang: fr
+other-links:
+  - text: English version
+    icon: translate
+    href: ../../posts/2025-08-05-will-trump-apply-tariffs-july-9/index.html
+---
+
+*Publié sur le [blog du CEPII](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=1099) le 5 août 2025.*
+
+Depuis janvier 2025, l'administration Trump a remis au cœur de sa stratégie commerciale un instrument que l'on croyait délaissé : le [droit de douane](https://theconversation.com/apres-lechec-des-droits-de-douane-de-trump-1-pourquoi-cela-serait-il-un-succes-sous-trump-2-253645). En quelques mois, l'ensemble des partenaires commerciaux des États-Unis en a fait les frais. Une série de mesures, sans précédent depuis plusieurs décennies, les a frappés. Pour l'administration Trump, cette politique tarifaire vise à rééquilibrer des balances bilatérales déficitaires. Concrètement, augmenter le coût des produits étrangers pour protéger l'économie locale et générer des revenus.
+
+Mais comment fonctionne un droit de douane ?
+
+Pour calculer un droit de douane moyen, à partir des informations disponibles au niveau des produits appelés « lignes tarifaires », trois méthodes principales existent. La [moyenne simple](https://www.cepii.fr/CEPII/fr/bdd_modele/bdd_modele_item.asp?id=12) consiste à attribuer le même poids à chaque droit de douane. La [moyenne pondérée repose sur les flux commerciaux entre deux pays](https://www.cepii.fr/PDF_PUB/wp/1998/wp1998-05.pdf), où les produits fortement importés comptent davantage dans l'indicateur global. Enfin, la méthode retenue pour la base de données tarifaires du CEPII, [MAcMap-HS6](https://www.cepii.fr/CEPII/fr/bdd_modele/bdd_modele_item.asp?id=12), dite « des groupes de référence ». Elle s'appuie sur des profils d'importation reconstitués à partir d'échantillons de pays comparables. Ces calculs montrent à quel point les choix techniques d'agrégation des droits de douane influencent la perception des politiques commerciales.
+
+### « Jour de Libération »
+
+En matière de politiques commerciales, l'année 2025 a été, jusqu'à présent, marquée par quatre temps forts.
+
+Le premier s'est situé entre le 20 janvier et le 1er avril. Dès janvier, des [hausses massives des droits sur des produits stratégiques](https://theconversation.com/tariffs-are-coming-menace-de-taxes-douanieres-et-rapports-de-force-sous-trump-ii-249289) comme l'acier, l'aluminium et les véhicules sont annoncées, effaçant les préférences antérieures et s'appliquant uniformément à tous les fournisseurs étrangers. L'[accord commercial avec le Mexique et le Canada](https://theconversation.com/seuls-les-etats-unis-beneficieront-de-la-renegociation-de-laccord-commercial-avec-le-canada-et-le-mexique-240167) (ACEUM) intégrait désormais des droits de 25 % pour les produits importés aux États-Unis qui ne respectent pas les règles de l'accord. Les produits chinois sont taxés de deux augmentations successives pour aboutir à une hausse de 20 points de pourcentage (pp) -- pp indique la variation d'un pourcentage.
+
+------------------------------------------------------------------------
+
+*Du lundi au vendredi + le dimanche, recevez gratuitement les analyses et décryptages de nos experts pour un autre regard sur l'actualité. [Abonnez-vous dès aujourd'hui !](https://theconversation.com/fr/newsletters?promoted=la-newsletter-quotidienne-5&utm_source=theconversation.com&utm_medium=pave_dans_article)*
+
+------------------------------------------------------------------------
+
+Le deuxième temps fort survient le 2 avril, [« Jour de Libération »](https://information.tv5monde.com/international/quest-ce-que-le-liberation-day-annonce-par-donald-trump-2768618), inaugurant un nouvel [âge d'or de l'Amérique](https://theconversation.com/recreer-un-second-gilded-age-age-dore-les-illusions-de-trump-252688). Washington instaure des droits de douane qualifiés de « réciproques ». Ils ne sont pourtant pas fondés sur les mesures de protection tarifaires observées à l'étranger, mais sur les déséquilibres des balances commerciales bilatérales avec les États-Unis. Des surtaxes sont imposées allant de 10 points de pourcentage (taux de base) à des taux bien supérieurs pour une liste de 57 pays : 34 pp pour la Chine, 20 pp pour l'Union européenne, etc. Certaines matières premières stratégiques, épargnées pour des raisons d'approvisionnement.
+
+### Confrontation directe avec la Chine
+
+Le troisième acte a été celui de la [confrontation directe avec la Chine](https://theconversation.com/depuis-2018-la-guerre-commerciale-sans-merci-des-etats-unis-et-de-la-chine-255670). Chacun des deux géants inflige à l'autre des surtaxes massives : de 125 points de pourcentage lors du point de tension culminant entre les deux puissances. Ce jeu d'escalade s'enraye à partir de la mi-mai, dernier temps fort de cette séquence. Washington commence à alléger partiellement les sanctions, sans pour autant revenir à la situation d'avant-crise.
+
+Sur le marché américain, l'augmentation des droits de douane sur les produits chinois est revenue de 125 pp à 10 pp, comme pour les autres pays depuis le 9 avril. En Chine, les produits états-uniens ne se voient plus appliquer qu'une surtaxe de 10 pp. Ces mesures ont profondément modifié le niveau moyen de protection des États-Unis.
+
+Mais pourquoi, en la matière, différents chiffres circulent-ils ?
+
+### Trois méthodes de calcul
+
+Pour calculer un droit de douane moyen, à partir des informations disponibles au niveau des produits appelés « lignes tarifaires », trois méthodes principales existent.
+
+La [moyenne simple](https://www.cepii.fr/CEPII/fr/bdd_modele/bdd_modele_item.asp?id=12) consiste à attribuer le même poids à chaque droit de douane, quel que soit son importance économique. Facile à utiliser et en conséquence assez répandue, cette méthode donne cependant une vision biaisée des niveaux initiaux et des changements récents. Elle tire artificiellement la moyenne vers le bas, masquant l'ampleur des hausses ciblant des secteurs stratégiques.
+
+Pour réduire ce biais, certains analystes privilégient la [moyenne pondérée (plus de poids aux produits importés) par les flux commerciaux observés entre deux pays](https://www.cepii.fr/PDF_PUB/wp/1998/wp1998-05.pdf). Cette approche reflète mieux l'impact réel des droits sur les échanges. Les produits fortement importés comptent davantage dans l'indicateur global. Cette méthode souffre d'un défaut majeur que les économistes qualifient d'endogénéité : un droit de douane élevé diminue, ou même annule, les importations du produit ainsi taxé. En théorie, si un produit est taxé à 200 %, mais n'est pas importé, son droit de douane disparaît lors du calcul de la moyenne, car il est multiplié par 0. Ce qui minore le droit de douane moyen obtenu.
+
+Enfin, la méthode retenue pour la base de données tarifaires du CEPII, [MAcMap-HS6](https://www.cepii.fr/CEPII/fr/bdd_modele/bdd_modele_item.asp?id=12), dite « des groupes de référence », apporte une solution pragmatique au problème de l'endogénéité. Plutôt que d'utiliser les flux bilatéraux effectivement observés, dont on vient de voir qu'ils risquent fort de biaiser la moyenne, elle s'appuie sur des profils d'importation reconstitués à partir d'échantillons de pays comparables. Chaque pays importateur appartient à un groupe de référence constitué de pays similaires. Ce [procédé](https://www.sciencedirect.com/science/article/abs/pii/S2110701713600463) fournit un indicateur plus stable, apte à la comparaison internationale.
+
+### Évolution des droits de douane
+
+Les écarts entre ces méthodes sont loin d'être marginaux. Début 2025, les États-Unis affichaient un niveau moyen de droit de douane de 5 % selon la méthode de MAcMap-HS6. 4,3 % en moyenne pondérée par le commerce observé. Avec près de 60 % de droits de douane nuls, la moyenne simple est beaucoup plus faible : seulement 2,6 %.
+
+![](fig-1.png)\
+Évolution des droits de douane moyens américains (L'augmentation la plus récente des droits de douane américains sur l'acier et l'aluminium n'est pas prise en compte dans ce graphique). » Fourni par l\'auteur
+
+Entre le 20 janvier 2025 (journée d'investiture) et le « Jour de Libération », la moyenne simple, consistant à attribuer le même poids à chaque droit de douane, augmente de seulement 1,8 point de pourcentage (pp). Avec la méthode MAcMap-HS6 des groupes de référence, le droit de douane moyen états-unien progresse de 6,9 pp, pour s'établir à 11,9 %. Encore davantage, 9,3 pp, en moyenne pondérée par le commerce bilatéral, pour atteindre 13,6 %. En effet, les hausses de droits de douane portent principalement sur des produits ou des partenaires commerciaux majeurs pour les États-Unis. Leur poids significatif dans les importations américaines (ou dans celles du groupe de référence) accroît leur impact dans le calcul de la moyenne pondérée par le commerce bilatéral.
+
+Les chiffres du « Jour de Libération » sont plus homogènes. Les droits augmentent pour tous les pays, mais les moyennes pondérées montrent un virage protectionniste plus marqué. La période entre le « Jour de Libération » et la phase de pause et d'escalade avec la Chine se traduit par une baisse significative de la moyenne simple à 4,2 pp ; ce que le terme « pause » peut laisser entendre. Mais en prenant en compte la structure du commerce bilatéral états-unienne (en moyenne pondérée), cette protection augmente de +1 pp ; les droits de douane sur la Chine ayant considérablement augmenté et ce pays représentant une part significative des importations états-uniennes ! En 2024, les importations états-uniennes depuis la Chine ont atteint une valeur dépassant les 400 milliards de dollars.
+
+### Entre 16 % et 25 %
+
+Actuellement, les moyennes pondérées sont très élevées, entre 16,1 %, et 16,7 %. Les 12,3 % de la moyenne simple sous-estiment l'ampleur du choc tarifaire que subissent les partenaires commerciaux des États-Unis, en particulier dans les secteurs spécifiquement visés -- acier, l'aluminium et véhicule. Le 9 juillet, la protection états-unienne sera au minimum de 16,1 %. Elle pourrait revenir au pic du « Jour de Libération » qui se situe, en prenant en compte la structure des importations des États-Unis ou celle de son groupe de référence autour de 25 %.
+
+Cette séquence souligne à quel point les choix techniques d'agrégation des droits de douane influencent la perception des politiques commerciales. Une lecture superficielle pourrait aboutir à une sous-estimation de la hausse de la protection. Une analyse rigoureuse, tenant compte des biais d'endogénéité, révèle au contraire l'ampleur du tournant protectionniste américain, notamment sur des secteurs -- acier, aluminium, automobiles -- et des pays spécifiques -- Chine, Canada, Mexique. Ainsi, ces choix méthodologiques ne sont pas neutres : ils conditionnent les diagnostics économiques, mais aussi les scénarios de modélisation dans les exercices prospectifs d'équilibre général.
+
+Cet article est republié à partir de [The Conversation](https://theconversation.com) sous licence Creative Commons. Lire l'[article original](https://theconversation.com/les-droits-de-douane-seront-ils-appliques-par-donald-trump-le-9-juillet-prochain-260223).

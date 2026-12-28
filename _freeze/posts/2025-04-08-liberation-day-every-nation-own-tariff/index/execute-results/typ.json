@@ -1,0 +1,17 @@
+{
+  "hash": "4c5d09b0bf6be4ccb72dc5c2bc3d50ca",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"The Liberation Day: Every Nation Gets Its Own Tariff\"\ndate: 2025-04-08\nauthor:\n  - Antoine Bouët\n  - Houssein Guimbard\ndescription: \"Since taking office, Donald Trump has fully embraced his 'tariff mania,' imposing higher taxes on certain countries and products, even going so far as to introduce reciprocal tariffs. This has led to a wide range of import duties on the U.S. market.\"\ncategories: [\"CEPII blog\", \"Trade policy\", \"United States\"]\nimage: fig-1.png\noriginal-url: https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1083\nlang: en\nother-links:\n  - text: Version française\n    icon: translate\n    href: ../../posts_fr/2025-04-08-liberation-day-every-nation-own-tariff/index.html\n---\n\n*Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1083) on April 8, 2025.*\n\nBetween January 20, 2025, the day of Donald Trump's inauguration as President of the United States, and April 2, 2025 --- \"Liberation Day\" --- the new administration implemented a series of protectionist decisions. As a result, in just two and a half months, the average tariff protection on goods imported into the U.S. fundamentally changed.\n\nThis increase in protection varies from one partner to another, depending on the President\\'s decisions, but also on the sectoral composition of each country's exports. Thus, China is the most affected, with an increase of more than 50 percentage points, followed by Cambodia (+48.3 pp), while Australia sees its exports to the United States hit with only an additional 6.3 pp.\n\nTo find out more, see [The Liberation Day : une première estimation des effets des \\\"Reciprocal Tariffs\\\" américains](https://www.cepii.fr/BLOG/bi/post.asp?IDcommunique=1082)\n\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![Average U.S. tariffs before Donald Trump's inauguration and since, including Liberation Day, by partner (%)](index_files/figure-typst/fig-tariffs-1.svg){#fig-tariffs width=100%}\n:::\n:::\n\n\n::: {.content-visible when-format=\"html\"}\n*[Original chart published on the CEPII blog](orig/fig-1-cepii.png).*\n:::\n\nProtectionist measures taken since the inauguration:\n\n- revision of the USMCA free trade agreement (+25 percentage points on imports from Canada and Mexico, with exceptions);\n- +20pp on all imports of goods from China;\n- +25pp on all imports of steel and aluminum, regardless of origin;\n- +25pp on imports of vehicles and auto parts from all sources;\n- reciprocal tariffs imposed on April 2, 2025 --- *Liberation Day* --- in addition to existing duties (exceptions: automobiles, steel and aluminum, copper, pharmaceuticals, semiconductors, timber, gold, energy, minerals...).\n\nSource: calculations based on CEPII's MAcMap-HS6 database.\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": null,
+    "postProcess": false
+  }
+}

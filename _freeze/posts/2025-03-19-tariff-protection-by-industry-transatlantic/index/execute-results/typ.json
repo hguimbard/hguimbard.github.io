@@ -1,0 +1,17 @@
+{
+  "hash": "57e9335bb5a03110bd481612a77e7b0d",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Tariff Protection by Industry Group: A Transatlantic Comparison\"\ndate: 2025-03-19\nauthor:\n  - Houssein Guimbard\ndescription: \"On average, the United States and the European Union (EU) apply relatively low tariffs. How do the levels vary by industry group ?\"\ncategories: [\"CEPII blog\", \"Trade policy\", \"United States\", \"European Union\"]\nimage: fig-1.png\noriginal-url: https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1074\nlang: en\nother-links:\n  - text: Version française\n    icon: translate\n    href: ../../posts_fr/2025-03-19-tariff-protection-by-industry-transatlantic/index.html\n---\n\n*Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1074) on March 19, 2025.*\n\nIn 2022, taking their preferential agreements into account, the United States and the EU applied a similarly low average tariff on imports from the rest of the world: 2.2%. However, a breakdown by industry group reveals specific protections in the agri-food and textile sectors. The EU provides greater protection for its agriculture (11.3%) than the U.S. (5.3%), while average U.S. tariffs are higher in textiles (10.1% compared to 5.7% in the EU). In other sectors, the tariff and trade structures of both economies show low and very similar protection levels, with duties ranging between 3.1% and 0.3%. For example, the transport equipment is protected by an average tariff of 3.1% at EU borders and 3% in the U.S. The new and more protectionist U.S. trade policy is likely to change this landscape.\n\nTo find out more, see [CEPII Profiles](http://visualdata.cepii.fr/).\n\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![Average tariffs by industry group applied to imports from all partners in 2022 (%)](index_files/figure-typst/fig-industry-1.svg){#fig-industry width=100%}\n:::\n:::\n\n\n::: {.content-visible when-format=\"html\"}\n*[Original chart published on the CEPII blog](orig/fig-1-cepii.png).*\n:::\n\nNotes: The industry groups are sorted according to European tariff levels. The average tariff includes all preferential tariffs for each product-partner in each industry group. Calculated as a weighted average based on reference groups from the CEPII's [MAcMap-HS6](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=12) database, it is expressed as a percentage (see [Guimbard et al, 2012](https://www.sciencedirect.com/science/article/pii/S2110701713600463)). Temporary tariffs, such as anti-dumping or countervailing duties, are not considered in this calculation.\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": null,
+    "postProcess": false
+  }
+}

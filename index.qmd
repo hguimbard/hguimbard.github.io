@@ -1,0 +1,65 @@
+---
+title: "Houssein Guimbard"
+subtitle: "Economist"
+image: houssein_guimbard.jpg
+about:
+  # « jolla » : une seule colonne centrée (photo, liens, puis texte), page non scindée
+  template: jolla
+  image-shape: round
+  image-width: 10em
+  # Boutons : tous en nouvel onglet (target: _blank), sauf l'email
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/houssein-guimbard-347bb125
+      aria-label: LinkedIn
+      target: _blank
+      rel: noopener
+    - icon: github
+      text: GitHub
+      href: https://github.com/hguimbard
+      aria-label: GitHub
+      target: _blank
+      rel: noopener
+    # À COMPLÉTER : page personnelle IFE, quand elle existera (en attendant, site de l'IFE)
+    - icon: building
+      text: IFE
+      href: https://ife.eco/
+      aria-label: IFE personal page
+      target: _blank
+      rel: noopener
+    - icon: building
+      text: CEPII
+      href: https://www.cepii.fr/CEPII/en/page_perso/page_perso.asp?nom_complet=Houssein+Guimbard
+      aria-label: CEPII personal page
+      target: _blank
+      rel: noopener
+    - icon: envelope
+      text: Email
+      href: mailto:houssein.guimbard@sciencespo.fr
+      aria-label: Email
+---
+
+Welcome to my home page.
+
+I am a senior economist and the Chief Data Officer of [IFE](https://ife.eco/) (Institut Français d'Économie), in Paris. Before joining IFE in 2026, I spent more than twenty years at [CEPII](https://www.cepii.fr/), in the Trade Policies research program, where I was also Chief Data Officer.
+
+My research focuses on trade policy (WTO, trade agreements, tariffs and non-tariff measures) and international trade, with a particular interest in agriculture, energy and the environment. I am involved in the development of the computable general equilibrium model [MIRAGE](https://mirage-model.eu/){target="_blank" rel="noopener"}, and of the [MAcMap-HS6](data.qmd#macmap-hs6), [Product Level Trade Elasticities](data.qmd#product-level-trade-elasticities) and [U.S. Import Tariffs 2025-2026](data.qmd#us-import-tariffs-2025-2026) databases.
+
+I hold a PhD from Université Paris X and a Master’s degree in Energy, Environment and Transport Economics (EEET-EDDEE, formerly EERN), jointly offered by AgroParisTech, École Polytechnique, EHESS, ENPC and Université Paris X.
+
+## Research topics
+
+- Trade policy: tariffs, non-tariff measures, trade agreements, WTO
+- International trade
+- Agricultural trade and food security
+- Energy and environment
+- Applied general equilibrium modelling
+- Trade databases
+
+## Contact information
+
+**Email:** <houssein.guimbard@sciencespo.fr>\
+**IFE (Institut Français d'Économie)**\
+10 place de Catalogne\
+75014 Paris, France

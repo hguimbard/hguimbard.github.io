@@ -1,0 +1,94 @@
+---
+title: "The Trans-Pacific Partnership Will Tackle the Liberalisation of \"Sensitive\" Sectors"
+date: 2015-10-14
+author:
+  - Houssein Guimbard
+description: "One of the objectives of the TPP is to reduce or eliminate tariffs among its members. However, many trade agreements already exist between these countries, and many tariffs are already zero. Even so, eliminating the remaining ones, in potentially sensitive sectors, is ambitious."
+categories: ["CEPII blog", "Trade agreements", "Asia-Pacific"]
+image: listing.png
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=416
+original-title: "L'accord Transpacifique s'attellera à libéraliser des secteurs jugés « sensibles »"
+lang: en
+translated: true
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2015-10-14-tpp-liberalising-sensitive-sectors/index.html
+---
+
+*Translated from French. Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=416) on October 14, 2015.*
+
+A priori, the trade liberalisation commitments (the "tariff" component) made under the Trans-Pacific Partnership (TPP) are ambitious. However, the bilateral and regional relations of the 12 TPP countries are already governed by many trade agreements. Of the 66 bilateral relations between its members (as many possible agreements), 40 already benefit from tariff preferences, through 21 agreements already in force in October 2015 (Table 1).
+
+The first agreements were signed between geographically close partners, with obvious market opportunities or a strong will for regional integration. Australia and New Zealand signed a free trade agreement in the early 1980s, followed about ten years later by the ASEAN countries[^1], then by NAFTA[^2], in force for more than two decades.
+
+In the mid-2000s, the difficulties of multilateral negotiations opened the door to a new series of bilateral agreements. The Pacific area did not escape the phenomenon, and the second wave of agreements emerged, notably on the initiative of Chile and the United States. Chile, very prolific in the race for trade agreements, first turned to its partners on the American continent (Canada, Mexico and the United States), then to more distant partners (including the so-called P4 agreement, the precursor of the TPP). Chile has 8 agreements in force with other TPP members. The United States has also been very active (5 agreements with 6 partners). Finally, four TPP countries are also ASEAN members (Brunei, Malaysia, Singapore and Vietnam) and, through this regional agreement, have signed trade agreements with Japan, Australia and New Zealand.
+
+**Table 1. Trade agreements and regional trade of the Trans-Pacific Partnership countries**
+
+| Agreement | Entry into force | Number of countries in the agreement | Number of TPP countries | Trade (USD billion, 2013) |
+|:---|:---:|:---:|:---:|---:|
+| Japan - Australia | 2015 | 2 | 2 | 63.6 |
+| Chile - Vietnam | 2014 | 2 | 2 | 0.6 |
+| Japan - Peru | 2012 | 2 | 2 | 3.7 |
+| Chile - Malaysia | 2012 | 2 | 2 | 0.6 |
+| ASEAN - Australia - New Zealand | 2010 | 12 | 6 | 12.3 |
+| Australia - Chile | 2009 | 2 | 2 | 1.4 |
+| Canada - Peru | 2009 | 2 | 2 | 3.5 |
+| Singapore - Peru | 2009 | 2 | 2 | 0.1 |
+| USA - Peru | 2009 | 2 | 2 | 16.6 |
+| ASEAN - Japan | 2008 | 11 | 5 | 101.4 |
+| Chile - Japan | 2007 | 2 | 2 | 10.2 |
+| P4 (Brunei - Chile - New Zealand - Singapore) | 2006 | 4 | 4 | 3.4 |
+| Japan - Mexico | 2005 | 2 | 2 | 18.7 |
+| USA - Australia | 2005 | 2 | 2 | 33.0 |
+| USA - Chile | 2004 | 2 | 2 | 26.5 |
+| USA - Singapore | 2004 | 2 | 2 | 48.6 |
+| Chile - Mexico | 1999 | 2 | 2 | 3.9 |
+| Canada - Chile | 1997 | 2 | 2 | 3.1 |
+| NAFTA | 1994 | 3 | 3 | 1,056.1 |
+| ASEAN (AFTA) | 1992 | 10 | 4 | 87.8 |
+| Australia - New Zealand (ANZCERTA) | 1983 | 2 | 2 | 41.4 |
+
+*Source: WTO, BACI (2013, CEPII), authors' calculations.*\
+*Note: the ASEAN members of the TPP are Brunei, Malaysia, Singapore and Vietnam. The agreements they signed individually with Australia, New Zealand and Japan (before, or deepening, ASEAN's external relations) are not included in this table: Singapore - New Zealand (2001), Singapore - Japan (2002), Singapore - Australia (2003), Japan - Brunei (2008), Japan - Vietnam (2009) and Malaysia - Australia (2013).*
+
+Considering the TPP area as a whole without taking existing agreements into account can therefore be misleading. Intra-TPP trade amounted to USD 1,876.3 billion in 2013, or 10.2% of world trade. Trade already free of tariffs accounts for 76.8% of intra-TPP trade (and 81% of trade is covered by the 21 agreements in force in the area). NAFTA's share of intra-regional trade is significant: USD 1,056 billion, i.e. 56% of intra-TPP trade takes place between the United States, Canada and Mexico, most of it already circulating freely.
+
+In 2013, the average tariff between TPP countries was 1.9% (the tariff applied to the rest of the world is higher, 2.7%, and the world average is 4.5%). This relatively low rate hides large regional disparities (Table 2), and above all sectoral ones, with a small number of products that are highly protected because they are politically very sensitive.
+
+**Table 2. Average tariffs between the countries of the Trans-Pacific Partnership, 2013 (%)**
+
+| Importer \\ Exporter | Australia | Brunei | Canada | Chile | Japan | Malaysia | Mexico | New Zealand | Peru | Singapore | Vietnam | USA |
+|:---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Australia | | 0.0 | 2.1 | 0.1 | 4.6 | 0.0 | 3.9 | 0.0 | 0.6 | 0.0 | 0.6 | 0.4 |
+| Brunei | 0.3 | | 2.0 | 2.9 | 0.2 | 0.0 | 2.5 | 0.6 | 0.6 | 0.0 | 0.0 | 2.9 |
+| Canada | 1.7 | 0.1 | | 0.9 | 1.9 | 1.1 | 0.2 | **24.0** | 0.1 | 1.7 | 5.3 | 0.9 |
+| Chile | 6.0 | 0.0 | 0.5 | | 0.6 | 5.9 | 0.0 | 2.7 | 0.4 | 0.1 | 6.0 | 0.2 |
+| Japan | 4.6 | 0.0 | 2.3 | 1.4 | | 0.4 | 0.6 | **17.2** | 0.8 | 0.6 | 2.7 | 2.3 |
+| Malaysia | 4.5 | 0.8 | 6.3 | 8.3 | **14.0** | | **15.0** | 2.5 | 6.2 | 0.8 | 2.4 | 8.2 |
+| Mexico | **12.9** | 3.2 | 0.6 | 0.6 | 4.6 | 6.5 | | **22.9** | 7.1 | 4.7 | 9.0 | 0.2 |
+| New Zealand | 0.0 | 0.0 | 0.1 | 0.0 | 2.6 | 0.2 | 2.2 | | 0.6 | 0.0 | 2.7 | 1.7 |
+| Peru | 3.6 | 0.0 | 1.7 | 0.0 | 1.2 | 1.1 | 2.7 | 1.9 | | 0.8 | 2.7 | 1.5 |
+| Singapore | 0.0 | 0.0 | 0.5 | 0.0 | 0.0 | 0.0 | 6.7 | 0.0 | 0.0 | | 0.0 | 0.0 |
+| Vietnam | 1.8 | 0.2 | 5.1 | 6.6 | 4.6 | 1.7 | 4.7 | 3.9 | 6.0 | 4.5 | | 5.9 |
+| USA | 0.6 | 0.1 | 0.1 | 0.1 | 1.4 | 1.1 | 0.0 | 3.9 | 0.0 | 0.0 | 4.5 | |
+
+*Source: MAcMap-HS6, 2013 (ITC-CEPII). Tariffs are aggregated using MAcMap-HS6 weights (see Guimbard et al., 2012), which take exporters' trade structures into account. Authors' calculations.*\
+*Note: tariffs above 10% in bold.*
+
+National levels follow the pattern classically observed worldwide: developed countries appear less protectionist than developing ones. The United States applies an average protection of 0.8% to its TPP partners, Singapore 1%, New Zealand 1.4%, Canada 1.6%, Australia 1.9% and Japan 2%. The other countries (except Peru, 1.6%) generally apply higher tariffs (Brunei 2%, Mexico 2.2%, Vietnam 4.2% and Malaysia 8.2%). Chile remains a special case: because of its large number of free trade agreements, it applies an average tariff of only 0.7% to its partners. New Zealand and Australia appear rather penalised as exporters, because they are very competitive in agricultural sectors (meat, dairy products).
+
+Given the number of tariff lines (at the HS6 level, i.e. about 5,000 products) for which applied duties are already zero (almost 70%), the remaining tariffs are fairly high (almost 8% on average), mainly concentrated in agriculture, but not only. All 12 TPP countries have products on which they apply tariffs above 30%, i.e. tariff peaks. Canada still protects its dairy products (including against the United States, with an average duty of almost 130%), notably through a system of tariff-rate quotas. Besides rice (about 220% on average), Japan applies high duties on beef (38.5%) and pork (almost 50%). The possibly sensitive sectors for Australia (37% on Japanese cars) and New Zealand (84% on second-hand clothing) are rather industrial. While U.S. tariff peaks are mainly agricultural, sectoral stakes also exist in manufacturing (cars). For less developed countries, concessions may be just as problematic, given the number of high tariffs. Vis-à-vis all TPP members, Mexico has 2,663 tariffs above 30% (textiles, cars...), Malaysia 2,337 (textiles, vehicles, flat-rolled iron or steel products...) and Vietnam 1,672 (tobacco, cars and textiles).
+
+The announcements (significant cuts in Japan's import protection on beef and pork, or in U.S. protection on cars, for example) reveal a will to reduce protection in these very sensitive sectors, with potentially very large effects. However, safeguard mechanisms make it possible to legitimately protect industries temporarily in difficulty. Moreover, the products totally or partially excluded from the final text are not yet known. Between a strong ambition for regional integration and equally important national interests, the dispute settlement system, modelled on that of the WTO, may have its work cut out.
+
+**References**
+
+CEPII, [Market Access Map database (MAcMap-HS6)](http://www.cepii.fr/cepii/fr/bdd_modele/presentation.asp?id=12).
+
+Guimbard H., Jean S., Mimouni M. and Pichot X. (2012), "MAcMap-HS6 2007, an Exhaustive and Consistent Measure of Applied Protection in 2007", *International Economics*, 130, 99--122.
+
+[^1]: ASEAN is a political grouping of 10 countries created in 1967. Its trade integration is relatively recent and still ongoing, the very large differences in development explaining longer tariff dismantling schedules for the poorest countries.
+
+[^2]: NAFTA groups Canada, the United States and Mexico.

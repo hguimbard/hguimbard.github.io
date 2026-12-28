@@ -1,0 +1,17 @@
+{
+  "hash": "56d6720f3aa3c527a90ac2f6481d1c28",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Transatlantic Tariff Negotiation: \\\"Positive versus Negative\\\" List Strategy for the European Union\"\ndate: 2025-07-01\nauthor:\n  - Antoine Bouët\n  - Houssein Guimbard\n  - Pauline Wibaux\n  - Yu Zheng\ndescription: \"How can Europe identify the threat of trade retaliation that allows it to establish the strongest negotiating position in dealing with the United States in merchandise trade alone?\"\ncategories: [\"CEPII blog\", \"Trade policy\", \"United States\", \"European Union\"]\nimage: fig-1.png\noriginal-url: https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1096\nlang: en\nother-links:\n  - text: Version française\n    icon: translate\n    href: ../../posts_fr/2025-07-01-transatlantic-negotiation-positive-negative-lists/index.html\n---\n\n*Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1096) on July 1, 2025.*\n\nThe European Union's (EU) trade dependence on the United States can be summarized with two lists of goods: one \"negative,\" the other \"positive.\" The first covers goods for which the EU is dependent on imports: increasing tariffs on the 412 products on this list---with supply structures showing vulnerabilities---would threaten the resilience of European value chains.\n\nThe second list includes 1,064 products for which the EU accounts for at least 20% of US exports. [Estimates using CEPII's analytical tools show](https://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=14659) that to inflict market losses on the US equivalent to those suffered by European exporters due to a 10-point increase in US tariffs, the EU would need to match it with a 40-point tariff on American products in this \"positive\" list. Such a move could trigger a costly spiral of trade conflict for both parties.\n\nTo find out more, read [Quelle stratégie pour l'Union européenne face au protectionnisme américain ?](https://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=14659)\n\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![The EU's \"positive\" list with respect to the United States: number of non-dependent EU products for which the EU accounts for 20% or more of U.S. exports, by section of the Harmonized System](index_files/figure-typst/fig-positive-1.svg){#fig-positive width=100%}\n:::\n:::\n\n\n::: {.content-visible when-format=\"html\"}\n*[Original chart published on the CEPII blog](orig/fig-1-cepii.png).*\n:::\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": null,
+    "postProcess": false
+  }
+}

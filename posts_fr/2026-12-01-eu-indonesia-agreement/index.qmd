@@ -1,0 +1,95 @@
+---
+title: "Accord UE–Indonésie : l'Europe gagne un marché, l'Indonésie sauve ses préférences"
+date: 2026-12-01
+author:
+  - Houssein Guimbard
+description: "Signé le 21 novembre 2026, l'accord entre l'Union européenne et l'Indonésie supprimera presque tous les droits de douane entre les deux partenaires. Pour l'UE, l'enjeu est d'abord l'accès au marché indonésien : ses produits y acquittent 9,0 % de droits en moyenne, et jusqu'à 50 % pour les automobiles. Elle compte aussi sécuriser ses approvisionnements en matières premières, nickel en tête, mais l'accord laisse à l'Indonésie l'essentiel de ses restrictions à l'exportation. Pour l'Indonésie, qui perd le 1er janvier 2027 les préférences du système européen de préférences généralisées (SPG), l'accord évite surtout un retour au droit commun : ses exportations vers l'UE supportent aujourd'hui un droit moyen de 2,6 %, qui passerait à 4,1 % sans le SPG."
+categories: ["Blog de l'IFE", "Accords commerciaux", "Union européenne", "Asie-Pacifique"]
+image: image.jpg
+bibliography: references.bib
+original-url: https://ife.eco/ofce/blog2024/fr/2026/20261201_HG/index.html
+lang: fr
+other-links:
+  - text: English version
+    icon: translate
+    href: ../../posts/2026-12-01-eu-indonesia-agreement/index.html
+---
+
+*Publié sur le [blog de l'OFCE](https://ife.eco/ofce/blog2024/fr/2026/20261201_HG/index.html) (IFE) le 1er décembre 2026.*
+
+```{r}
+#| label: setup
+#| include: false
+library(tidyverse)
+tab <- read_csv("tab_blog.csv", col_types = cols(importateur = "c", exportateur = "c", ligne = "c"))
+source("tableau_flextable.R")
+## PDF : première colonne élargie (libellés à espaces insécables, qui ne passent pas à la ligne)
+largeur_pdf <- \(ft) if (knitr::is_html_output()) ft else
+  ft |> flextable::set_table_properties(layout = "fixed") |> flextable::width(j = 1, width = 2.2) |>
+    flextable::width(j = -1, width = 0.68) |> flextable::fontsize(size = 8, part = "all")
+```
+
+**Signé le 21 novembre 2026, l'accord entre l'Union européenne et l'Indonésie supprimera presque tous les droits de douane entre les deux partenaires. Pour l'UE, l'enjeu est d'abord l'accès au marché indonésien : ses produits y acquittent 9,0 % de droits en moyenne, et jusqu'à 50 % pour les automobiles. Elle compte aussi sécuriser ses approvisionnements en matières premières, nickel en tête, mais l'accord laisse à l'Indonésie l'essentiel de ses restrictions à l'exportation. Pour l'Indonésie, qui perd le 1^er^ janvier 2027 les préférences du système européen de préférences généralisées (SPG), l'accord évite surtout un retour au droit commun : ses exportations vers l'UE supportent aujourd'hui un droit moyen de 2,6 %, qui passerait à 4,1 % sans le SPG.**
+
+Après dix ans de négociations, ouvertes en juillet 2016 et conclues le 23 septembre 2025, l'Union européenne et l'Indonésie ont signé le 21 novembre 2026 un accord de partenariat économique global (CEPA), accompagné d'un accord de protection des investissements. Le Conseil en avait autorisé la signature et l'application provisoire le 18 novembre [@conseil2026cepa] ; le Parlement européen doit encore l'approuver. Les deux parties sont pressées : classée depuis trois ans par la Banque mondiale parmi les pays à revenu intermédiaire supérieur, l'Indonésie sort du SPG de l'UE le 1^er^ janvier 2027. Sans accord, ses exportations acquitteraient alors le droit de la nation la plus favorisée (NPF), celui que l'UE applique à tous les membres de l'OMC.
+
+```{=html}
+
+```
+
+## Un petit fournisseur de l'UE, un débouché important pour l'Indonésie
+
+En 2024, l'UE a importé pour 21,1 milliards de dollars de marchandises indonésiennes et en a exporté pour 12,3 milliards [@gaulier2010baci]. L'Indonésie n'est que le 29^e^ fournisseur de l'UE (0,8 % de ses importations extra-communautaires), mais l'UE est son 4^e^ fournisseur (5,3 % de ses importations) et son 5^e^ client. Les achats européens se concentrent sur quelques produits : graisses et huiles, surtout l'huile de palme et ses dérivés (2,6 milliards de dollars), chaussures (2,3 milliards), minerais de cuivre (1,2 milliard), caoutchouc et acier. Pour les graisses et huiles, l'Indonésie pèse lourd : elle fournit 22 % des exportations mondiales et 15 % des importations extra-UE. L'UE, elle, vend surtout des machines, des automobiles, des instruments et des médicaments. Elle réalise 47 % des exportations mondiales de produits pharmaceutiques et fournit 42 % des importations indonésiennes de ces produits.
+
+## Des droits indonésiens trois fois plus élevés que les droits européens
+
+L'UE applique aux produits indonésiens un droit moyen de 2,6 % (@tbl-ue)[^1]. Le SPG y est pour beaucoup : sans lui, le droit NPF moyen serait de 4,1 %. Calculés sur le commerce de 2024, les droits perçus par l'UE atteignent 707 millions de dollars ; ils passeraient à 1 085 millions sans le SPG. Deux produits phares de l'Indonésie en représentent 60 %. L'huile de palme, qui ne bénéficie pas du SPG, acquitte le plein droit NPF : 8,7 % en moyenne pour le chapitre des graisses et huiles. Les chaussures restent taxées à 8,6 % malgré le SPG (13,0 % au NPF). En dehors des vêtements, taxés autour de 9 %, les autres grands postes (minerais, caoutchouc, acier, machines, produits chimiques) entrent en franchise ou presque.
+
+[^1]: Les droits de douane moyens (exprimés en %) sont agrégés par la méthode des groupes de référence [@guimbard2012macmap] pour limiter l'endogénéité entre le commerce et les droits de douane (un droit élevé minore, voire annule, le commerce : utiliser le commerce bilatéral comme pondération aboutit à une baisse mécanique du droit de douane moyen). Pondérées par le commerce bilatéral de 2024, les moyennes seraient de 3,4 % pour l'UE (5,1 % au NPF) et de 6,9 % pour l'Indonésie.
+
+::: {#tbl-ue}
+
+```{r}
+tableau_blog(tab, "918", "fr") |> largeur_pdf()
+```
+
+Droits de douane de l'UE sur les produits indonésiens et commerce correspondant
+
+:::
+
+L'Indonésie, elle, applique un droit moyen de 9,0 % aux produits européens (@tbl-idn) : 16,4 % pour les produits agricoles et 8,1 % pour les produits industriels. Les automobiles sont les plus taxées : 26,7 % en moyenne, et jusqu'à 50 % pour certains véhicules. Les préparations alimentaires (34 %) et les huiles essentielles et cosmétiques (21 %) le sont aussi fortement ; le vin acquitte 90 % et les spiritueux 150 %. Au total, les droits indonésiens sur les produits européens atteignent 854 millions de dollars, dont 198 millions sur les automobiles et 169 millions sur les machines.
+
+::: {#tbl-idn}
+
+```{r}
+tableau_blog(tab, "360", "fr") |> largeur_pdf()
+```
+
+Droits de douane de l'Indonésie sur les produits européens et commerce correspondant
+
+:::
+
+## Ce que change le calendrier de l'accord
+
+Le calendrier de démantèlement suit un schéma classique des accords commerciaux de l'UE. La plupart des droits disparaissent dès l'entrée en vigueur. Les produits plus sensibles, ceux dont les producteurs sont les plus exposés à la concurrence du partenaire et dont les filières réclament une protection, sont libéralisés progressivement, sur trois à quinze ans, ce qui leur laisse le temps de s'adapter. Les plus sensibles sont exclus, ou seulement ouverts dans la limite de contingents. Les accords précédents de l'UE procèdent de la même façon. Dans l'accord avec le Vietnam, le riz et le sucre vietnamiens n'entrent en franchise que sous contingent, et le Vietnam ne supprime ses droits sur les automobiles européennes (78 %) qu'en dix ans. Dans l'accord avec le Mercosur, l'UE limite la viande bovine à 99 000 tonnes, au droit réduit de 7,5 % (1,5 % de la production européenne [@commission_mercosur]).
+
+Pour les produits indonésiens, l'UE supprime 90 % de ses lignes tarifaires dès l'entrée en vigueur. En valeur, cela libère 59 % de ses importations venant d'Indonésie ; avec les 33 % qui entraient déjà en franchise NPF, 92 % des exportations indonésiennes vers l'UE ne paient plus aucun droit dès la première année. Le droit moyen tombe à 0,8 % à l'entrée en vigueur, puis à 0,1 % à terme. La principale concession porte sur l'huile de palme, dont toutes les lignes sont en franchise immédiate. Un protocole sur l'huile de palme durable accompagne l'accord, sans déroger aux règles européennes : pour être vendue dans l'UE, l'huile de palme indonésienne devra toujours satisfaire aux exigences européennes de durabilité, comme celles du règlement sur la déforestation importée ([protocole, art. 2, § 3](https://circabc.europa.eu/rest/download/149e435b-c2c5-421e-b94b-dcbf980f40f3#page=2)). L'UE exclut ses produits les plus sensibles (riz, sucre, éthanol, volailles, œufs, sorbitol, certains contreplaqués) et en ouvre d'autres par de petits contingents à droit nul : 800 tonnes de thon en conserve et 5 000 tonnes de longes de thon (de l'ordre de 0,1 % et de 1 % de la consommation de thon de l'UE, en équivalent poids vif [@eumofa2025]), 8 000 tonnes de produits sucrés (0,06 % de la consommation de sucre de l'UE [@commission2026sucre])… Les droits perçus tomberaient à 115 millions de dollars à l'entrée en vigueur, puis à 19 millions à terme, surtout sur le thon. L'accord peut toutefois relever temporairement certains droits, car les baisses se calculent à partir du droit NPF et non du droit SPG. Pour 141 produits, le droit de la première année dépasse ainsi celui du SPG de 2022 : le beurre de cacao, par exemple, passe de 4,2 % à 6,4 % avant d'être exempté à terme. Le surcoût reste faible (30 millions de dollars) au regard de la perte du SPG.
+
+L'Indonésie ouvre son marché plus progressivement : 79 % de ses lignes tarifaires sont en franchise dès l'entrée en vigueur. En valeur, 53 % de ses importations venant de l'UE sont libéralisées immédiatement et 31 % progressivement. Son droit moyen passe de 9,0 % à 4,3 % à l'entrée en vigueur, puis à 1,2 % à terme. L'automobile est le secteur le plus concerné : le droit moyen sur les véhicules tombe de 26,7 % à 17,6 % à l'entrée en vigueur, puis à zéro à terme ; celui des voitures à essence de 1,5 à 3 litres de cylindrée passe ainsi de 36 % à zéro. L'agriculture reste en revanche protégée, avec un droit moyen de 11,4 % à terme. L'Indonésie exclut le riz, le sucre, le tabac, la bière et l'éthanol, ainsi que le PVC, les polyesters et quelques lignes d'acier et de machines. Le vin et les spiritueux relèvent de contingents au droit de 5 % (1 985 et 400 tonnes), qui couvrent à peu près les volumes exportés par l'UE en 2024 ; au-delà, les droits de 90 % et 150 % demeurent. Les droits sur les volailles restent au taux de base : leur réduction de moitié est prévue, sans date précisée. Les droits perçus par l'Indonésie sur les produits européens tombent de 854 à 342 millions de dollars dès la première année, puis à 84 millions à terme.
+
+## L'essentiel hors du tarif : le nickel
+
+Pour l'UE, l'Indonésie est aussi un fournisseur de matières premières essentielles à la transition énergétique, à commencer par le nickel, dont elle assure plus de la moitié de la production minière mondiale [@usgs2026nickel]. Le nickel entre dans l'acier inoxydable et, de plus en plus, dans les cathodes des batteries des voitures électriques ; l'UE classe le nickel de qualité batterie parmi ses matières premières stratégiques. Or l'accord laisse à Jakarta l'essentiel de sa politique de transformation locale des minerais. Il ne vise pas nommément l'interdiction d'exporter du minerai de nickel, que l'UE a contestée à l'OMC : un groupe spécial l'a condamnée en 2022 (DS592), mais l'Indonésie a fait appel devant un Organe d'appel paralysé, ce qui bloque l'affaire. L'accord reprend seulement la règle du GATT sur les restrictions quantitatives (art. 2.8). L'interdiction des droits à l'exportation (art. 2.6) ne s'applique ni aux droits en vigueur au 13 juillet 2025, ni aux droits futurs sur les minerais et concentrés non fondus (chapitres 25 et 26 du SH) ; les autres droits futurs doivent seulement être réduits de moitié pour l'UE. L'accord interdit aussi le double prix (art. 14.14), c'est-à-dire le fait de vendre une matière première plus cher à l'exportation que sur le marché intérieur pour réserver aux industriels locaux un approvisionnement moins coûteux. Mais cette interdiction exclut expressément les droits à l'exportation autorisés, qui produisent pourtant le même effet.
+
+## Conclusion
+
+En droits de douane, l'accord est asymétrique. L'Indonésie, qui part de plus haut, ramène son droit moyen de 9,0 % à 4,3 % dès l'entrée en vigueur, puis à 1,2 % à terme : aux prix et volumes de 2024, les exportateurs européens économiseraient environ 510 millions de dollars de droits la première année et 770 millions à terme. L'UE abaisse le sien de 2,6 % (4,1 % sans le SPG) à 0,8 % dès l'entrée en vigueur, puis à 0,1 % à terme. Pour l'Indonésie, le gain est d'abord défensif : l'accord pérennise et élargit des préférences qui allaient disparaître, et il ouvre le marché européen à son huile de palme. À terme, ses exportateurs économiseraient 690 millions de dollars par rapport au SPG, et près de 1,1 milliard par rapport au droit NPF qui s'appliquerait sans accord. Pour l'UE, l'accès au marché indonésien progresse nettement ; la sécurisation des matières premières, elle, reste limitée. Reste le calendrier : l'application provisoire ne commencera qu'une fois achevées les procédures internes des deux parties. Si elle intervient après le 1^er^ janvier 2027, les exportateurs indonésiens paieront entre-temps le droit NPF.
+
+```{=html}
+
+```
+
+## Références
+
+::: {#refs}
+:::

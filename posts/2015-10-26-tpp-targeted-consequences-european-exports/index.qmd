@@ -1,0 +1,114 @@
+---
+title: "The Very Targeted Consequences of the Trans-Pacific Partnership for European Exports"
+date: 2015-10-26
+author:
+  - Houssein Guimbard
+description: "The impact of the Trans-Pacific Partnership on the EU will be quite marginal at the macroeconomic level. But at the sectoral level, some exports could be affected, notably cars on ASEAN and Oceanian markets, and white meat in Japan."
+categories: ["CEPII blog", "Trade agreements", "Asia-Pacific", "European Union"]
+image: listing.png
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=426
+original-title: "Les conséquences très ciblées du Partenariat Transpacifique sur les exportations européennes"
+lang: en
+translated: true
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2015-10-26-tpp-targeted-consequences-european-exports/index.html
+---
+
+*Translated from French. Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=426) on October 26, 2015.*
+
+Trade integration within a region often comes at the expense of the rest of the world. Products traded between members of the region benefit from lower prices (through lower tariffs) or easier market access, which make them more competitive than products from countries outside the region. In this respect, should European exporters worry about the future Trans-Pacific Partnership (TPP)? In the short run, probably not. But what about a somewhat longer horizon? We tried to answer this question by simulating the effects of the TPP on the European Union[^1].
+
+The trade topics covered by the TPP are many and hard to integrate into a quantitative model. However, a simplified simulation can help identify the overall and sectoral stakes for the EU.
+
+In the absence of an official text, we simulate a very stylised TPP: full elimination of tariffs and a limited reduction of non-tariff barriers between the 12 countries concerned. In reality, despite ambitious announcements, not all tariffs will probably be eliminated; a few very sensitive products will remain, which each State will protect with tariffs or tariff-rate quotas. Our scenario therefore certainly overestimates the final deal.
+
+As regards non-tariff barriers to trade, the limited reduction we model takes the form of a 10% cut in the costs of trading products between TPP members[^2]. This assumption corresponds to a moderate ambition in the convergence of sanitary or technical standards.
+
+We present medium-term results (2025), comparing a world in which the TPP is ratified (assuming it enters into force in 2016) with a world in which it is not[^3].
+
+At the macroeconomic level, the impact on the European Union is negligible (-0.01% change in GDP and real income in 2025). The main reason is that TPP countries are already highly integrated through a large network of trade agreements (NAFTA, ANZCERTA, ASEAN, Australia-USA...), as shown in a [previous post](../2015-10-14-tpp-liberalising-sensitive-sectors/index.qmd). Tariff cuts can therefore only have limited impacts overall[^4], since a large share of trade already takes place under free trade.
+
+EU exports to the TPP area would fall by 0.7% in 2025, i.e. USD 7.1 billion; EU exports to the rest of the world (including intra-EU28 trade) would be slightly reduced (-0.03%); overall, EU exports would fall by 0.12%, i.e. USD 9 billion (Table 1).
+
+Agricultural exports fall the most: -6.2%. Manufacturing, whose economic weight is larger, falls less (-1.0%). The effects on services are positive, but they are only indirect effects, since we implicitly assume that the agreement does not affect the costs of trading services.
+
+**Table 1. Initial EU exports and change following the TPP, by broad sector, 2025**
+
+| Sector | Exports to TPP: initial | Change (\$) | Change (%) | Total exports: initial | Change (\$) | Change (%) |
+|:---|---:|---:|---:|---:|---:|---:|
+| Total | 1,035,404 | -7,109 | -0.7 | 7,860,463 | -9,040 | -0.1 |
+| Agriculture | 47,440 | -2,964 | -6.2 | 681,477 | -3,303 | -0.5 |
+| Manufacturing | 665,208 | -6,574 | -1.0 | 5,517,210 | -8,256 | -0.1 |
+| Services | 322,757 | 2,429 | 0.8 | 1,661,776 | 2,518 | 0.2 |
+
+*Source: MIRAGE model, 2025. Values in USD million of 2011. Authors' calculations.*
+
+On TPP destinations, the EU loses market shares in each area. The impact on European exports is -0.3% to NAFTA, -1.2% to ASEAN4, -2.2% to Australia-New Zealand, -0.8% to Chile-Peru and -1.1% to Japan[^5].
+
+Table 2 details these impacts for 20 product categories (13 agricultural and food, 7 industrial), sorted by decreasing impact on exports to all TPP destinations. On some destinations, European exports increase following the TPP: the EU can benefit from the fact that the production capacities of some TPP countries become more oriented towards exports to the other countries of the region, freeing up room on their domestic markets that EU exporters can take.
+
+The largest impacts are the following.
+
+In agriculture and food:
+
+- white meat[^6] exports to the TPP area fall by 41% (almost USD 1.5 billion), European exporters being crowded out by U.S. and Canadian exporters;
+- dairy exports fall by 20% (about USD 650 million, the EU facing competition from New Zealand and the United States in this sector);
+- cereals fall by 10% (exports being smaller, the loss amounts to about USD 14 million).
+
+In manufacturing, relative changes are smaller, but monetary losses are substantial. The vehicle sector loses USD 3.7 billion on TPP markets (but gains in Japan); machinery loses USD 1.2 billion (but also gains in Japan).
+
+In short, the macroeconomic impact of the TPP is marginal for the European Union, but the stakes can be significant for a few European export industries. Finer product-level analyses in the most affected sectors would be needed to draw operational conclusions, taking into account the specificities of each case.
+
+Moreover, some very important and innovative aspects of the TPP are hard to take into account in models, which could lead to underestimating the EU's possible losses. Changes in rules of origin (cumulation between TPP countries could change how some multinational firms split their value chains), the new regulation of public procurement or changes in intellectual property (patent duration in some sectors) are all aspects that would also be worth studying.
+
+**Table 2. Impacts on European exports to TPP countries, by area and sector, 2025**
+
+| Sector | Type | TPP (\$) | TPP (%) | NAFTA | ASEAN4 | AUNZ | Chile & Peru | Japan | Total change (\$) | Total change (%) |
+|:---|:---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Vehicles | Ind. | -3,712 | -2.6 | -783 | -1,223 | -2,255 | -43 | 594 | -4,172 | -0.4 |
+| White meat | Agr. | -1,457 | -41.3 | -110 | -55 | -23 | -2 | -1,269 | -1,713 | -2.9 |
+| Machinery | Ind. | -1,208 | -0.7 | -582 | -407 | -298 | -78 | 156 | -1,277 | -0.1 |
+| Chemicals | Ind. | -689 | -0.4 | -351 | -221 | -55 | -57 | -4 | -1,130 | -0.1 |
+| Dairy products | Agr. | -648 | -20.0 | -290 | 101 | 25 | -1 | -484 | -599 | -0.9 |
+| Other food | Agr. | -619 | -4.3 | -325 | -36 | 99 | -3 | -355 | -798 | -0.4 |
+| Metals | Ind. | -554 | -1.3 | -64 | -569 | -17 | -6 | 101 | -1,163 | -0.2 |
+| Textiles | Ind. | -550 | -3.2 | -525 | 138 | -23 | -10 | -130 | -835 | -0.3 |
+| Beverages and tobacco | Agr. | -110 | -0.5 | -6 | -60 | 9 | -1 | -52 | -130 | -0.1 |
+| Vegetable oils and fats | Agr. | -51 | -2.4 | -27 | 2 | 2 | -0 | -28 | -79 | -0.3 |
+| Other crops | Agr. | -32 | -2.7 | 13 | -34 | 2 | -1 | -12 | -32 | -0.1 |
+| Electronics | Ind. | -29 | -0.1 | -48 | 1 | -9 | -8 | 34 | -120 | -0.0 |
+| Other industries | Ind. | -19 | -0.0 | -3 | -21 | 24 | -18 | -1 | -41 | -0.0 |
+| Cereals | Agr. | -14 | -10.2 | 1 | 1 | 1 | 0 | -17 | -13 | -0.1 |
+| Animal products | Agr. | -12 | -2.8 | 12 | 2 | 0 | -0 | -26 | -87 | -0.4 |
+| Red meat | Agr. | -9 | -7.2 | -2 | -0 | 1 | -0 | -8 | 52 | 0.2 |
+| Livestock | Agr. | -8 | -2.4 | 7 | 0 | 6 | -0 | -22 | -7 | -0.1 |
+| Fruits and vegetables | Agr. | -4 | -0.6 | -0 | -0 | 1 | -0 | -4 | -1 | -0.0 |
+| Fishing | Agr. | -3 | -0.8 | -0 | 0 | 1 | 0 | -3 | -8 | -0.1 |
+| Sugar | Agr. | -1 | -2.1 | -1 | 1 | 0 | -0 | -1 | -10 | -0.1 |
+
+*Source: MIRAGE model, 2025. Values in USD million of 2011. Authors' calculations.*\
+*Note: NAFTA (Canada, Mexico, USA); ASEAN4 (Brunei, Malaysia, Singapore, Vietnam); AUNZ (Australia, New Zealand). Changes by area in USD million.*
+
+**References**
+
+CEPII, [MIRAGE model](http://www.cepii.fr/CEPII/fr/bdd_modele/presentation.asp?id=14).
+
+Disdier A.C., Emlinger C. and Fouré J. (2015), "[Atlantic versus Pacific Agreement in Agri-food Sectors: Does the Winner Take it All?](http://www.cepii.fr/CEPII/fr/publications/wp/abstract.asp?NoDoc=8100)", CEPII Working Paper N°2015-10.
+
+Guimbard H. and Le Goff M. (2014), "[Mega-deals: What Consequences for sub-Saharan Africa?](http://www.cepii.fr/CEPII/fr/publications/wp/abstract.asp?NoDoc=7663)", CEPII Working Paper N°2014-28.
+
+Kee H.L., Nicita A. and Olarreaga M. (2009), "Estimating Trade Restrictiveness Indices", *The Economic Journal*, 119, 172--199.
+
+[^1]: CEPII has already assessed the consequences of this agreement (see [Guimbard and Le Goff, 2014](http://www.cepii.fr/CEPII/fr/publications/wp/abstract.asp?NoDoc=7663), and [Disdier et al., 2015](http://www.cepii.fr/CEPII/fr/publications/wp/abstract.asp?NoDoc=8100)). In this post, we use the same methodology (the *MIRAGE* model), but with more recent data on production structures, trade and tariffs, and a specific focus on the EU's relations with the TPP area. This conceptual framework ensures the consistency of agents' microeconomic behaviour. The results confirm CEPII's previous studies on the subject.
+
+[^2]: Initial costs are taken from the econometric estimates of the trade impact of non-tariff measures by Kee et al. (2009).
+
+[^3]: The situation without the TPP includes neither unratified trade agreements (for example, EU-Canada) nor those under negotiation (for example, EU-USA).
+
+[^4]: Our simulation results show an increase in the TPP area's GDP of 0.2% and in its real income of 0.15% (compared with the situation without the TPP, in 2030).
+
+[^5]: For Canada (-1.3%), the assessment does not take into account the agreement that Canada and the EU could implement in the coming years (not yet ratified), which would tend to limit the losses of European exporters on this market.
+
+[^6]: The model does not distinguish between types of meat. However, in 2013, 65% of EU white meat exports to the TPP were pork (the main destination being Japan).

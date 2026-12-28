@@ -1,0 +1,62 @@
+---
+title: "\"Tariffs Are Coming\": Tariff Threats and Power Plays under Trump II"
+date: 2025-02-10
+author:
+  - Antoine Bouët
+  - Houssein Guimbard
+  - Yu Zheng
+description: "Trump's second presidency is living in Game of Thrones time. A cold winter wind is blowing, laden with tariffs, threats and blackmail. The strategy: closing the domestic market to extract concessions. Probably a short-term victory. In the long run, a risk that the European Union and China turn away and sail to other waters."
+categories: ["CEPII blog", "Trade policy", "United States"]
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=1062
+original-title: "« Tariffs are coming » : menace de taxes douanières et rapports de force sous Trump II"
+lang: en
+translated: true
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2025-02-10-tariffs-are-coming-trump-ii/index.html
+---
+
+*Translated from French. Originally published in [The Conversation](https://theconversation.com/tariffs-are-coming-menace-de-taxes-douanieres-et-rapports-de-force-sous-trump-ii-249289) (French edition) under a Creative Commons licence, and republished on the [CEPII blog](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=1062) on February 10, 2025.*
+
+Right after his inauguration, Donald Trump promised [25%](https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-imposes-tariffs-on-imports-from-canada-mexico-and-china/) tariffs on all imports from Canada (except oil and energy products) and Mexico, as well as a 10-percentage-point increase in import duties on Chinese products. Donald Trump blamed his two North American neighbours in particular for excessive immigration into the United States and massive fentanyl trafficking (a highly addictive and lethal opioid that has become a major cause of death). As for China, it has become, for many reasons, a traditional adversary of the United States.
+
+These additional tariffs were then confirmed, but on [February 4, 2025](https://www.huffingtonpost.fr/international/article/donald-trump-suspend-finalement-les-droits-de-douane-contre-le-mexique-et-le-canada-mais-a-quoi-joue-t-il_245772.html) the Canadian and Mexican governments negotiated a one-month delay in their application. In return, both governments took measures in line with U.S. demands: they agreed to deploy [10,000 troops](https://www.lefigaro.fr/international/mexique-le-gouvernement-commence-a-deployer-10-000-soldats-a-la-frontiere-avec-les-etats-unis-20250204) at their borders, and Canadian Prime Minister Justin Trudeau added [\$138 million](https://ici.radio-canada.ca/nouvelle/2138054/lutte-fentanyl-tsar-trump-trudeau-tarifs) of funding to fight organised crime and fentanyl trafficking.
+
+## The end of North American free trade
+
+The economic implications of these tariffs would have been very damaging for the three North American economies, with a particularly strong impact on Canada and Mexico, most of whose merchandise exports [(73% and 76% in 2022)](https://donnees.banquemondiale.org/indicateur/TX.VAL.MRCH.CD.WT) go to their U.S. neighbour.
+
+Simulations with CEPII's [MIRAGE](https://www.cepii.fr/cepii/fr/bdd_modele/bdd_modele_item.asp?id=14) model confirm this. In 2030, once these decisions would have had their full effects, real GDP losses would have reached 3% in Canada and 7.2% in Mexico; even more, 4.6% and 9.3% respectively, had these countries retaliated by applying tariffs of the same size to imports from the United States. In both countries, activity losses would have been massive in cars and car parts, machinery and electrical products, electronics and optical products, and textiles: falls of 15 to 50% in real value added depending on the country and scenario. Such impacts obviously reflect the collapse in their export volumes: between 35% and 46% for Mexico, and 27% and 39% for Canada. Both economies are relatively open: [trade accounts for](https://www.wto.org/french/res_f/booksp_f/wtr23_f/wtr23_f.pdf) 32% of Canada's GDP and 40% of Mexico's in 2022. Exports are therefore a crucial activity for them.
+
+*See also (in French): [France 24 video on the U.S. tariff announcements](https://www.youtube.com/watch?v=SZ7bhu_TkZA).*
+
+The impact would also have been damaging, though to a lesser extent, for the U.S. economy, with a 0.4% fall in its real GDP, and 0.9% in case of retaliation. With the development of [global value chains](https://theconversation.com/resilience-climatique-des-entreprises-comment-preserver-son-avantage-concurrentiel-245803), tariffs have become a less attractive instrument to revive local production. [North American car makers](https://theconversation.com/quel-impact-des-droits-de-douane-trump-20-dans-lautomobile-249237) have developed "ecosystems" relying on intensive trade in intermediate and final goods between the three countries of the North American free trade agreement. But these value chains are efficient only when trade between the three countries is free of tariffs. Besides hurting U.S. households' purchasing power through higher consumer prices, tariffs would directly harm the competitiveness of firms located in the United States.
+
+## The European Union, the big winner?
+
+By contrast, countries not subject to these new protectionist measures, which therefore face relatively lower trade barriers on the U.S. market, gain market shares and see their real GDP increase.
+
+This is the case of France (+0.2% in the scenario with retaliation), Germany (+0.3%) and the rest of the European Union (+0.2%). [French exports](https://theconversation.com/contrairement-au-made-in-france-le-made-by-france-se-porte-relativement-bien-226180) of goods to the United States increase by 15%, because their Canadian, Mexican or Chinese competitors are penalised in their access to the U.S. market.
+
+This illustrates what economists call ["multilateral resistance"](https://shs.cairn.info/revue-economique-2007-5-page-1055): French exports to the United States depend not only on trade barriers between the two countries, but also on those the United States applies to France's competitors. When the latter are taxed more heavily, French exports to the United States increase. Likewise, the more Canada taxes U.S. products in retaliation, the more Canadian households buy products from the United States' competitors, in particular France. The sectors that would have benefited most in France and Germany are cars and car parts, machinery and electrical products, and metals and related products.
+
+The key point of this protectionist episode is the power play the U.S. administration imposed on its two neighbours, as it did at the end of January 2025 with the Colombian government when it refused the landing of U.S. military aircraft carrying immigrants deported from the United States. The U.S. administration reacted by threatening a 25% tariff on all Colombian imports, to be raised to 50% a week later if no solution was found. One was found quickly, and the deportation flights have since resumed.
+
+## Retaliation by China and the European Union
+
+We are thus de facto leaving the multilateral trade framework set up after the Second World War and embodied in 1995 by the creation of the [World Trade Organization](https://theconversation.com/avec-le-retour-de-donald-trump-lomc-plus-que-jamais-en-etat-de-mort-cerebrale-trente-ans-apres-sa-creation-228068), the international institution in charge, among other things, of settling trade disputes. The United States clearly wants to impose power relations and extract concessions from its partners by brandishing the threat of tariffs. These protectionist threats could multiply in the coming weeks and, beyond the direct impact on trade and economic activity, they would bring the cost of greater uncertainty.
+
+Will the United States gain from repeating this kind of blackmail with other countries? First, the U.S. position will be much harder when the administration takes on countries of similar size. China has announced retaliation in the form of tariffs on U.S. products, export controls (on critical minerals, for instance) and a depreciation of the renminbi: a retaliation capacity that could be dissuasive.
+
+The European Union has also announced that it would react ["firmly"](https://www.ft.com/content/71f21eec-1687-4336-91c7-10ad7056b0da) and has apparently prepared a list of U.S. products that could soon be taxed when entering European territory. Retaliation by these two economies should inflict [substantial damage](https://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=14246) on the U.S. economy.
+
+## Reliability and infidelity
+
+By repeatedly using tariff threats, the United States loses its reputation as a reliable trading partner, with the risk that its partners seek to diversify the sources of their imports and the destinations of their exports. The European Union's will to multiply free trade agreements (with [Mercosur](https://theconversation.com/accord-ue-mercosur-analyse-economique-et-real-politique-246522), Mexico, India, Indonesia), explicitly set out in the ["Competitiveness Compass"](https://commission.europa.eu/priorities-2024-2029/competitiveness_en) published at the end of January 2025, is an example.
+
+> "(It) sets out the path for Europe to become the place where future technologies, services and clean products are invented, manufactured and put on the market, while being the first continent to become climate neutral."
+
+Firms may also get around U.S. tariffs through foreign direct investment strategies, as Chinese firms did by multiplying [relocations](https://www.nber.org/papers/w31661) to Vietnam and Mexico. With 25% U.S. tariffs on Mexican and Canadian products, and a 10-point increase on Chinese products, they could do so in other countries, in the Middle East for instance.
+
+The United States is embarking on a new trade strategy: using its economic strength and the blackmail of closing its domestic market to obtain concessions. But this strategy will also clearly have a significant cost for it. Short-term victories could be won in relations with smaller countries. With the European Union and China, however, things should be different. And the reputation of the United States as a trading partner is likely to suffer.

@@ -1,0 +1,16 @@
+categorie,serie,valeur
+Initial tariff,Simple average,2.6
+Initial tariff,Weighted by bilateral trade,4.3
+Initial tariff,Weighted by U.S. reference-group trade,5.0
+Period 1: January 20 - April 1,Simple average,4.4
+Period 1: January 20 - April 1,Weighted by bilateral trade,13.6
+Period 1: January 20 - April 1,Weighted by U.S. reference-group trade,11.9
+Period 2: Liberation Day,Simple average,16.8
+Period 2: Liberation Day,Weighted by bilateral trade,24.7
+Period 2: Liberation Day,Weighted by U.S. reference-group trade,23.7
+Period 3: Pause and U.S.-China trade war,Simple average,12.7
+Period 3: Pause and U.S.-China trade war,Weighted by bilateral trade,25.7
+Period 3: Pause and U.S.-China trade war,Weighted by U.S. reference-group trade,23.4
+Period 4: Bilateral de-escalation,Simple average,12.3
+Period 4: Bilateral de-escalation,Weighted by bilateral trade,16.7
+Period 4: Bilateral de-escalation,Weighted by U.S. reference-group trade,16.1

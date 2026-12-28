@@ -1,0 +1,97 @@
+---
+title: "Critical raw materials: what are the EU's trade agreements for?"
+date: 2026-12-15
+author:
+  - Houssein Guimbard
+description: "The European Union increasingly justifies its trade agreements by the security of its supply of critical raw materials. Yet its tariffs on these products are low, often zero, so tariff preferences have little to offer. The value of these agreements lies elsewhere, on the side of exporting countries: export duties and restrictions, monopolies, dual pricing. On this front, the commitments obtained vary widely from one agreement to the next."
+categories: ["IFE blog", "Trade agreements", "European Union"]
+image: fig-regimes.png
+bibliography: references.bib
+original-url: https://ife.eco/ofce/blog2024/en/2026/20261215_HG/index.html
+lang: en
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2026-12-15-critical-raw-materials-eu-trade-agreements/index.html
+---
+
+*Originally published on the [OFCE blog](https://ife.eco/ofce/blog2024/en/2026/20261215_HG/index.html) (IFE) on December 15, 2026.*
+
+**The European Union increasingly justifies its trade agreements by the security of its supply of critical raw materials. The agreement with Mercosur has been provisionally applied since 1 May 2026, the modernised agreement with Mexico was signed on 22 May 2026 and the agreement with Indonesia on 21 November 2026[^1]; negotiations with India and Australia have been concluded. Yet EU tariffs on these products are low, often zero, so tariff preferences have little to offer. The value of these agreements lies elsewhere, on the side of exporting countries: export duties and restrictions, monopolies, dual pricing. On this front, the commitments obtained vary widely from one agreement to the next.**
+
+[^1]: On the tariffs of the agreement between the EU and Indonesia, see @guimbard2026indonesia.
+
+These materials are central to EU industrial policy. Following the 2024 Critical Raw Materials Act [@ue2024crma], the European Commission launched the RESourceEU plan in December 2025 to speed up its implementation [@commission2025resourceeu]. On 8 December 2026, it selected 19 strategic projects outside the EU, 15 of them in countries with which the EU has a strategic partnership on raw materials [@commission2026projets].
+
+## Tariffs are already low, especially at the extraction stage
+
+In this post, we use the 34 critical raw materials of the EU's 2023 list [@commission2023crm; see also @capliez2024].[^2] We restrict the analysis to extraction (ores, concentrates) and refining (unwrought metals, oxides, salts), i.e. 161 products at the six-digit level of the Harmonized System (HS6). In 2024, the EU imported USD 65 billion of these products from the rest of the world, more than half of it copper and aluminium (IFE-CEPII's [BACI database](https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37); see @gaulier2010baci).
+
+[^2]: Customs codes come from the correspondence table of the European Commission's Joint Research Centre (JRC) [@georgitzikis2023]. This table is built at the level of the eight-digit lines of the EU's Combined Nomenclature (CN8), whereas we keep each HS6 product in full, the only level common to the trade and tariff data used. For 142 of the 161 products, all CN8 lines appear in the JRC table. For the other 19, the lines not selected by the JRC account for EUR 0.5 billion of extra-EU imports in 2024 [@eurostat2026comext], less than 1% of the total: the resulting overstatement of trade is negligible.
+
+In terms of tariff protection, the EU's most-favoured-nation (MFN) duty, i.e. the duty that applies when there is no preference, is zero for 44% of the products (71 out of 161): 95% of ores and concentrates, but only a quarter of refined products. It never exceeds 7% (the rate applied to unwrought antimony). On average, it stands at 1.6%, compared with 3.2% for all products imported by the EU.[^3] In total, nearly 60% of critical raw material imports enter under a zero MFN duty: for them, an agreement changes nothing on the tariff side.
+
+[^3]: Average tariffs are aggregated using the reference-group method [@guimbard2012macmap] to limit the endogeneity between trade and tariffs: a high duty reduces, or even eliminates, trade, which biases an average weighted by EU imports. Weighted by EU imports in 2024, the average MFN duty would be 1.9% on these products, compared with 3.4% for all products. All the average tariffs in this post, by material, by trade regime or by supplier, are computed in the same way, including those in Graphic 1. The amounts of duties collected or saved are computed on 2024 imports.
+
+Duties remain positive on a few refined products: unwrought aluminium (3% not alloyed, 6% alloyed), silicon metal (5.5%), lithium carbonate and hydroxide (5.5% and 5.3%), magnesium (3.4% on average), rare earths (3.0% to 3.2% on average). A preference can reduce the duty paid only on products with a positive MFN duty: the tariff value of the agreements therefore rests entirely on them.
+
+## Agreements in force: a preference that mostly matters for aluminium
+
+Partners linked to the EU by an agreement in force supply 57% of critical raw material imports: Norway, Chile, South Africa, the United Kingdom, Peru, Iceland, Canada, Türkiye… For these partners, the average MFN duty is 1.3%; the duty actually applied, 0.07%, is close to zero. But 59% of these flows, i.e. 34% of all critical raw material imports, would have paid no duty anyway (@fig-regimes). Preferences under agreements in force therefore apply to only 22% of all critical raw material imports.
+
+```{r}
+#| label: setup
+#| include: false
+source("../../R/graph_utils.R")
+source("make_graph.R")
+```
+
+```{r}
+#| label: fig-regimes
+#| fig-cap: "Extra-EU imports of critical raw materials in 2024, by the partner's trade regime and the EU tariff"
+#| fig-asp: 0.9
+afficher(plot_fig1())
+```
+
+Agreements in force thus save European importers about USD 670 million in duties per year (2024 imports multiplied, product by product and partner by partner, by the gap between the MFN duty and the applied duty). Three quarters of this sum relates to aluminium and copper, and half to aluminium from Norway and Iceland alone, both members of the European Economic Area. Excluding aluminium and copper, the saving falls to USD 155 million, on USD 16 billion of imports from these partners. For the flagship metals of the energy transition, an agreement matters only where the MFN duty is positive. This is the case for Chilean lithium: the preference cuts the duty on lithium carbonate from 5.5% to zero.
+
+Beneficiaries of the Generalised Scheme of Preferences (GSP), a unilateral scheme under which the EU removes or reduces its duties on products from developing countries, supply 6% of imports. Nine tenths of these flows already enter under a zero MFN duty: refined copper from the Democratic Republic of the Congo, bauxite from Guinea, zinc, silver and lead ores from Bolivia.
+
+## Upcoming agreements: few duties left to remove
+
+The four agreements signed or concluded with Mercosur, India, Indonesia and Australia cover 15% of EU critical raw material imports. Three quarters of these flows already enter duty-free under MFN: copper ores from Brazil, Indonesia and Australia, Brazilian ferro-niobium, Australian nickel. Duties collected in 2024 on these four origins total no more than USD 92 million. More than half are levied on imports from India (aluminium, ferro-manganese) and more than a third on those from Mercosur (aluminium, Brazilian silicon metal). For Indonesia and Australia, the tariff stakes are close to zero (USD 2.5 and 7 million). Mexico, linked to the EU by an agreement since 2000, is counted among partners with an agreement in force: 95% of its sales of critical raw materials to the EU (USD 0.7 billion, over 60% of it zinc and copper ores, 8% fluorspar) enter under a zero MFN duty.
+
+That leaves the suppliers with neither an agreement nor GSP, led by the United States, Russia and China: 21% of imports, at an average duty of 2.5%. The duties collected on their products account for three quarters of the total, USD 394 million out of 527. This revenue is small: as we argue in the conclusion, the EU could remove these duties without waiting for an agreement. China supplies more than three quarters of the magnesium and more than a third of the rare earths imported by the EU. Its products face an average duty of 3.8%. Among suppliers with neither an agreement nor GSP from which the EU imported more than USD 100 million of critical raw materials, only the United Arab Emirates (4.8%) and Bahrain (5.3%), both aluminium suppliers, face a higher average duty.
+
+## What matters lies outside the tariff: the commitments of exporting countries
+
+So if the agreements secure supplies, it is not primarily through the EU tariff, but by constraining the policies of exporting countries. These countries increasingly use export taxes and restrictions on ores, often to attract processing onto their own territory; the OECD records them in an inventory going back to 2009 [@kowalski2023]. The texts of the agreements show very uneven commitments.
+
+The interim agreement with **Chile**, in force since February 2025, includes an "energy and raw materials" chapter (Chapter 8) [@commission2023chili]. It prohibits import and export monopolies (Art. 8.4) and export prices set above domestic prices (Art. 8.5(1)). Chile may nevertheless sell raw materials at preferential prices to firms that process them locally (Art. 8.5(2)), under four conditions (Annex 8-B): no restriction of exports to the EU, no reduction of the EU's ability to source from Chile, the same price for EU operators if an operator from a third country benefits from it, and a price no lower than the lowest export price of the previous twelve months. The agreement with New Zealand (2024), by contrast, prohibits dual pricing without any such derogation (Art. 13.5): a domestic price may be regulated only to achieve a legitimate public policy objective, in a transparent, non-discriminatory and proportionate way (Art. 13.6) [@nz2024fta]. According to @dunhaupt2025, the Chilean chapter is compatible with the current lithium policy, but it narrows the country's future room for manoeuvre.
+
+The agreement with **Mercosur** has no dedicated chapter: the commitments appear in the chapter on trade in goods [@commission2025mercosur]. Three years after entry into force, export duties on goods destined for the EU are prohibited, except those listed in Annex 2-B (Art. 2.9). Argentina, Uruguay and Paraguay list no ores there, and among metals only ferrous scrap (heading 72.04): they will therefore no longer be able to tax their exports of lithium or copper to the EU, which mainly concerns Argentina, a major lithium producer. Brazil, the EU's main supplier within Mercosur, however, keeps the right to tax its exports of ores, fuels and inorganic chemicals (Chapters 25 to 28 of the Harmonized System), platinum-group metals, ferro-alloys and several metals (headings 71.10, 72.02, 81.09 and 81.12). It need only grant the EU a reduction of at least 50%, with the duty capped at 25% (Annex 2-B, Section D). Import and export monopolies are prohibited, except those in Annex 2-C, which reserves hydrocarbons and "nuclear minerals" for Brazil (Art. 2.10(3)); export price requirements are prohibited too (Art. 2.11(2)). This, rather than an MFN duty that is already zero on copper or niobium, is where the agreement's value for European supply lies.
+
+The agreement with **Indonesia** includes an "energy and raw materials" chapter (Chapter 14), but it leaves the country most of its room for manoeuvre [@commission2025cepa]. The ban on export duties (Art. 2.6) applies neither to duties in force on 13 July 2025 nor to future duties on ores and concentrates not yet smelted (Chapters 25 and 26 of the Harmonized System, as well as metal waste and scrap in Chapters 72 to 81). Other future duties must only be halved for the EU. The ban on dual pricing (Art. 14.14) expressly excludes these duties. Export monopolies are prohibited, unless they pursue a public policy objective (Art. 2.9). Finally, no article addresses the ban on exports of nickel ore, which the EU challenged at the WTO (DS592). The agreement merely restates the GATT rule on quantitative restrictions (Art. 2.8), the very rule at issue in the dispute. Yet this is the main issue in the relationship for battery metals.
+
+The modernised agreement with **Mexico**, signed on 22 May 2026, also contains such disciplines: according to the Commission, it prohibits dual pricing, export taxes and export monopolies [@commission2026mexique]. The stakes remain modest given current flows of critical raw materials.
+
+## Conclusion
+
+For critical raw materials, the tariff instrument is almost exhausted. MFN duties are low, zero for most flows, and preferences mainly benefit aluminium. Unilaterally removing the remaining MFN duties on these products would cost about USD 530 million a year in revenue (2022 tariffs, 2024 imports), without waiting for an agreement to be concluded. These duties raise supply costs for industries that the EU considers strategic, while protecting little European production, except in aluminium, which the EU still produces [@zore2024]. The EU would certainly lose a bargaining chip, but a weak one. For supply security, the agreements matter through the disciplines they impose on exporting countries: export duties and restrictions, prices, monopolies. Their scope varies widely: a conditional exception in Chile, a reduction and a cap in Brazil, broad exceptions in Indonesia. Producing countries also want to process their ores at home, and the agreements leave them ample means to do so. China, the leading supplier of many metals and the source of the main export restrictions, remains beyond the reach of this tool.
+
+::: {.callout-note appearance="simple" icon=false}
+### Method and caveats
+
+**Tariffs**: MAcMap-HS6 2022 [@guimbard2012macmap], ad valorem equivalents, applied to 2024 trade. Imports: BACI V202601 (IFE-CEPII), year 2024, in current US dollars. Trade regimes: WTO Regional Trade Agreements database [@omc2026rta]. 2022 tariffs do not reflect preferences under agreements applied since then: New Zealand (2024, negligible impact) and Mercosur (2026, classified among upcoming agreements).
+
+**Caveats**: preferences are assumed to be fully used, which overstates duty savings. The EU's autonomous tariff suspensions and embargoes on Russian products are not taken into account.
+
+**Scope**: excluding generic codes covering several materials, coking coal, phosphates, phosphorus and helium. Adding semi-fabrication and recycling (303 HS6 products, USD 233 billion), the average MFN duty falls to 1.2% and the share of imports under a zero MFN duty rises to 75%.
+
+**Texts of the agreements**: versions published by the European Commission (Indonesia: text published before signature).
+:::
+
+## References
+
+::: {#refs}
+:::

@@ -1,0 +1,36 @@
+---
+title: "Liberation Day : à chacun son tarif !"
+date: 2025-04-08
+author:
+  - Antoine Bouët
+  - Houssein Guimbard
+description: "Depuis sa prise de fonction, Donald Trump a laissé libre cours à sa « tariff mania », taxant certains pays et certains produits plus que d’autres, jusqu’à mettre en place des droits de douane réciproques. Il en résulte un large éventail de droits à l’entrée sur le marché américain."
+categories: ["Blog du CEPII", "Politique commerciale", "États-Unis"]
+image: thumbnail.png
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=1083
+lang: fr
+other-links:
+  - text: English version
+    icon: translate
+    href: ../../posts/2025-04-08-liberation-day-every-nation-own-tariff/index.html
+---
+
+*Publié sur le [blog du CEPII](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=1083) le 8 avril 2025.*
+
+Entre le 20 janvier 2025, jour de l\'investiture de Donald Trump à la présidence des États-Unis, et le 2 avril 2025, « jour de la libération », la nouvelle administration a pris une série de décisions protectionnistes. Résultat, en deux mois et demi, la protection douanière moyenne sur les biens importés par l'économie américaine a fondamentalement changé.
+
+Cette hausse de protection varie d\'un partenaire à l\'autre au gré des décisions du Président, mais aussi selon la composition sectorielle des exportations de chaque pays. Ainsi, la Chine est la plus affectée avec une augmentation de plus de 50 points de pourcentage (pp), suivie par le Cambodge (48,3 pp), tandis que l\'Australie voit ses exportations à destination des États-Unis frappées de seulement 6,3 pp supplémentaires.
+
+Pour aller plus loin, voir [The Liberation Day : une première estimation des effets des \"Reciprocal Tariffs\" américains](https://www.cepii.fr/BLOG/bi/post.asp?IDcommunique=1082).
+
+![](fig-1.png)
+
+Mesures protectionnistes prises depuis l'investiture :
+
+- modification de l'accord de libre-échange nord-américain USMCA (+25pp sur les importations depuis le Canada et le Mexique, avec des exceptions) ;
+- +20pp sur toutes les importations de biens depuis la Chine ;
+- +25pp sur les importations d'acier et d'aluminium de toute provenance ;
+- +25pp sur les importations de véhicules et de leurs pièces détachées de toute provenance ;
+- droits de douanes réciproques le 2 avril 2025, « Liberation Day », s'ajoutant aux droits existants (exceptions : automobiles, acier et aluminium, cuivre, pharmacie, semi-conducteurs, bois, or, énergie, minerais...).
+
+Source : calculs à partir de la base MAcMap-HS6 du CEPII.

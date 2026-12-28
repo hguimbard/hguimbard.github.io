@@ -1,0 +1,89 @@
+---
+title: "EU-Australia-New Zealand Trade Agreement: A Fallback if TTIP Is Not Signed?"
+date: 2016-09-20
+author:
+  - Houssein Guimbard
+description: "The EU has opened negotiations for a free trade agreement with Australia and New Zealand. This agreement would offset the negative effects that the Trans-Pacific Partnership (TPP), being ratified, could have on Europe."
+categories: ["CEPII blog", "Trade agreements", "European Union", "Asia-Pacific"]
+image: listing.png
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=479
+original-title: "Accord commercial Union Européenne-Australie-Nouvelle Zélande : un pis-aller en cas de non signature du TTIP ?"
+lang: en
+translated: true
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2016-09-20-eu-australia-new-zealand-fallback-ttip/index.html
+---
+
+*Translated from French. Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=479) on September 20, 2016.*
+
+We assess the structural economic impacts of a possible agreement between the EU and ANZCERTA (Australia and New Zealand, see the [previous post](../2016-09-20-eu-australia-new-zealand-asymmetric-stakes/index.qmd)) with the computable general equilibrium model MIRAGE[^1]. We assume that the TPP, signed on 4 February, will be ratified by the time an agreement with Australia and New Zealand is implemented, and include it in our simulations. The TPP can indeed have large impacts, including on the EU, as it involves large economies (United States, Japan) as well as ANZCERTA. Several scenarios are considered. Scenario 1 includes both the TPP and an agreement with ANZCERTA. However, given the political uncertainties surrounding the ratification of the TPP and of the TTIP, three other scenarios are proposed. Scenario 2 considers only the TPP, which quantifies the impact of this agreement on the EU, while scenario 3 includes only the TTIP between the United States and the EU. Scenario 4 combines the three agreements. Each scenario starts in 2018; in each, we remove all tariffs and cut non-tariff measures (NTMs) by a quarter between the partners of each agreement (a sensitivity analysis on the NTM cut is also provided). The results of scenario 1 are analysed in 2030, as deviations from a baseline in which the trade policy status quo prevails, except for the TPP, which we consider ratified[^2]. The other scenarios are presented as deviations from scenario 1.
+
+Full liberalisation would lead to a strong increase in bilateral trade, of about 87%. The increase is asymmetric, as shown in Table 1: European exports increase by about 75%, while ANZCERTA's more than double (+121%). This asymmetry is mainly due to a higher initial level of protection in Europe, particularly in agriculture. However, because of initial trade flows, the volume increase in flows from the EU28 (+USD 72 billion) remains larger than that from ANZCERTA (+USD 44 billion).
+
+Exports grow most in the initially most protected sectors: manufacturing for the EU and agriculture for ANZCERTA. In agriculture, European exports to ANZCERTA are concentrated on a few products: processed food (46% of agricultural exports), beverages and tobacco (24%), white meat (10%) and dairy products (8%)[^3]. Export increases in these sectors are large and total almost USD 4.9 billion, i.e. 90% of the increase in the value of agricultural trade to ANZCERTA. Manufacturing exports are also concentrated in three sectors (cars, chemicals, machine tools), which account for 76% of the increase in export value (more than USD 5 billion). Finally, services exports increase by more than USD 9 billion, i.e. 35% on average.
+
+On ANZCERTA's side, agricultural exports increase dramatically, particularly red meat and dairy products, which represent 30% of the region's agricultural exports to the EU and are multiplied by 16, a total increase of USD 27 billion. Such a large relative increase should be treated with caution, but it clearly points to considerable offensive interests. In manufacturing, energy products account for more than a third of exports and increase by 79% under an agreement. Services exports increase by 22% on average, i.e. USD 13.8 billion.
+
+A free trade agreement can also affect third countries. Part of the additional bilateral trade between signatories replaces flows that previously took place with non-signatories, to the latter's detriment. These diversion effects are however very small: European export volumes to non-signatories are almost unchanged (-0.35%), as are import volumes (-0.05%). The slight fall in exports mainly reflects the diversion of European industrial exports towards ANZCERTA. Imports from some third countries increase because of global value chains (producing the industrial goods and services exported to Australia and New Zealand requires more imports), but decrease from other origins because of diversion. In aggregate, the trade diversion effect is larger and results in the small fall mentioned above.
+
+In Europe, the impact of a trade agreement on consumers' real income is slightly positive, +0.1%, but extremely small. Despite the large increases in bilateral trade, this is due to the small share of exports to Australia and New Zealand in total European production. Nevertheless, an agreement with ANZCERTA would shift value added from agriculture to manufacturing, which would require accompanying measures in the short run. Given the greater role of exports to the EU in the Australian and New Zealand economies, the impacts on their real income are larger, +0.74%. In ANZCERTA, value added shifts towards services, but above all towards agriculture, the big winner of a possible liberalisation. Since international trade in services is small, a trade liberalisation agreement has little impact on this sector in all signatory countries.
+
+Given the very small impact on European economic welfare, it is legitimate to ask whether a trade negotiation with Australia and New Zealand is worthwhile. Table 3 provides some answers: for the EU, this agreement would offset the negative consequences of the implementation of the TPP. By strengthening trade links between partners in the Pacific area, the TPP would weaken the EU's position in this large market. The table also shows that an agreement excluding NTMs would lead to smaller real income gains, particularly for ANZCERTA. Obviously, from a European point of view and considering only real income, the stakes of the TTIP are higher than those of a negotiation with Australia and New Zealand; but in the absence of progress on the American front, an agreement with ANZCERTA remains a way to offset the losses induced by the TPP.
+
+```{r}
+#| label: setup
+#| include: false
+source("make_graph.R")
+```
+
+```{r}
+#| label: tbl-1
+#| tbl-cap: "Impact on bilateral trade, by sector."
+tab1()
+```
+
+::: {.content-visible when-format="html"}
+*[Original table published on the CEPII blog](orig/fig-1-cepii.png).*
+:::
+
+*Note: trade in volume (USD million of 2011), percentage deviation from the baseline (TPP only), in 2030.*
+
+```{r}
+#| label: tbl-2
+#| tbl-cap: "Impact on value added and real income."
+tab2()
+```
+
+::: {.content-visible when-format="html"}
+*[Original table published on the CEPII blog](orig/fig-2-cepii.png).*
+:::
+
+*Note: deviations in %, in 2030, from the baseline (TPP only).*
+
+```{r}
+#| label: tbl-3
+#| tbl-cap: "Impact of the different scenarios on real income."
+tab3()
+```
+
+::: {.content-visible when-format="html"}
+*[Original table published on the CEPII blog](orig/fig-3-cepii.png).*
+:::
+
+*Note: deviations in %, in 2030, from scenario 1 (TPP + EU-ANZCERTA agreement).*
+
+**References**
+
+Fontagné L. and Mitaritonna C. (2013), "[Assessing Barriers to Trade in the Distribution and Telecom Sectors in Emerging Countries](http://journals.cambridge.org/abstract_S1474745612000456)", *World Trade Review*, 12(1), 172--199.
+
+Guimbard H. and Le Goff M. (2014), "Mega-deals: What Consequences for sub-Saharan Africa?", CEPII Working Paper N°2014-28.
+
+Kee H., Nicita A. and Olarreaga M. (2009), "Estimating Trade Restrictiveness Indices", *Economic Journal*, 119(534), 172--199.
+
+[^1]: See the [MIRAGE model page](http://www.cepii.fr/CEPII/fr/bdd_modele/presentation.asp?id=14).
+
+[^2]: The transition period (between the beginning and the end of the implementation of an agreement) is a single year. As we are interested in medium-term equilibria, it is more relevant to let dynamic adjustments take place (gradual reallocation of production factors). Longer implementation periods could of course be considered, but a later year would then have to be analysed.
+
+[^3]: The relative increase in trade is spectacular for some products: +354% for red meat and +177% for textiles, for example. However, initial trade values are small in these sectors, so the macroeconomic impacts will be small.

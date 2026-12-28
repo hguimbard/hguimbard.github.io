@@ -1,0 +1,37 @@
+---
+title: "Donald Trump's tariff wall changes bricks, not height"
+date: 2026-09-30
+author:
+  - Houssein Guimbard
+description: "Summer 2026 rebuilt the U.S. tariff wall without changing its height: 0.4 point gained since the temporary balance-of-payments surcharge expired."
+categories: ["IFE EcoGraph", "Trade policy", "United States"]
+image: fig-ecograph.png
+original-url: https://ife.eco/ofce/blog2024/fr/2026/20260930_HG_eg/index.html
+lang: en
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2026-09-30-trump-tariff-wall-new-bricks-same-height/index.html
+---
+
+*English version of the EcoGraph published in French on the [OFCE blog](https://ife.eco/ofce/blog2024/fr/2026/20260930_HG_eg/index.html) (IFE) on September 30, 2026, and on the [CEPII blog](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=1215).*
+
+```{r}
+#| label: setup
+#| include: false
+source("../../R/graph_utils.R")
+source("make_graph.R")
+```
+
+```{r}
+#| label: fig-ecograph
+#| fig-cap: "Average tariff applied by the United States, by legal basis"
+#| fig-asp: 0.85
+afficher(plot_fig1())
+```
+
+On 24 July, 2026, the temporary balance-of-payments surcharge (Section 122) expired, taking ten points of duty with it. The same day, new duties imposed for failing to effectively combat imports linked to forced labor (Section 301) took over: some sixty economies targeted, worth 3.4 points of the average tariff on their own. On 31 July, 2026, the duties invoking national security (Section 232) reached pharmaceuticals: 0.3 point more. Lastly, on 22 August, 2026, an authority dormant since 1930 against trade discrimination (Section 338) was revived against Canada: 358 tariff lines raised by 50 points.
+
+Three new legal bases, then. And the net result? The average tariff moved from 14.5% to 14.9%. It sits 0.2 point from its February level, when the balance-of-payments surcharge still held the wall up, and remains close to three times its January 2025 level.
+
+That is the point of tracking protection instrument by instrument: the height of the wall says nothing about what it is made of. National security is now its largest brick (6.2 points), ahead of the duties inherited from the trade war with China (3.1).

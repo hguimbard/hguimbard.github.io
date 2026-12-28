@@ -1,0 +1,26 @@
+---
+title: "European agri-food: sectoral contrasts in the face of trade liberalization"
+date: 2025-09-01
+author:
+  - Charlotte Emlinger
+  - Houssein Guimbard
+description: "In discussions surrounding international trade agreements, European agriculture is often portrayed as a homogeneous sector, unable to compete on the global stage. This oversimplified perception fuels ongoing debates over market liberalization, foreign competition, and the safeguarding of domestic industries."
+categories: ["CEPII blog", "Agriculture", "European Union", "Trade agreements"]
+image: fig-1.png
+original-url: https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1101
+lang: en
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2025-09-01-european-agri-food-sectoral-contrasts/index.html
+---
+
+*Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1101) on September 1, 2025.*
+
+Yet, a closer look at the share of trade in agricultural production and consumption reveals a far more complex picture. Certain sectors---such as cereals, alcoholic beverages, pork, and dairy---export a substantial share of their output (up to 30%), reflecting a proactive and competitive stance. In contrast, other segments like fruit, vegetable oils, and oilseeds rely heavily on imports, which can account for more than a third of domestic consumption.
+
+These imbalances are further accentuated by highly variable and consistent tariff protections: customs duties range from as low as 0.3% for oilseeds to nearly 60% for sugar and beef---sectors that appear particularly sensitive to market liberalization. European agriculture, therefore, emerges as a diverse and fragmented landscape, shaped by conflicting commercial dynamics across exporting, importing, and protected sectors.
+
+Further reading: [Trade aspects of the Strategic Dialogue on the future of the EU agriculture and the impact of trade on the competitiveness and sustainability of European agriculture](https://www.cepii.fr/CEPII/fr/publications/reports/abstract.asp?NoDoc=14621).
+
+![](fig-1.png)

@@ -1,0 +1,17 @@
+{
+  "hash": "d8e85af76cec27ff7eaa4f8652e23002",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Donald Trump's tariff wall changes bricks, not height\"\ndate: 2026-09-30\nauthor:\n  - Houssein Guimbard\ndescription: \"Summer 2026 rebuilt the U.S. tariff wall without changing its height: 0.4 point gained since the temporary balance-of-payments surcharge expired.\"\ncategories: [\"IFE EcoGraph\", \"Trade policy\", \"United States\"]\nimage: fig-ecograph.png\noriginal-url: https://ife.eco/ofce/blog2024/fr/2026/20260930_HG_eg/index.html\nlang: en\nother-links:\n  - text: Version française\n    icon: translate\n    href: ../../posts_fr/2026-09-30-trump-tariff-wall-new-bricks-same-height/index.html\n---\n\n*English version of the EcoGraph published in French on the [OFCE blog](https://ife.eco/ofce/blog2024/fr/2026/20260930_HG_eg/index.html) (IFE) on September 30, 2026, and on the [CEPII blog](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=1215).*\n\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![Average tariff applied by the United States, by legal basis](index_files/figure-typst/fig-ecograph-1.svg){#fig-ecograph width=100%}\n:::\n:::\n\n\nOn 24 July, 2026, the temporary balance-of-payments surcharge (Section 122) expired, taking ten points of duty with it. The same day, new duties imposed for failing to effectively combat imports linked to forced labor (Section 301) took over: some sixty economies targeted, worth 3.4 points of the average tariff on their own. On 31 July, 2026, the duties invoking national security (Section 232) reached pharmaceuticals: 0.3 point more. Lastly, on 22 August, 2026, an authority dormant since 1930 against trade discrimination (Section 338) was revived against Canada: 358 tariff lines raised by 50 points.\n\nThree new legal bases, then. And the net result? The average tariff moved from 14.5% to 14.9%. It sits 0.2 point from its February level, when the balance-of-payments surcharge still held the wall up, and remains close to three times its January 2025 level.\n\nThat is the point of tracking protection instrument by instrument: the height of the wall says nothing about what it is made of. National security is now its largest brick (6.2 points), ahead of the duties inherited from the trade war with China (3.1).\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": null,
+    "postProcess": false
+  }
+}

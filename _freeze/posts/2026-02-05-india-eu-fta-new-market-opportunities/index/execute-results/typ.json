@@ -1,0 +1,17 @@
+{
+  "hash": "d2bfa57a821c33a82624a21109324316",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Indo-European Free Trade Agreement: New Market Opportunities for European Products\"\ndate: 2026-02-05\nauthor:\n  - Houssein Guimbard\ndescription: \"Tariffs are at the core of the trade agreement concluded between the European Union (EU) and India at the end of January. The agreement offers European exporters a tangible opportunity to strengthen their presence in this vast market.\"\ncategories: [\"CEPII blog\", \"Trade agreements\", \"European Union\", \"Asia-Pacific\"]\nimage: fig-1.png\noriginal-url: https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1169\nlang: en\nother-links:\n  - text: Version française\n    icon: translate\n    href: ../../posts_fr/2026-02-05-india-eu-fta-new-market-opportunities/index.html\n---\n\n*Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1169) on February 5, 2026.*\n\nOn average across all products, India currently applies tariffs of around 14% on imports from the EU, compared with less than 3% on the EU side.\n\nThe asymmetry is particularly pronounced in the agricultural sector, where Indian tariffs average close to 46%, reaching up to 150% for wine, whereas European agricultural tariffs stand at around 12%.\n\nIn manufacturing, Indian tariff protection is lower but remains significant, averaging around 10%, with notably high rates for certain products such as passenger cars (125%). By contrast, the EU is already largely open to Indian exports, with average tariffs of 2.1%, and rates close to zero for a wide range of products.\n\nFor the EU, the central challenge of this agreement is therefore clear: to open new market opportunities for its products by substantially improving access to the large Indian market.\n\nFor further insights into tariff protection in the European Union and India, see the [CEPII Profiles](https://cepii-dataviz.shinyapps.io/home/).\n\n\n\n\n::: {.cell}\n::: {.cell-output-display}\n![EU27 - India: average level of applied bilateral tariffs in 2022 (%)](index_files/figure-typst/fig-india-1.svg){#fig-india width=100%}\n:::\n:::\n\n\n::: {.content-visible when-format=\"html\"}\n*[Original chart published on the CEPII blog](orig/fig-1-cepii.png).*\n:::\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": null,
+    "postProcess": false
+  }
+}

@@ -1,0 +1,43 @@
+---
+title: "Transatlantic Tariff Negotiation: \"Positive versus Negative\" List Strategy for the European Union"
+date: 2025-07-01
+author:
+  - Antoine Bouët
+  - Houssein Guimbard
+  - Pauline Wibaux
+  - Yu Zheng
+description: "How can Europe identify the threat of trade retaliation that allows it to establish the strongest negotiating position in dealing with the United States in merchandise trade alone?"
+categories: ["CEPII blog", "Trade policy", "United States", "European Union"]
+image: fig-1.png
+original-url: https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1096
+lang: en
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2025-07-01-transatlantic-negotiation-positive-negative-lists/index.html
+---
+
+*Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1096) on July 1, 2025.*
+
+The European Union's (EU) trade dependence on the United States can be summarized with two lists of goods: one "negative," the other "positive." The first covers goods for which the EU is dependent on imports: increasing tariffs on the 412 products on this list---with supply structures showing vulnerabilities---would threaten the resilience of European value chains.
+
+The second list includes 1,064 products for which the EU accounts for at least 20% of US exports. [Estimates using CEPII's analytical tools show](https://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=14659) that to inflict market losses on the US equivalent to those suffered by European exporters due to a 10-point increase in US tariffs, the EU would need to match it with a 40-point tariff on American products in this "positive" list. Such a move could trigger a costly spiral of trade conflict for both parties.
+
+To find out more, read [Quelle stratégie pour l'Union européenne face au protectionnisme américain ?](https://www.cepii.fr/CEPII/fr/publications/pb/abstract.asp?NoDoc=14659)
+
+```{r}
+#| label: setup
+#| include: false
+source("make_graph.R")
+```
+
+```{r}
+#| label: fig-positive
+#| fig-cap: "The EU's \"positive\" list with respect to the United States: number of non-dependent EU products for which the EU accounts for 20% or more of U.S. exports, by section of the Harmonized System"
+#| fig-asp: 1.1
+afficher(plot_fig1())
+```
+
+::: {.content-visible when-format="html"}
+*[Original chart published on the CEPII blog](orig/fig-1-cepii.png).*
+:::

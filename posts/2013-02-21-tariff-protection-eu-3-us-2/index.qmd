@@ -1,0 +1,64 @@
+---
+title: "Tariff Protection: European Union 3 – United States 2"
+date: 2013-02-21
+author:
+  - Houssein Guimbard
+  - Sébastien Jean
+description: "Tariffs will be one of the important strands, even if not the main one, of the trade negotiation between the EU and the United States. Beyond the bilateral average (which we estimate at 3.3% and 2.2% respectively), CEPII's work makes it possible to take stock of them."
+categories: ["CEPII blog", "Trade policy", "European Union", "United States"]
+image: listing.png
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=185
+original-title: "Protection douanière : Union européenne 3 – Etats-Unis 2"
+lang: en
+translated: true
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2013-02-21-tariff-protection-eu-3-us-2/index.html
+---
+
+*Translated from French. Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=185) on February 21, 2013.*
+
+What is the average of (i) €41.2 per 100 kg for pure-bred breeding pigs; (ii) 8.30% plus €15.10 per 100 kg, but at most 12.80%, for some finishing agents used in the textile or paper industry; and (iii) 20% on high-quality beef within a limit of 11,500 tonnes, and 12.8% plus €176.8 per 100 kg beyond this quantity? Computing an average tariff means answering this kind of unlikely question, which requires in particular computing *ad valorem* equivalents to express everything in percentage terms, and assessing the trade weight of each product. This is what CEPII does for all the countries in the world, in partnership with the International Trade Centre (Geneva), by building the *[MAcMap-HS6 database](http://www.cepii.fr/PDF_PUB/wp/2012/wp2012-10.pdf)* on applied tariff protection. Using it helps to understand what is at stake in a possible transatlantic agreement.
+
+------------------------------------------------------------------------
+
+```{r}
+#| label: setup
+#| include: false
+source("make_graph.R")
+```
+
+```{r}
+#| label: tbl-1
+#| tbl-cap: "Tariff protection applied by the United States to imports from the EU27 (ad valorem equivalent, %) and corresponding trade (USD million), 2010."
+tab1()
+```
+
+::: {.content-visible when-format="html"}
+*[Original table published on the CEPII blog](orig/fig-1-cepii.png).*
+:::
+
+*Source: MAcMap-HS6, authors' calculations. Harmonized System codes precede the sector names.*
+
+------------------------------------------------------------------------
+
+For European exports to the United States, average protection is 6.6% for agricultural products and 1.7% for manufactured products. Dairy products appear to be the most sensitive sector: average protection is high (20.2%, including 40% on yogurts, 33% on unripened fresh cheese and 31% on milk powder) and European supply is competitive, accounting for 32% of world exports and 45% of U.S. imports (a bilateral flow of \$818 million in 2010). European exports face comparable protection when entering the U.S. market for tobacco (21.8%) or sugar (18.7%), but their competitive position there is weaker. Likewise, among the many textile and clothing sectors where protection is significant, often around 8 to 10%, European positions are strong only for wool products. Protection is below 6% in the other manufacturing sectors, except ceramic products (6.6%), a sector in which European producers are relatively well placed.
+
+------------------------------------------------------------------------
+
+```{r}
+#| label: tbl-2
+#| tbl-cap: "Tariff protection applied by the EU to imports from the United States (ad valorem equivalent, %) and corresponding trade (USD million), 2010."
+tab2()
+```
+
+::: {.content-visible when-format="html"}
+*[Original table published on the CEPII blog](orig/fig-2-cepii.png).*
+:::
+
+*Source: MAcMap-HS6, authors' calculations. Harmonized System codes precede the sector names.*
+
+------------------------------------------------------------------------
+
+On the European market, U.S. exporters face the highest protection on agricultural products (12.8% on average). The meat sector is particularly sensitive, with an average protection we estimate at 45.1% and a very competitive U.S. supply, accounting for almost 20% of world exports. Beef is particularly concerned, with often very high rates, for instance 146% for frozen edible offal, 97% for frozen boneless meat and 75% for fresh boneless meat. Recall, however, the long dispute (ended in 2009) over hormone-treated beef, which is banned from import into Europe and accounts for a large share of U.S. production. In the other most protected sectors (dairy products 42%, milling products 33%, sugar 24%, tobacco 22%), the competitive position of U.S. producers is weaker. Animal feed and vegetable preparations are potentially more sensitive in this respect, even though their average protection is slightly lower. A priori, the stakes are lower in manufacturing, where European protection is much lower on average (2.3%), even if synthetic filaments and fibres (9.4% and 8.6%), special fabrics (8.3%) or transport equipment (7.8% on average, 10% on passenger cars) deserve attention, all the more so as U.S. exports in these sectors are large.

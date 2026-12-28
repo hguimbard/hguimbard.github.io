@@ -1,0 +1,186 @@
+---
+title: Research
+toc: true
+---
+
+Most papers have a freely available working-paper version, linked below each reference. If you cannot access a publisher version, [send me an email](mailto:houssein.guimbard@sciencespo.fr).
+
+## Working papers
+
+[**E-Commerce Provisions and Free Trade Agreements**](pdf/wp/wp2026-08.pdf)\
+<u>Guimbard H.</u> and Umana-Dajud C. (2026)\
+**CEPII Working Paper**, N°2026-08.
+<details>
+  <summary>Abstract</summary>
+  Since 2001, 76 regional trade agreements (RTAs) have incorporated provisions on electronic commerce, representing 44% of all RTAs signed over the period. We build an original dataset identifying these agreements (which we call E-RTAs) using an algorithm that combines machine learning and text analysis to detect e-commerce provisions in 449 trade agreement texts. We document that E-RTAs are geographically concentrated among a handful of developed economies and that signatory pairs trade less and are farther apart than pairs linked by other RTAs. Using a gravity framework estimated via Poisson pseudo-maximum likelihood (PPML), we find that E-RTAs increase trade by less than the average RTA: conditional on the standard RTA dummy, the E-RTA coefficient is -0.245, implying approximately 22 percent less trade. Neither the number of e-commerce provisions nor their legal bindingness affects this result. However, when we interact E-RTA status with a measure of the combined development level of the trading pair, the interaction coefficient is 0.134, and e-commerce provisions increase trade between sufficiently developed country pairs. These results are robust to alternative specifications, estimators, product-level disaggregation, services trade, and tariff controls.
+</details>
+
+[**Trade Policy Shocks under the Second Trump Administration**](pdf/wp/wp2026-07.pdf)\
+<u>Guimbard H.</u> (2026)\
+**CEPII Working Paper**, N°2026-07. \[[Database](data.qmd#us-import-tariffs-2025-2026)\]
+<details>
+  <summary>Abstract</summary>
+  This paper asks how a legally durable tariff regime could reproduce the "ideal" structure that the second Trump administration had assembled by November 2025 (high, country-differentiated tariffs combining Section 232 protection, IEEPA reciprocal tariffs and framework deals) after the Supreme Court struck down the IEEPA tariffs in February 2026. From a product-level database of every U.S. tariff action of 2025–2026, I distinguish each statutory instrument and assess five configurations through counterfactual general-equilibrium analysis, measuring how far each realistic, durable regime stands from that November 2025 target and through which instrument the administration could return to it. Every configuration lowers U.S. GDP (by 0.37 to 1.37%) while improving the terms of trade; but on the metric tied to the stated objective, the reindustrialisation of manufacturing, a prospective, legally durable Section 301 regime can produce similar results to those of the target, raising U.S. manufacturing value added by +3.6% against +4.4% for the November 2025 hybrid and +1.9% for Section 232 alone. Instrument design (coverage breadth and partner targeting) matters as much as the average tariff level for the cross-country incidence, targeted Section 301 tariffs creating winners among non-targeted economies while broad-based configurations produce near-universal losses.
+</details>
+
+[**MIRAGE Model Documentation Version 2.0**](pdf/wp/wp2026-01.pdf)\
+Bouët A., Fontagné L., Gouel C., <u>Guimbard H.</u>, Mitaritonna C., de Vaulchier B. and Zheng Y. (2026)\
+**CEPII Working Paper**, N°2026-01. \[[MIRAGE website](https://mirage-model.eu/)\]
+<details>
+  <summary>Abstract</summary>
+  MIRAGE is a multi-region, multi-sector computable general equilibrium (CGE) model, initially devoted to trade policy analysis and more recently applied to long-term growth and environmental issues. It incorporates energy, carbon pricing, imperfect competition, and rigid investment allocation, in a sequential dynamic setup where installed capital is assumed to be immobile. The model provides trade analysis with detailed treatment of trade costs and Armington specifications, drawing upon a detailed measure of trade barriers through the MAcMap-HS6 database. Production features nested CES functions with capital-energy bundles under both perfect and imperfect competition frameworks, while final demand follows a LES-CES utility function. The sequential dynamic framework enables long-term simulations by combining total factor productivity calibration with macroeconomic projections from the MaGE model. The most recent version offers significant improvements in electricity sector modeling with renewable energy representation, base-load and peak-load distinctions, and detailed greenhouse gas (GHG) emissions accounting with carbon market mechanisms. This documentation provides complete technical specifications, calibration procedures, and implementation guidelines for researchers and policymakers using MIRAGE for economic policy analysis.
+</details>
+
+[**VIP Pass to Markets: When Customs Certification Helps Firms to Face NTMs**](pdf/wp/wp2024-11.pdf)\
+Emlinger C. and <u>Guimbard H.</u> (2024)\
+**CEPII Working Paper**, N°2024-11. \[Brief ([fr](pdf/lettre/let429.pdf))\]
+<details>
+  <summary>Abstract</summary>
+  This paper aims to assess how trade facilitation measures reduce the costs induced by non-tariff measures (NTMs). It focuses on the Authorized Economic Operator (AEO) certification, a firm-level trade facilitation measure defined by the World Customs Organization. This status allows firms to benefit from customs simplifications at the border, reduced physical and document-based controls, and priority treatment. We use an original and exhaustive dataset of French firms certified as AEO by the European Customs, merged with firm level trade from the French Customs. Our empirical strategy is to compare the export structure of firms before and after their certification to see whether the impact of NTMs on trade can be reduced by trade facilitation measures. Our results show that the AEO status enhances trade, but only when facing NTMs in the destination market. This confirms that some of the trade costs generated by NTMs are administrative in nature and can be reduced by pre-certifying firms. Our conclusion is informative about the kind of trade cost reductions that could be achieved by trade agreements that go beyond tariff reductions, without hindering the level of actual regulation.
+</details>
+
+## Peer-reviewed journals
+
+[**Tarifs douaniers américains : Donald Trump a-t-il vraiment fait marche arrière ?**](https://doi.org/10.3917/reof.189.0173)\
+Bouët A., <u>Guimbard H.</u>, de Vaulchier B., Mitaritonna C. and Zheng Y. (2025)\
+**Revue de l'OFCE**, 189(2), 173--200 (in French).
+
+[**A New Dataset on Product-Level Trade Elasticities**](https://doi.org/10.1016/j.dib.2022.108668)\
+Fontagné L., <u>Guimbard H.</u> and Orefice G. (2022)\
+**Data in Brief**, 45, 108668. \[[Database](data.qmd#product-level-trade-elasticities)\]
+
+[**Tariff-Based Product-Level Trade Elasticities**](https://doi.org/10.1016/j.jinteco.2022.103593)\
+Fontagné L., <u>Guimbard H.</u> and Orefice G. (2022)\
+**Journal of International Economics**, 137, 103593. \[[Working paper](pdf/wp/wp2019-17.pdf), [Database](data.qmd#product-level-trade-elasticities)\]
+<details>
+  <summary>Abstract</summary>
+  Trade elasticity is a crucial parameter in evaluating the welfare impacts of trade liberalization. We estimate trade elasticities at the product level (6-digit of the Harmonized System comprising more than 5,000 product categories) by exploiting the variation in bilateral applied tariffs for each product category for the universe of available country pairs. This is done by constructing a panel of bilateral applied tariffs and bilateral trade covering the period 2001 to 2016. We address potential endogeneity issues as well as heteroskedasticity and selection bias due to zero flows. The obtained trade elasticities are centered around -5. We finally highlight the differences in the gains from trade arising from considering heterogeneous rather than average trade elasticities. All product level elasticities are made publicly available for sake of scrutiny and use by other researchers.
+</details>
+
+[**Properly Capturing Tariff Rate Quotas for Trade Policy Analysis in Computable General Equilibrium Models**](https://www.sciencedirect.com/science/article/pii/S0264999321002091)\
+Jafari Y., Britz W., <u>Guimbard H.</u> and Beckman J. (2021)\
+**Economic Modelling**, 104.
+
+[**Shipping the Good Agricultural Products Out: The Differentiated Impact of Per-Unit Duties on Developing Countries**](https://doi.org/10.1093/erae/jbaa016)\
+Emlinger C. and <u>Guimbard H.</u> (2021)\
+**European Review of Agricultural Economics**, 48(3), 598--623. \[[Working paper](pdf/wp/wp2013-23.pdf)\]
+<details>
+  <summary>Abstract (working paper version)</summary>
+  Protectionist instruments such as tariffs can distort the prices of traded goods. This paper explores the impact of specific (per-unit) duties on patterns of agricultural trade. Specific duties may encourage countries to export higher priced products, leading to an "Alchian-Allen effect" on unit values. Their restrictive effect on trade values is smaller for developed compared to developing countries. It can be explained by the specialization of these countries on low-priced products and by the low level of quality differentiation among their exports. Our results highlight the discriminating nature of specific duties for low-income countries.
+</details>
+
+[**Competing Liberalizations: Tariffs and Trade in the Twenty-First Century**](https://doi.org/10.1007/s10290-019-00346-1)\
+Bureau J.C., <u>Guimbard H.</u> and Jean S. (2019)\
+**Review of World Economics**, 155(4), 707--753. \[[Working paper](pdf/wp/wp2016-12.pdf)\]
+<details>
+  <summary>Abstract (working paper version)</summary>
+  This paper proposes a unique overview of trade policies trends since the launch of the Doha Round, based on detailed data on tariffs and trade covering 130 countries. We show that regionalism has delivered limited effective liberalization so far, leading to only a 0.3 percentage point (p.p.) cut in the worldwide average applied tariff duty between 2001 and 2013. WTO commitments (1.0 p.p. average cut) and unilateral liberalizations on a most-favored-nation (MFN) basis (1.3 p.p.) mattered far more on average, with more uneven consequences. As a result, we reckon that trade policy changes between 2001 and 2013 more than halved the worldwide welfare gains to be expected from the tariff-cutting provisions of the hypothetical Doha Agreement. If all ongoing RTA negotiations were concluded, expected gains would fall to one-third of their 2001 level.
+</details>
+
+[**Analysis of the Role of Tariff Concessions in East Asia**](https://doi.org/10.1177/0973801018812524)\
+Kawasaki K., <u>Guimbard H.</u>, Narayanan B. and Kuno A. (2019)\
+**Margin: The Journal of Applied Economic Research**, 13(2), 141--167.
+<details>
+  <summary>Abstract</summary>
+  While many studies focus on the impact of trade agreements, the literature has not focused on the extent of their implementation, in terms of the aspects agreed upon therein. In this article, we identify the past achievements of economic partnership agreements (EPAs) in the East Asian region in terms of tariff removals and suggest room for further economic benefits from trade liberalisation in the region. Second, we incorporate the HS6-level tariff concession dataset, which distinguishes between tariff removals agreed in these EPAs in East Asia but not yet implemented, from existing overall tariffs in 2011, in the Global Trade Analysis Project (GTAP) Database, which only incorporates enforced tariff reductions through the base-year applied tariffs. To analyse future trade integration, we include commitments that are not yet implemented. This allows us to analyse partial versus full enforcement of tariff concession commitments. Our results suggest that taking those commitments into account matters economically in East Asia.
+</details>
+
+[**Nutrition Transition and the Structure of Global Food Demand**](https://doi.org/10.1093/ajae/aay030)\
+Gouel C. and <u>Guimbard H.</u> (2019)\
+**American Journal of Agricultural Economics**, 101(2), 383--403. \[[Working paper](pdf/wp/wp2017-05.pdf), Brief ([fr](pdf/lettre/let377.pdf))\]
+<details>
+  <summary>Abstract</summary>
+  Estimating future demand for food is a critical aspect of global food security analyses. The process linking dietary changes to wealth is known as the nutrition transition and presents well-identified features that help to predict consumption changes in poor countries. This study proposes to represent the nutrition transition with a nonhomothetic, flexible-in-income demand system. The resulting model is estimated statistically based on cross-sectional information from FAOSTAT. The model captures the main features of the nutrition transition: rise in demand for calories associated with income growth; diversification of diets away from starchy staples; and a large increase in caloric demand for animal-based products, fats, and sweeteners. The estimated model is used to project food demand between 2010 and 2050 based on a set of plausible futures (trend projections and Shared Socioeconomic Pathways scenarios). The main results of these projections are: (a) global food demand will increase by 47%, less than half the growth in the previous four decades; (b) this growth will be attributable mainly to lower-middle-income and low-income countries; (c) the structure of global food demand will change over the period, with a doubling of demand for animal-based calories and a much smaller 19% increase in demand for starchy staples; and (d) the analysis of a range of population and income projections reveals important uncertainties: depending on the scenario, the projected increases in demand for animal-based and vegetal-based calories range from 74% to 114%, and from 20% to 42%, respectively.
+</details>
+
+[**Agricultural Trade Liberalisation in the 21st Century: Has It Done the Business?**](https://doi.org/10.1111/1477-9552.12281)\
+Bureau J.C., <u>Guimbard H.</u> and Jean S. (2019)\
+**Journal of Agricultural Economics**, 70(1), 3--25. Awarded the European Association of Agricultural Economists' *Quality of Policy Contribution Award in honor of Giovanni Anania* (2020). \[[Working paper](pdf/wp/wp2017-11.pdf)\]
+<details>
+  <summary>Abstract</summary>
+  Based on a novel, detailed, time-consistent tariff database taking account of import protection developments in the agricultural sector since 2001, we propose a statistical decomposition of the changes in the various types of tariffs. The results show that the multilateral system has played a limited role in trade liberalisation over the period. Many countries have continued to apply much lower tariffs on agricultural products than their WTO ceilings. Moreover, there has been substantial unilateral dismantling of tariffs over the period, so that much of the liberalisation took place outside WTO and regional agreements. The number of regional trade agreements has surged, but their impact on applied agricultural tariffs has been limited. Finally, we investigate the tariffs, trade and production implications for food and agricultural products of two extreme scenarios in the future development of trade negotiations: an ambitious surge of regional agreements and a trade war within the WTO context.
+</details>
+
+[**Mega-Deals: What Consequences for Sub-Saharan Africa?**](https://academic.oup.com/jae/article/26/2/223/2660401)\
+<u>Guimbard H.</u> and Le Goff M. (2017)\
+**Journal of African Economies**, 26(2), 223--255. \[[Working paper](pdf/wp/wp2014-28.pdf)\]
+<details>
+  <summary>Abstract (working paper version)</summary>
+  The sub-Saharan African (SSA) countries are excluded from the mega-deals (EU-USA, EU-Japan, China-Japan-Korea…) under negotiations: they might however undergo important economic impacts, as their exports remain dependant from those large markets. Using a dynamic Computable General Equilibrium Model (CGEM), this paper finds that mega-deals would have a negative impact on the welfare of SSA countries. Regional integration (the "Tripartite" FTA, a potential trade agreement gathering 26 African countries) in Africa might limit these losses but cannot overcome them. A continental RTA involving all SSA countries would slightly counterbalance the negative impact of the Mega deals. We also show that openness of African countries towards Asia could be a potential solution to avoid trade diversion.
+</details>
+
+[**Border Carbon Adjustment and Trade Retaliation: What Would Be the Cost for the European Union?**](https://www.sciencedirect.com/science/article/pii/S0140988315003436)\
+Fouré J., <u>Guimbard H.</u> and Monjon S. (2016)\
+**Energy Economics**, 54(C), 349--362. \[[Working paper](pdf/wp/wp2013-34.pdf), Brief ([fr](pdf/lettre/let332.pdf))\]
+<details>
+  <summary>Abstract (working paper version)</summary>
+  Unilateral climate policy, such as carbon pricing, represents an additional cost to the economy, especially to energy-intensive industrial sectors, as well as those exposed to international competition. A border carbon adjustment (BCA) is often presented as an attractive policy option for countries that want to go ahead without waiting for a global climate agreement. We used the computable general equilibrium model MIRAGE-e to simulate the impact of the introduction of a BCA on imports of energy intensive products in EU and EFTA countries and to evaluate the export losses their main trade partners would suffer. Given that a BCA is a trade measure, it would certainly lead to disputes at the World Trade Organization (WTO). If the BCA is considered illegal, the losses suffered by some partners may justify retaliation, as authorized by a WTO dispute settlement. The overall aggregated impacts of these measures would be negative but marginal, meaning that neither the BCA nor trade retaliation would have a marked impact on consumers' real income or GDP, while prohibitive retaliatory tariffs are more likely to target sensitive products in the EU. A BCA would ultimately be a signal of the EU's willingness to maintain an ambitious climate policy.
+</details>
+
+[**MAcMap-HS6 2007, an Exhaustive and Consistent Measure of Applied Protection in 2007**](https://doi.org/10.1016/S2110-7017(13)60046-3)\
+<u>Guimbard H.</u>, Jean S., Mimouni M. and Pichot X. (2012)\
+**International Economics**, 130, 99--122. \[[Working paper](pdf/wp/wp2012-10.pdf), [Database](data.qmd#macmap-hs6)\]
+<details>
+  <summary>Abstract (working paper version)</summary>
+  The third version of the MAcMap-HS6 database, built as a result of a joint effort of CEPII and ITC (International Trade Centre, Geneva), based on ITC's MAcMap raw data, proposes an exhaustive and consistent measure of applied, preferential tariff protection in 2007. The methodology, similar to the one used for previous versions, relies on reference groups of countries to limit the endogeneity bias faced when computing ad valorem equivalents of tariff protection, and when computing averages at aggregate levels. The world average applied protection level in 2007 is estimated to be 4.4%. Compared to 2004, this is a decline by nearly 0.7 percentage point, mainly due to unilateral liberalizations and to new preferential trade agreements. The decline in the ad valorem equivalent of specific tariffs of some agricultural products, linked to the surge in world prices, lowers the average protection. In the opposite way, the increasing share of developing countries, where protection is higher, tend to raise the world average.
+</details>
+
+[**Vietnam's Accession to the WTO: Ex-Post Evaluation in a Dynamic Perspective**](pdf/wp/wp2008-31.pdf)\
+<u>Guimbard H.</u> and Valin H. (2009)\
+**International Economics**, 118, 13--42.
+<details>
+  <summary>Abstract (working paper version)</summary>
+  Vietnam's accession to the World Trade Organisation (WTO) on January 11, 2007 has represented the outcome of decades of efforts to modernise its economy. In this paper, we propose a new general equilibrium assessment of Vietnam's accession to WTO using a dynamic approach and benefiting from the ex-post perspective offered one year after the membership acceptation. We rely on a dynamic global model incorporating duty-drawbacks and taking into account tariff changes at the HS6 level. A particular attention is paid on the sensitivity to dynamics assumptions and labour market closure. Our results show that gains for Vietnam linked to WTO accession are positive for trade in merchandises, but highly dependent on the evolution of textile and apparel sectors, whose exports were boosted by the commitments.
+</details>
+
+## Book chapters
+
+[**Le commerce international résiste au tournant protectionniste de Donald Trump**](https://shs.cairn.info/l-economie-mondiale-2027--9782348094675-page-39?lang=fr)\
+<u>Guimbard H.</u>, Vicard V. and Wibaux P. (2026)\
+in IFE-CEPII (ed.) *L'économie mondiale 2027* (pp. 39--52). Paris: La Découverte (in French).
+
+**Second Estimations of the Effects of Reciprocal Tariffs**\
+Bouët A., <u>Guimbard H.</u>, Mitaritonna C., de Vaulchier B. and Zheng Y. (2025)\
+in *The Economic Consequences of the Second Trump Administration: A Preliminary Assessment.* CEPR Press.
+
+[**Environnement et sécurité nationale : un tournant pour les politiques commerciales**](pdf/chapters/em2024-04.pdf)\
+Emlinger C., <u>Guimbard H.</u> and Lefebvre K. (2023)\
+in CEPII (ed.) *L'économie mondiale 2024* (pp. 59--72). Paris: La Découverte (in French).
+
+[**Droits de douane. Une baisse considérable**](pdf/chapters/carnets_graphiques_2018_guimbard.pdf) and [**OMC. À la recherche d'un nouveau souffle**](pdf/chapters/carnets_graphiques_2018_guimbard.pdf)\
+<u>Guimbard H.</u> (2018)\
+in CEPII (ed.) *Carnets graphiques* (pp. 44--47). Paris: CEPII (in French).
+
+[**Tariff Policies and the Progress Toward Open Markets for Agricultural Products**](https://doi.org/10.1142/9789813226487_0007)\
+Bureau J.C., <u>Guimbard H.</u> and Jean S. (2017)\
+in *Handbook of International Food and Agricultural Policies.* Volume III: *International Trade Rules for Food and Agricultural Products.* World Scientific.
+
+**MAcMap-HS6 2007, an Exhaustive and Consistent Measure of Applied Protection in 2007**\
+<u>Guimbard H.</u>, Jean S., Mimouni M. and Pichot X. (2012)\
+in Narayanan B. and Walmsley T. (ed.) *GTAP 8 Data Base Documentation.* Chapter 10.D. Center for Global Trade Analysis, Purdue University.
+
+## Older working papers
+
+[**A Foreign Direct Investment Database for Global CGE Models**](pdf/wp/wp2012-08.pdf)\
+Gouel C., <u>Guimbard H.</u> and Laborde D. (2012)\
+**CEPII Working Paper**, N°2012-08. \[[Database](data.qmd#fdimap)\]
+<details>
+  <summary>Abstract</summary>
+  We describe the methodology used to construct a global database of foreign direct investments in three dimensions (investor country, host country and sector) for 2004. Based on Eurostat data, we estimate theoretical investments for all countries. Then we constrain our estimates subject to existing data with lower dimensions (1 or 2) during the balancing of the matrix, using a quadratic optimization. This database is intended for use for CGE modeling studies.
+</details>
+
+[**The Economic Consequences for the UK and the EU of Completing the Single Market**](https://www.gov.uk/government/publications/completing-the-single-market-economic-consequences-for-the-uk-and-the-eu)\
+Aussilloux V., Emlinger C., Fontagné L. and <u>Guimbard H.</u> (2011)\
+**BIS Economics Paper**, No. 11.
+
+[**A Picture of Tariff Protection Across the World in 2004: MAcMap-HS6, Version 2**](pdf/wp/wp2009-22.pdf)\
+<u>Guimbard H.</u>, Laborde D. and Mitaritonna C. (2009)\
+**CEPII Working Paper**, N°2009-22.
+<details>
+  <summary>Abstract</summary>
+  MAcMap-HS6v2 is a comprehensive database providing detailed protection data at the 6 digit level of the harmonized system (HS6), i.e. more than 5000 products, for the year 2004. It includes ad valorem equivalents on MFN tariffs for 169 importing countries, as well as bilateral applied protection, together with preferential provisions for 220 partners. Specific and compound tariffs and tariff rate quotas data are also provided, at the same level of detail. In this paper we present the methodology used for building this new database, paying attention to the consequences from such choices. We then provide evidence on the world applied protection in 2004. Finally we investigate variations in tariffs occurred between 2001 and 2004.
+</details>
+
+[**Base de données CHELEM-BAL du CEPII**](pdf/wp/wp2006-08.pdf)\
+<u>Guimbard H.</u> and Ünal-Kesenci D. (2006)\
+**CEPII Working Paper**, N°2006-08 (in French).

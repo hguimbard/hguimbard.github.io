@@ -1,0 +1,71 @@
+---
+title: "Agricultural Exports: A Quality Advantage for France?"
+date: 2013-10-25
+author:
+  - Charlotte Emlinger
+  - Houssein Guimbard
+description: "Quality differences are obvious for some agricultural products such as wine, less so for others such as mineral water. Yet international trade prices vary significantly across partners for all agricultural products."
+categories: ["CEPII blog", "Agriculture", "European Union"]
+image: listing.png
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=254
+original-title: "Exportations agricoles : un avantage qualité pour la France ?"
+lang: en
+translated: true
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2013-10-25-agricultural-exports-quality-advantage-france/index.html
+---
+
+*Translated from French. Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=254) on October 25, 2013.*
+
+## Agricultural products are not so homogeneous...
+
+Agricultural products are generally considered homogeneous, which implies small price differences. For some products, different quality ranges obviously exist and are reflected in prices: between a bottle of table wine and an exceptional one, the ratio can exceed one to ten thousand. A detailed analysis of world unit values at the fine product level shows that other agricultural products also display very large price variations. The coefficient of variation of the prices of some agricultural products turns out to be higher than that of manufactured products which seem, a priori, more differentiated. Table 1 gives the coefficient of variation of the prices of a few products[^1], distinguishing agriculture from manufacturing.
+
+```{r}
+#| label: setup
+#| include: false
+source("make_graph.R")
+```
+
+```{r}
+#| label: tbl-1
+#| tbl-cap: "Price dispersion of selected agricultural and manufactured products, 2010."
+tab1()
+```
+
+::: {.content-visible when-format="html"}
+*[Original table published on the CEPII blog](orig/fig-1-cepii.png).*
+:::
+
+*Source: authors' calculations from CEPII's Trade Unit Values database (2010).*\
+*Note: the higher the coefficient, the larger the price gaps for the same product.*
+
+Worldwide, some cereals (durum wheat, barley, rye, broken rice) show remarkable price gaps, larger than those of highly differentiated industrial products such as cars (by engine size) or some textile products (such as trousers or pyjamas). Product quality, for instance the gluten content of wheat, is one explanatory factor, along with producers' margins, the remuneration of production factors (wages, machinery) and transport costs.
+
+## French agricultural products are more expensive than German ones: a competitiveness problem or a quality advantage?
+
+In 2010, France's market share in the agri-food sector fell below Germany's (see the [post of March 26, 2012](http://www.cepii.fr/BLOG/bi/post.asp?IDcommunique=71), "France's food exports have fallen below Germany's"). There may be many reasons for this trend, but France's relative lack of competitiveness is often blamed.
+
+Price differences between the agricultural exports of these two countries can be captured with a relative price indicator[^2] (Table 2).
+
+```{r}
+#| label: tbl-2
+#| tbl-cap: "Relative price and market shares of France and Germany in the agri-food sector, 2010."
+tab2()
+```
+
+::: {.content-visible when-format="html"}
+*[Original table published on the CEPII blog](orig/fig-2-cepii.png).*
+:::
+
+*Source: authors' calculations from CEPII's Trade Unit Values and BACI databases.*
+
+Out of the 21 sectors considered, France's relative price indicator is higher than Germany's in 18. The prices of flowers, fats, meat and vegetables exported by France are overall higher than Germany's. In some cases, these high prices go together with large market shares, which suggests a competitive advantage in terms of quality. For cereals, for instance, France (1.27) sells at higher prices than Germany (1.21) while its world market share is 8.9%, against only 3.2% for Germany. The same holds for processed cereals (milling), where France (1.02) sells on average at higher prices than Germany (0.86) with a higher market share (9.8% against 8.7%).
+
+These relative prices reflect both quality differences and competitiveness gaps, and the two cannot be easily disentangled. While competitiveness efforts are needed to limit the erosion of market shares, the observed price differences are too large not to reflect also a different positioning in the quality range, a sign of the quality of French agricultural and agri-food exports and a valuable asset in international competition.
+
+[^1]: For each product, the coefficient of variation is computed by considering the average price of transactions between each pair of partners (exporter-importer) as one observation.
+
+[^2]: The relative price indicator is computed at the detailed product level (HS6: 6-digit Harmonized System classification of international trade), which allows the export prices of different countries to be compared for the same product. It is equal to the unit value of a product exported by a country in a given year, divided by the average unit value of this product in that year across all exporters. An indicator above one means that a country exports a given good at a higher price than the world as a whole, and conversely. A simple average is used to aggregate to HS2 sectors.

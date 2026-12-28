@@ -1,0 +1,23 @@
+categorie,serie,valeur
+"Food, agri.",European Union,11.3
+Textiles,European Union,5.7
+Transport eq.,European Union,3.1
+Chemicals,European Union,2.5
+Machinery,European Union,1.1
+Electrical eq.,European Union,1.1
+Non ferrous,European Union,1.0
+"Wood, paper",European Union,0.9
+Energy,European Union,0.4
+Electronics,European Union,0.3
+"Iron, steel",European Union,0.2
+"Food, agri.",United States,5.3
+Textiles,United States,10.1
+Transport eq.,United States,3.0
+Chemicals,United States,2.4
+Machinery,United States,1.1
+Electrical eq.,United States,1.5
+Non ferrous,United States,0.9
+"Wood, paper",United States,0.9
+Energy,United States,0.3
+Electronics,United States,0.2
+"Iron, steel",United States,0.3

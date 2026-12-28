@@ -1,0 +1,56 @@
+---
+title: "Tariffs: Non-Reciprocity Is Not Always Where You Think"
+date: 2012-03-12
+author:
+  - Houssein Guimbard
+description: "Is the border protection faced by European exports equivalent to the protection the European Union applies to the foreign products it imports?"
+categories: ["CEPII blog", "Trade policy", "European Union"]
+image: fig-1.png
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=63
+original-title: "Droits de douane : la non-réciprocité n'est pas toujours celle qu'on croit"
+lang: en
+translated: true
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2012-03-12-tariffs-non-reciprocity/index.html
+---
+
+*Translated from French. Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=63) on March 12, 2012.*
+
+The average tariff applied to agricultural and non-agricultural imports is a good indicator to answer this question. A first distinction must be made between high-income and developing countries. The latter benefit from so-called "special and differential" treatment at the WTO, which allows them to maintain higher protection (at least temporarily). The second distinction aims at identifying the new Asian competitors: China, India and ASEAN-10[^1] ("developing Asia" here).
+
+Worldwide, average applied protection decreases with the level of development. The average tariff applied by Europe can therefore be expected to be relatively favourable, especially to developing countries. However, among them, developing Asia is penalised on the European market for manufactured goods (2.8% average tariff, against 0.4% for other developing countries). This difference does not exist for agricultural products, which are more protected (13%).
+
+Conversely, and as expected, developing countries protect themselves more against imports from Europe than Europe does against its imports from these countries. On non-agricultural products, developing Asia applies average tariffs (6.1%) similar to those of other developing countries (6.3%). On the import markets of the group of twelve Asian countries, agriculture clearly shows its sensitive nature, with a marked non-reciprocity towards European agricultural products (average protection of 28.7%).
+
+Finally, the rest of the world applies slightly higher protection to European exports (4.2%) than the reverse (2.3%).
+
+Two lessons can be drawn from these figures. First, European protection is lower for products exported by developing countries, in line with the multilateral logic, which translates into a limited degree of reciprocity. Second, Europe protects its agriculture relatively more, but developing Asia applies even higher average tariffs, so that non-reciprocity is very marked in agricultural trade between Europe and developing Asia.
+
+These figures should however be put into perspective. Non-tariff barriers are not taken into account here. Nor is the protection faced by services exports included in this analysis, as trade barriers in these sectors are difficult to estimate. Finally, the tariff gaps observed here are very small compared with exchange-rate misalignments, as in the case of the Chinese currency.
+
+```{r}
+#| label: setup
+#| include: false
+source("make_graph.R")
+```
+
+```{r}
+#| label: fig-protection
+#| fig-cap: "Bilateral applied protection between the EU27 and developing Asia, other developing countries and the rest of the world, 2007 (%)"
+#| fig-asp: 0.65
+afficher(plot_fig1())
+```
+
+::: {.content-visible when-format="html"}
+*[Original chart published on the CEPII blog](orig/fig-1-cepii.png).*
+:::
+
+*Source: MAcMap-HS6 2007, authors' calculations.*
+
+*Note: the average tariff (2007), in percent, is weighted with the MAcMap-HS6 method. Agriculture follows the WTO definition.*
+
+*Reading: overall, the average protection applied by developing Asia to the European Union in 2007 is 7.8%. It is 28.7% in agriculture and 6.1% in industry.*
+
+[^1]: Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Vietnam.

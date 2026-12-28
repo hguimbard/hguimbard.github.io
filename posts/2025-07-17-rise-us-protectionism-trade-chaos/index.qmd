@@ -1,0 +1,41 @@
+---
+title: "Rise in American Protectionism: A Certainty Amid Trade Chaos"
+date: 2025-07-17
+author:
+  - Antoine Bouët
+  - Houssein Guimbard
+description: "Regardless of future US decisions, a return to the preexisting global trade order seems unlikely: trade with the United States is bound to become more expensive and more difficult."
+categories: ["CEPII blog", "Trade policy", "United States"]
+image: fig-1.png
+original-url: https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1098
+lang: en
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2025-07-17-rise-us-protectionism-trade-chaos/index.html
+---
+
+*Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/en/post.asp?IDcommunique=1098) on July 17, 2025.*
+
+Between January 21, 2025---the day of President Trump\'s inauguration---and April 2, Liberation Day, average U.S. tariffs imposed on all trading partners rose from 5% to 23.7%, before falling back to 16.1% at the end of May. This represents a 4.7-fold increase in just over two months, followed by a one-third decrease in under six weeks. As of now, the U.S. administration has yet to determine the future direction of its tariff policy.
+
+If the "pause" in effect since early June were to continue, economic activity in China and the United States would decline in the medium term by 0.7% and 0.9% respectively. For European countries, the macroeconomic impact would remain limited, albeit concentrated in key sectors: transport equipment in France, and vehicles and auto parts in Germany.
+
+To find out more, read [Protectionnisme américain : les enjeux du 9 juillet 2025](https://www.cepii.fr/CEPII/fr/publications/lettre/abstract.asp?NoDoc=14675) et [Les droits de douane seront-ils appliqués par Donald Trump le 9 juillet prochain ?](https://theconversation.com/les-droits-de-douane-seront-ils-appliques-par-donald-trump-le-9-juillet-prochain-260223)
+
+```{r}
+#| label: setup
+#| include: false
+source("make_graph.R")
+```
+
+```{r}
+#| label: fig-average
+#| fig-cap: "The average U.S. tariff in 2025 (%)"
+#| fig-asp: 0.55
+afficher(plot_fig1())
+```
+
+::: {.content-visible when-format="html"}
+*[Original chart published on the CEPII blog](orig/fig-1-cepii.png).*
+:::

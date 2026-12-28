@@ -1,0 +1,27 @@
+---
+title: "Protection tarifaire par filière : comparaison transatlantique"
+date: 2025-03-19
+author:
+  - Houssein Guimbard
+description: "Les États-Unis et l’Union européenne (UE) appliquent des droits de douane relativement faibles en moyenne. Qu’en est-il des niveaux par filières ?"
+categories: ["Blog du CEPII", "Politique commerciale", "États-Unis", "Union européenne"]
+image: thumbnail.png
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=1074
+lang: fr
+other-links:
+  - text: English version
+    icon: translate
+    href: ../../posts/2025-03-19-tariff-protection-by-industry-transatlantic/index.html
+---
+
+*Publié sur le [blog du CEPII](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=1074) le 19 mars 2025.*
+
+En 2022, en tenant compte de leurs accords préférentiels, les États-Unis et l'UE appliquent un droit de douane moyen similaire et faible sur leurs importations en provenance du reste du monde de 2,2 %. La décomposition par filière révèle toutefois des protections spécifiques dans l'agro-alimentaire et le textile. L'UE protège plus son agriculture (11,3 %) que les États-Unis (5,3 %), tandis que le droit moyen américain est plus élevé dans le textile (10,1 % contre 5,7 % dans l'UE). Dans les autres secteurs, la structure tarifaire et commerciale des deux économies montre une protection faible et très similaire avec des droits de douane entre 3,1 % et 0,3 %. La filière des véhicules, par exemple, est protégée par un droit moyen de 3,1 % aux frontières de l'UE et de 3 % aux États-Unis. La nouvelle politique commerciale américaine, plus protectionniste, va sans doute changer la donne.
+
+Pour aller plus loin, voir les [Profils du CEPII](http://visualdata.cepii.fr/). 
+
+![](fig-1.png)
+
+Notes : les filières sont triées selon les droits de douane européens. Le droit moyen inclut l'ensemble des préférences tarifaires pour chaque produit-partenaire dans chaque filière. Il est calculé par une moyenne pondérée par les groupes de références issus de la base [MAcMap-HS6](https://www.cepii.fr/CEPII/fr/bdd_modele/bdd_modele_item.asp?id=12) du CEPII et exprimé en pourcentage (voir [Guimbard et al, 2012](https://www.sciencedirect.com/science/article/pii/S2110701713600463)). Les droits temporaires, tels que les droits anti-dumping ou anti-subvention, ne sont pas pris en compte dans ce calcul.
+
+Source : [Profils du CEPII](http://visualdata.cepii.fr/).

@@ -1,0 +1,83 @@
+---
+title: "EU-Australia-New Zealand Trade Agreement: Asymmetric Stakes"
+date: 2016-09-20
+author:
+  - Houssein Guimbard
+description: "At the end of 2015, the European Union (EU) launched negotiations with Australia and New Zealand, two of the few WTO members to which it does not grant preferential access to its market. What is at stake for Europe?"
+categories: ["CEPII blog", "Trade agreements", "European Union", "Asia-Pacific"]
+image: listing.png
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=478
+original-title: "Accord commercial Union Européenne-Australie-Nouvelle Zélande : des enjeux asymétriques"
+lang: en
+translated: true
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2016-09-20-eu-australia-new-zealand-asymmetric-stakes/index.html
+---
+
+*Translated from French. Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=478) on September 20, 2016.*
+
+This post discusses European interests: which sectors would benefit most from a liberalisation of access to the Australian and New Zealand markets? Which sectors, conversely, would be most weakened by lower European trade protection? A [second post](../2016-09-20-eu-australia-new-zealand-fallback-ttip/index.qmd) analyses the possible impacts of an agreement, taking into account the upcoming ratification of the Trans-Pacific Partnership.
+
+There are few countries to which the European Union does not grant preferential access to its market, whether through reciprocal agreements (as with Chile, South Korea or South Africa) or not (such as the Generalised Scheme of Preferences or the "Everything but Arms" initiative, intended for many developing countries). Only a few developed countries (the United States and Japan, with which negotiations are already under way, Australia and New Zealand) and the large emerging economies (China, India, Russia and Brazil) face the EU's MFN tariff[^1]. The European Union, Australia and New Zealand thus announced at the end of 2015 the opening of negotiations for a bilateral trade agreement[^2].
+
+For the time being, Australia and New Zealand negotiate separately. However, given the geographic, economic and cultural proximity of the two countries, we consider them here as a single bloc, which we call ANZCERTA[^3], after the trade agreement linking them since 1983[^4].
+
+From the outset, because of the respective sizes of the two blocs, the stakes appear asymmetric. On the one hand, the EU is a large export market for ANZCERTA goods, the fourth after China, Japan and South Korea, for a total of USD 17.9 billion in 2013. More than 60% of these goods come from the agricultural sector. An agreement would guarantee greater access to the large European market, with more than 500 million inhabitants and an average income per capita of USD 35,645. On the other hand, ANZCERTA is only the EU's thirteenth export market, worth USD 49 billion in 2013 (mainly industrial products)[^5], most European exports going to the Union itself (about USD 3,450 billion) and, to a lesser extent, to the United States and China. Moreover, the ANZCERTA market is smaller: 28 million inhabitants with an average income of USD 60,500. Even so, an agreement with ANZCERTA remains for the EU a way to gain better access to the large Asian market and to offset the negative effects the TPP could have on its exports (see the [next post](../2016-09-20-eu-australia-new-zealand-fallback-ttip/index.qmd)).
+
+The largest trade restrictions are due to non-tariff measures (NTMs, such as technical or sanitary standards), although estimates of their tariff equivalents (i.e. their effects on trade expressed in percentage terms) remain uncertain[^6]. Today, the average tariff equivalent of NTMs is 34% for ANZCERTA and 33% for the EU, whereas average tariffs are a few percent. One of the main stakes of the negotiations is therefore the reduction of NTMs.
+
+At the sectoral level, ANZCERTA applies lower average tariffs than the EU and protects its manufacturing more than its agriculture, a sign of its strong competitiveness in agriculture: vis-à-vis the EU, its average agricultural tariff is 2.4%, against 3.2% in manufacturing. For the EU vis-à-vis ANZCERTA, it is the reverse, with a very high average agricultural tariff (almost 26%) and a low average manufacturing tariff (0.9%).
+
+Comparing market shares worldwide and in the partner region, together with average protection levels and current trade flows, gives an idea of potential performance in case of liberalisation, and therefore of the sectors in which each partner would most like to see the barriers to its exports reduced (Tables 1 and 2). We detail European interests only. In agriculture, the EU's market share in ANZCERTA is small compared with its world market share. The stakes are probably highest in sectors where, despite a good current performance in terms of relative market shares, the EU is a large exporter to its two Pacific partners: "other food products" (food preparations, chocolate or pastries) and "wood products" (furniture, seats, etc.) show good results in terms of European exports, and still face significant trade barriers. Harmonising some standards or removing unnecessary technical barriers could therefore create even more favourable conditions for European exporters. In manufacturing, the EU has offensive interests in "textiles" and "clothing": European exporters face relatively high tariffs (5.7% and 8.6% respectively), combined with non-negligible NTMs (49.6% and 33.6%). Moreover, the EU's share of this market is smaller than its world share. Trade liberalisation in these sectors may therefore matter for the industries concerned. However, as these sectors export little to ANZCERTA, the overall impact of their liberalisation should be small. Finally, despite already large market shares, the strongest effects could concern "metallurgy" and "paper and printing". ANZCERTA's tariffs are relatively high there (4.4% and 3%), and negotiations on NTMs (32.5% and 37.6%) could favour European products.
+
+The EU's defensive interests are concentrated in agriculture (Table 2). The share of ANZCERTA products in European imports is much smaller than in world imports. Among sectors with already large imports are "other food products", "dairy products", "fruits and vegetables" and "live animals" (cattle, horses, goats, sheep). Possible difficulties also arise for European meat producers (mainly fresh or frozen sheep meat cuts, boneless or not). In this sector, ANZCERTA exports a lot (USD 1,416 billion in 2013 worldwide, as written in the original post) and its world market share is very large (almost 41%), whereas it is only 31% in the EU because of high protection (53% tariffs and a 63% tariff equivalent for NTMs). Simply removing tariffs could therefore have very strong effects on this industry. Some industrial sectors ("other minerals", "paper and printing"...) also appear important for ANZCERTA, but since tariffs are low, only NTMs (relatively low, moreover) remain for an agreement to act upon. Current exports are therefore probably already close to their potential level.
+
+Finally, services are also subject to many non-tariff measures. Restriction levels[^7] are sometimes higher than in agriculture and manufacturing. ANZCERTA is more protectionist than the EU in services (74% and 44% respectively). The public sector is very protected (75% and 63% on average respectively), whereas transport is the least constrained (30% and 23% in air transport, 59% and 38% in maritime transport, 33% and 25% in other transport). However, services are less traded than goods. The relative impacts of a trade agreement could be large in these sectors, but the macroeconomic consequences will certainly remain smaller.
+
+```{r}
+#| label: setup
+#| include: false
+source("make_graph.R")
+```
+
+```{r}
+#| label: tbl-1
+#| tbl-cap: "Potential for trade development: European exports to ANZCERTA, 2013."
+tab1()
+```
+
+::: {.content-visible when-format="html"}
+*[Original table published on the CEPII blog](orig/fig-1-cepii.png).*
+:::
+
+*Source: MAcMap-HS6 (tariffs), BACI (trade) and Kee et al. (2009) (NTMs). Authors' calculations.*\
+*Note: 20 goods sectors are shown (out of 43). They are selected by sorting (a+b)×(d/e) in decreasing order, which brings out the sectors with the highest overall protection (tariffs and NTMs), weighted by the ratio of market shares.*
+
+```{r}
+#| label: tbl-2
+#| tbl-cap: "Potential for trade development: ANZCERTA exports to the EU, 2013."
+tab2()
+```
+
+::: {.content-visible when-format="html"}
+*[Original table published on the CEPII blog](orig/fig-2-cepii.png).*
+:::
+
+*Source: MAcMap-HS6 (tariffs), BACI (trade) and Kee et al. (2009) (NTMs). Authors' calculations.*\
+*Note: same selection method as Table 1.*
+
+[^1]: The Most-Favoured-Nation tariff, i.e. the maximum tariff (barring exceptions) that a country commits to apply to its partners in the World Trade Organization (WTO).
+
+[^2]: See the official announcements of [October 29, 2015](http://europa.eu/rapid/press-release_STATEMENT-15-5947_fr.htm) and [November 15, 2015](http://europa.eu/rapid/press-release_STATEMENT-15-6088_en.htm).
+
+[^3]: Australia New Zealand Closer Economic Relations Trade Agreement, a free trade agreement between Australia and New Zealand.
+
+[^4]: This choice is only meant to simplify the results presented here. It is moreover very likely that this negotiation will lead to a common agreement between ANZCERTA and the EU.
+
+[^5]: We use 2013 data (source: BACI), the most recent year allowing consistency between the tariff and trade databases. For 2015 data, see the European Commission's statistics for [Australia](http://trade.ec.europa.eu/doclib/docs/2006/september/tradoc_113346.pdf) and [New Zealand](http://trade.ec.europa.eu/doclib/docs/2006/september/tradoc_113425.pdf).
+
+[^6]: The tariff equivalents of NTMs come from Kee et al. (2009).
+
+[^7]: Tariff equivalents in services come from the database of Fontagné and Mitaritonna (2009).

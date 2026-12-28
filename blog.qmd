@@ -1,0 +1,17 @@
+---
+title: Blog Posts
+subtitle: "[French version](blog_fr.qmd)"
+listing:
+  contents: "posts/"
+  sort: "date desc"
+  type: default
+  categories: true
+  image-align: left
+  fields: [image, date, title, description, categories]
+  date-format: "MMMM D, YYYY"
+  feed:
+    title: Houssein Guimbard's blog posts
+    language: "en"
+---
+
+My posts published on the [IFE blog](https://ife.eco/ofce/blog2024/en/) (hosted by OFCE) and on the [CEPII blog](https://www.cepii.fr/BLOG/bi/contributeur.asp?auteur=Houssein%20Guimbard). Posts originally written in French are given in English translation. All posts are also available in [French](blog_fr.qmd).

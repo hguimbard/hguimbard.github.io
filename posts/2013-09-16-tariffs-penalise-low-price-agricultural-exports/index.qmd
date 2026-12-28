@@ -1,0 +1,57 @@
+---
+title: "When Tariff Protection Penalises Low-Price Agricultural Exports"
+date: 2013-09-16
+author:
+  - Charlotte Emlinger
+  - Houssein Guimbard
+description: "Developing countries are specialised in low-price agricultural exports compared with other exporters. This makes them more sensitive to some tariff instruments, such as specific duties (defined per unit of imported product)."
+categories: ["CEPII blog", "Agriculture", "Trade policy", "Developing countries"]
+image: listing.png
+original-url: https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=239
+original-title: "Quand la protection douanière pénalise les exportations agricoles à bas prix"
+lang: en
+translated: true
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2013-09-16-tariffs-penalise-low-price-agricultural-exports/index.html
+---
+
+*Translated from French. Originally published on the [CEPII blog](https://www.cepii.fr/BLOG/fr/post.asp?IDcommunique=239) on September 16, 2013.*
+
+Developing countries are large agricultural exporters (in 2011, for instance, agricultural products accounted for 61% of Kenya's exports and 53% of Argentina's, against 9.5% for Europe). On top of this sectoral orientation, they are specialised in cheap products compared with other exporters.
+
+The table characterises the price level of agricultural exports by countries' level of development[^1]. A relative price indicator is computed at the detailed product level (HS6: 6-digit Harmonized System classification of international trade), which allows the export prices of different countries to be compared for the same product. It is equal to the unit value of a product exported by a country in a given year, divided by the average unit value of this product in that year across all exporters. The average of this indicator by decile of GDP per capita reveals a positive relationship between development level and export prices.
+
+The coefficient of variation (column 2) indicates how dispersed prices are across products and exporting countries. For the same product, rich countries export at very different prices depending on the destination, whereas less developed countries show more limited price differentiation.
+
+This specialisation of developing countries may reflect a comparative advantage linked to low labour costs or abundant natural resources, for example. It may also stem from lower production quality. These explanations are often used to justify border protection in developed countries, which fear unfair competition for their producers.
+
+The low prices of developing countries' agricultural exports make them more sensitive to some trade policy instruments, in particular specific duties. These are expressed as a monetary amount per unit of imported product (for example, €41.2 per 100 kg for pure-bred breeding pigs imported by the European Union), and are therefore all the higher in relative terms as the product price is low[^2]. This discriminatory nature of specific duties against developing countries, linked to the level and narrow range of their export prices, is demonstrated and illustrated in a recent CEPII study ([Emlinger and Guimbard, 2013](http://www.cepii.fr/CEPII/fr/publications/wp/abstract.asp?NoDoc=5980)).
+
+**Table. Price and price dispersion of agricultural exports, by countries' GDP per capita**
+
+| Decile of exporters' GDP per capita^a^ | Relative price indicator (by product, year and type of exporter)^b^ | Coefficient of variation of prices (by product, year and type of exporter) |
+|:---:|:---:|:---:|
+| 1 | 0.76 | 54.17 |
+| 2 | 0.79 | 64.95 |
+| 3 | 0.84 | 62.89 |
+| 4 | 0.82 | 68.97 |
+| 5 | 0.95 | 68.65 |
+| 6 | 1.04 | 83.11 |
+| 7 | 1.11 | 83.83 |
+| 8 | 1.27 | 95.33 |
+| 9 | 1.13 | 100.81 |
+| 10 | 1.23 | 96.53 |
+
+*Source: authors' calculations from CEPII's Trade Unit Values database, for 2001, 2004 and 2007.*\
+*^a^ Decile 1: countries with the lowest GDP per capita; decile 10: countries with the highest GDP per capita.*\
+*^b^ An indicator above one means that a country exports a given good at a higher price than the world as a whole, and conversely.*
+
+**Reference**
+
+Emlinger C. and Guimbard H. (2013), "[Per-Unit Duties: Friends or Foes of Developing Country Exporters?](http://www.cepii.fr/CEPII/fr/publications/wp/abstract.asp?NoDoc=5980)", CEPII Working Paper N°2013-23, July.
+
+[^1]: The level of development is measured here by GDP per capita from the World Bank's World Development Indicators.
+
+[^2]: In 2007, Japan applied a specific duty on rice (code 100600) of USD 2,855 per tonne. Converted into a percentage, this duty amounts to 310% for imports from China and to 1,000% for rice from Bangladesh.

@@ -1,0 +1,24 @@
+/*-- scss:defaults --*/
+
+/* Thème flatly (28/12/2026) : police et couleurs du thème. Version cosmo (Source Sans Pro, 17 px,
+   liens rgb(39, 128, 227)) sauvegardée dans C:/Projects/website_cosmo */
+
+$link-color: #3498db;   /* liens en bleu flatly (28/12/2026) au lieu du vert $success */
+
+/*-- scss:rules --*/
+
+/* Résumés repliables des pages Research et Policy */
+details { margin: 0.2rem 0 1.2rem 0; }
+details summary { cursor: pointer; color: $link-color; }
+details p, details { font-size: 0.95rem; }
+
+/* Fiches de la page Data */
+.dataset-meta { font-size: 0.95rem; color: #555; }
+
+/* Page d'accueil (modèle jolla) : liens LinkedIn/IFE/CEPII/Email remontés sous
+   la photo et le titre, listes alignées à gauche dans un bloc centré */
+.quarto-about-jolla { display: flex; flex-direction: column; align-items: center; }
+.quarto-about-jolla > .about-links { order: 1; margin-bottom: 1.5rem; }
+.quarto-about-jolla > .about-sep { display: none; }
+.quarto-about-jolla > main { order: 2; width: 100%; }
+.quarto-about-jolla main ul { text-align: left; max-width: 46rem; margin-left: auto; margin-right: auto; }

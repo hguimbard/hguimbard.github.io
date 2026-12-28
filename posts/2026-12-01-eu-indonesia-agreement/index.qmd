@@ -1,0 +1,85 @@
+---
+title: "EU–Indonesia agreement: Europe gains a market, Indonesia saves its preferences"
+date: 2026-12-01
+author:
+  - Houssein Guimbard
+description: "Signed on 21 November 2026, the agreement between the European Union and Indonesia will remove almost all tariffs between the two partners. For the EU, the main stake is access to the Indonesian market: its goods pay 9.0% in duties on average there, and up to 50% for cars. The EU also hopes to secure its supply of raw materials, nickel first, but the agreement leaves Indonesia most of its export restrictions. For Indonesia, which loses the preferences of the EU's Generalised Scheme of Preferences (GSP) on 1 January 2027, the agreement above all avoids a return to the standard regime: its exports to the EU currently face an average tariff of 2.6%, which would rise to 4.1% without the GSP."
+categories: ["IFE blog", "Trade agreements", "European Union", "Asia-Pacific"]
+image: listing.png
+bibliography: references.bib
+original-url: https://ife.eco/ofce/blog2024/en/2026/20261201_HG/index.html
+lang: en
+other-links:
+  - text: Version française
+    icon: translate
+    href: ../../posts_fr/2026-12-01-eu-indonesia-agreement/index.html
+---
+
+*Originally published on the [OFCE blog](https://ife.eco/ofce/blog2024/en/2026/20261201_HG/index.html) (IFE) on December 1, 2026.*
+
+After ten years of negotiations, launched in July 2016 and concluded on 23 September 2025, the European Union and Indonesia signed a Comprehensive Economic Partnership Agreement (CEPA) on 21 November 2026, together with an Investment Protection Agreement. The Council had authorised signature and provisional application on 18 November [@conseil2026cepa]; the European Parliament still has to give its consent. Both sides are in a hurry: classified by the World Bank as an upper-middle-income country for three years, Indonesia leaves the EU's GSP on 1 January 2027. Without an agreement, its exports would then pay the most-favoured-nation (MFN) duty, the one the EU applies to all WTO members.
+
+## A small supplier for the EU, a major market for Indonesia
+
+In 2024, the EU imported USD 21.1 billion of Indonesian goods and exported USD 12.3 billion [@gaulier2010baci]. Indonesia is only the EU's 29th supplier (0.8% of extra-EU imports), but the EU is Indonesia's 4th supplier (5.3% of its imports) and its 5th customer. EU purchases are concentrated on a few products: fats and oils, mainly palm oil and its derivatives (USD 2.6 billion), footwear (USD 2.3 billion), copper ores (USD 1.2 billion), rubber and steel. In fats and oils, Indonesia carries real weight: it supplies 22% of world exports and 15% of extra-EU imports. The EU, for its part, mainly sells machinery, cars, instruments and medicines. It accounts for 47% of world exports of pharmaceuticals and supplies 42% of Indonesia's imports of these products.
+
+## Indonesian tariffs three times higher than EU tariffs
+
+The EU applies an average tariff of 2.6% to Indonesian goods (@tbl-ue)[^1]. The GSP accounts for much of this: without it, the average MFN tariff would be 4.1%. Computed on 2024 trade, the duties collected by the EU amount to USD 707 million; they would rise to USD 1,085 million without the GSP. Two of Indonesia's flagship products account for 60% of them. Palm oil, which does not benefit from the GSP, pays the full MFN duty: 8.7% on average for the fats and oils chapter. Footwear is still taxed at 8.6% despite the GSP (13.0% MFN). Apart from clothing, taxed at around 9%, the other large items (ores, rubber, steel, machinery, chemicals) enter duty-free or almost.
+
+[^1]: Average tariffs (in %) are aggregated with the reference-group method [@guimbard2012macmap] to limit the endogeneity between trade and tariffs (a high tariff reduces, or even eliminates, trade: using bilateral trade as weights mechanically lowers the average tariff). Weighted by 2024 bilateral trade, the averages would be 3.4% for the EU (5.1% MFN) and 6.9% for Indonesia.
+
+```{r}
+#| label: setup
+#| include: false
+library(tidyverse)
+tab <- read_csv("tab_blog.csv", col_types = cols(importateur = "c", exportateur = "c", ligne = "c"))
+source("tableau_flextable.R")
+# PDF : première colonne élargie (libellés à espaces insécables, qui ne passent pas à la ligne)
+largeur_pdf <- \(ft) if (knitr::is_html_output()) ft else
+  ft |> flextable::set_table_properties(layout = "fixed") |> flextable::width(j = 1, width = 2.2) |>
+    flextable::width(j = -1, width = 0.68) |> flextable::fontsize(size = 8, part = "all")
+```
+
+::: {#tbl-ue}
+
+```{r}
+tableau_blog(tab, "918", "en") |> largeur_pdf()
+```
+
+EU tariffs on Indonesian goods and corresponding trade
+
+:::
+
+Indonesia, for its part, applies an average tariff of 9.0% to EU goods (@tbl-idn): 16.4% on agricultural products and 8.1% on industrial products. Cars are the most heavily taxed: 26.7% on average, and up to 50% for some vehicles. Food preparations (34%) and essential oils and cosmetics (21%) are also heavily taxed; wine pays 90% and spirits 150%. In total, Indonesian duties on EU goods amount to USD 854 million, of which USD 198 million on cars and USD 169 million on machinery.
+
+::: {#tbl-idn}
+
+```{r}
+tableau_blog(tab, "360", "en") |> largeur_pdf()
+```
+
+Indonesian tariffs on EU goods and corresponding trade
+
+:::
+
+## What the phase-out schedule changes
+
+The phase-out schedule follows a pattern typical of EU trade agreements. Most tariffs disappear at entry into force. More sensitive products, those whose producers are most exposed to competition from the partner and whose industries call for protection, are liberalised gradually, over three to fifteen years, which gives them time to adjust. The most sensitive products are excluded, or opened only within tariff-rate quotas. The EU's previous agreements work the same way. In the agreement with Vietnam, Vietnamese rice and sugar enter the EU duty-free only within quotas, and Vietnam removes its duties on European cars (78%) only over ten years. In the agreement with Mercosur, the EU limits beef to 99,000 tonnes, at a reduced duty of 7.5% (1.5% of EU production [@commission_mercosur]).
+
+For Indonesian goods, the EU removes 90% of its tariff lines at entry into force. In value terms, this frees 59% of its imports from Indonesia; together with the 33% already entering at a zero MFN duty, 92% of Indonesian exports to the EU pay no duty from the first year. The average tariff falls to 0.8% at entry into force, then to 0.1% at the end of the schedule. The main concession concerns palm oil, all of whose lines are duty-free immediately. A protocol on sustainable palm oil accompanies the agreement without overriding EU rules: to be sold in the EU, Indonesian palm oil will still have to meet EU sustainability requirements, such as those of the regulation on imported deforestation ([Protocol, Art. 2(3)](https://circabc.europa.eu/rest/download/149e435b-c2c5-421e-b94b-dcbf980f40f3#page=2)). The EU excludes its most sensitive products (rice, sugar, ethanol, poultry, eggs, sorbitol, some plywood) and opens others through small duty-free quotas: 800 tonnes of canned tuna and 5,000 tonnes of tuna loins (roughly 0.1% and 1% of EU tuna consumption, in live weight equivalent [@eumofa2025]), 8,000 tonnes of sugary products (0.06% of EU sugar consumption [@commission2026sucre])... Duties collected would fall to USD 115 million at entry into force, then to USD 19 million at the end of the schedule, mostly on tuna. The agreement can, however, temporarily raise some duties, because the cuts are computed from the MFN duty, not the GSP duty. For 141 products, the first-year rate is thus higher than the 2022 GSP rate: cocoa butter, for instance, goes from 4.2% to 6.4% before eventually becoming duty-free. The extra cost is small (USD 30 million) compared with the loss of the GSP.
+
+Indonesia opens its market more gradually: 79% of its tariff lines are duty-free at entry into force. In value terms, 53% of its imports from the EU are liberalised immediately and 31% gradually. Its average tariff falls from 9.0% to 4.3% at entry into force, then to 1.2% at the end of the schedule. Cars are the sector most affected: the average tariff on vehicles falls from 26.7% to 17.6% at entry into force, then to zero at the end of the schedule; the tariff on petrol cars with an engine of 1.5 to 3 litres thus goes from 36% to zero. Agriculture, by contrast, remains protected, with an average tariff of 11.4% at the end of the schedule. Indonesia excludes rice, sugar, tobacco, beer and ethanol, as well as PVC, polyesters and a few steel and machinery lines. Wine and spirits fall under quotas at a 5% duty (1,985 and 400 tonnes), which roughly cover the volumes exported by the EU in 2024; beyond them, the 90% and 150% duties remain. Duties on poultry stay at the base rate: they are to be halved, but no date is given. Duties collected by Indonesia on EU goods fall from USD 854 million to USD 342 million in the first year, then to USD 84 million at the end of the schedule.
+
+## What matters most lies outside the tariff: nickel
+
+For the EU, Indonesia is also a supplier of raw materials essential to the energy transition, starting with nickel, of which it produces more than half of world mine output [@usgs2026nickel]. Nickel goes into stainless steel and, increasingly, into the cathodes of electric-car batteries; the EU lists battery-grade nickel among its strategic raw materials. Yet the agreement leaves Jakarta most of its policy of processing ores at home. It does not mention by name the ban on exporting nickel ore, which the EU challenged at the WTO: a panel found the ban inconsistent with WTO rules in 2022 (DS592), but Indonesia appealed to a paralysed Appellate Body, which leaves the case stuck. The agreement merely restates the GATT rule on quantitative restrictions (Art. 2.8). The ban on export duties (Art. 2.6) does not cover duties in force on 13 July 2025, nor future duties on unsmelted ores and concentrates (HS chapters 25 and 26); other future duties only have to be halved for the EU. The agreement also bans dual pricing (Art. 14.14), that is, selling a raw material at a higher price for export than on the domestic market so as to give local industry cheaper supplies. But this ban expressly excludes the permitted export duties, even though they have the same effect.
+
+## Conclusion
+
+In tariff terms, the agreement is asymmetric. Indonesia, starting from a higher level, cuts its average tariff from 9.0% to 4.3% at entry into force, then to 1.2% at the end of the schedule: at 2024 prices and volumes, EU exporters would save about USD 510 million in duties in the first year and USD 770 million at the end. The EU lowers its own from 2.6% (4.1% without the GSP) to 0.8% at entry into force, then to 0.1% at the end. For Indonesia, the gain is above all defensive: the agreement locks in and extends preferences that were about to disappear, and it opens the EU market to its palm oil. At the end of the schedule, its exporters would save USD 690 million compared with the GSP, and nearly USD 1.1 billion compared with the MFN duty that would apply without an agreement. For the EU, access to the Indonesian market improves markedly; progress on securing raw materials, by contrast, remains limited. Timing remains an issue: provisional application will only start once both parties have completed their internal procedures. If it starts after 1 January 2027, Indonesian exporters will pay the MFN duty in the meantime.
+
+## References
+
+::: {#refs}
+:::
